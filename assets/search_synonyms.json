@@ -1,0 +1,15570 @@
+{
+ "version": 1,
+ "source": "system",
+ "built_at": "2026-11-26 18:50:31",
+ "note": "常用词种子 + 从主库挖掘 + 离线词典反查",
+ "pairs": {
+  " techno": [
+   "techno"
+  ],
+  "一个打": [
+   "esm"
+  ],
+  "一个打架": [
+   "esm"
+  ],
+  "一个男": [
+   "esm"
+  ],
+  "一个男性": [
+   "esm"
+  ],
+  "一些": [
+   "some"
+  ],
+  "一杆踢": [
+   "esm"
+  ],
+  "一杆踢腿": [
+   "esm"
+  ],
+  "一枪发": [
+   "esm"
+  ],
+  "一枪发声": [
+   "esm"
+  ],
+  "一枪声": [
+   "esm"
+  ],
+  "一枪声音": [
+   "esm"
+  ],
+  "一枪对": [
+   "esm"
+  ],
+  "一枪对白": [
+   "esm"
+  ],
+  "一枪说": [
+   "esm"
+  ],
+  "一枪说话": [
+   "esm"
+  ],
+  "一次发": [
+   "esm"
+  ],
+  "一次发声": [
+   "esm"
+  ],
+  "一次性声": [
+   "esm"
+  ],
+  "一次性语": [
+   "esm"
+  ],
+  "一次放": [
+   "esm"
+  ],
+  "一次放声": [
+   "esm"
+  ],
+  "一般按": [
+   "wav-general",
+   "button"
+  ],
+  "一般按钮": [
+   "wav-general",
+   "button"
+  ],
+  "丁烷": [
+   "lighter-butane"
+  ],
+  "丁烷火": [
+   "lighter-butane"
+  ],
+  "丁烷火炬": [
+   "lighter-butane"
+  ],
+  "万圣节": [
+   "halloween"
+  ],
+  "三场": [
+   "game"
+  ],
+  "三重奏": [
+   "trio"
+  ],
+  "上升": [
+   "rising",
+   "rise"
+  ],
+  "上好": [
+   "esm"
+  ],
+  "上方打": [
+   "door-plane-overhead-open"
+  ],
+  "上方打开": [
+   "door-plane-overhead-open"
+  ],
+  "上的木料": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "上路": [
+   "skateboard-up-curb",
+   "hit-crash"
+  ],
+  "上路缘": [
+   "skateboard-up-curb",
+   "hit-crash"
+  ],
+  "上路缘碰": [
+   "skateboard-up-curb",
+   "hit-crash"
+  ],
+  "下一个": [
+   "next"
+  ],
+  "下嗖": [
+   "underwater-whoosh"
+  ],
+  "下嗖嗖": [
+   "underwater-whoosh"
+  ],
+  "下泡沫状": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "下载": [
+   "book",
+   "drop"
+  ],
+  "不是我": [
+   "esm"
+  ],
+  "与声": [
+   "wav-death",
+   "voice"
+  ],
+  "与声音": [
+   "wav-death",
+   "voice"
+  ],
+  "世界": [
+   "world"
+  ],
+  "业农": [
+   "esm"
+  ],
+  "业农场": [
+   "esm"
+  ],
+  "丛林": [
+   "jungle"
+  ],
+  "东京": [
+   "tokyo"
+  ],
+  "东西塞": [
+   "stuff",
+   "trash"
+  ],
+  "东西塞进": [
+   "stuff",
+   "trash"
+  ],
+  "个大的": [
+   "esm",
+   "oneshot"
+  ],
+  "个大的硬": [
+   "esm",
+   "oneshot"
+  ],
+  "个打架": [
+   "esm"
+  ],
+  "个打架的": [
+   "esm"
+  ],
+  "个故": [
+   "esm",
+   "oneshot"
+  ],
+  "个故障": [
+   "esm",
+   "oneshot"
+  ],
+  "个故障科": [
+   "esm",
+   "oneshot"
+  ],
+  "个男人": [
+   "emote"
+  ],
+  "个男性": [
+   "esm"
+  ],
+  "个男性表": [
+   "esm"
+  ],
+  "个金属故": [
+   "esm",
+   "oneshot"
+  ],
+  "中发声": [
+   "esm",
+   "balor"
+  ],
+  "中咆": [
+   "esm"
+  ],
+  "中咆哮": [
+   "esm"
+  ],
+  "中咆哮咆": [
+   "esm"
+  ],
+  "中国": [
+   "china"
+  ],
+  "中尖": [
+   "esm",
+   "oneshot"
+  ],
+  "中尖单": [
+   "esm",
+   "oneshot"
+  ],
+  "中尖单打": [
+   "esm",
+   "oneshot"
+  ],
+  "中强光爆": [
+   "esm",
+   "oneshot"
+  ],
+  "中擦": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "中擦伤": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "中擦伤序": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "中海弹": [
+   "esm",
+   "oneshot"
+  ],
+  "中海弹药": [
+   "esm",
+   "oneshot"
+  ],
+  "中海踏": [
+   "bicycle-retro",
+   "cruiser-by-med-pedaling"
+  ],
+  "中海踏板": [
+   "bicycle-retro",
+   "cruiser-by-med-pedaling"
+  ],
+  "中火": [
+   "match-strikes-flint-no",
+   "fire"
+  ],
+  "中火石": [
+   "match-strikes-flint-no",
+   "fire"
+  ],
+  "中的棒": [
+   "bong-water-pin"
+  ],
+  "中的棒状": [
+   "bong-water-pin"
+  ],
+  "中突然": [
+   "match-strike-flare",
+   "up"
+  ],
+  "中突然爆": [
+   "match-strike-flare",
+   "up"
+  ],
+  "为何": [
+   "why"
+  ],
+  "为男": [
+   "esm"
+  ],
+  "为男性": [
+   "esm"
+  ],
+  "为男性表": [
+   "esm"
+  ],
+  "主题": [
+   "theme"
+  ],
+  "么男性": [
+   "esm"
+  ],
+  "么男性表": [
+   "esm"
+  ],
+  "之剑": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "之剑命": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "之剑命中": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "之剑重": [
+   "sword-khopesh-hits-hard"
+  ],
+  "之剑重击": [
+   "sword-khopesh-hits-hard"
+  ],
+  "乐器通": [
+   "percussion",
+   "notification"
+  ],
+  "乐器通告": [
+   "percussion",
+   "notification"
+  ],
+  "乐胜利欢": [
+   "esm"
+  ],
+  "乐警报旋": [
+   "esm"
+  ],
+  "乐警报管": [
+   "esm"
+  ],
+  "乐警报负": [
+   "esm"
+  ],
+  "乐警报身": [
+   "esm"
+  ],
+  "乐警觉旋": [
+   "esm"
+  ],
+  "乐设": [
+   "wav-iconic",
+   "rides"
+  ],
+  "乐设施": [
+   "wav-iconic",
+   "rides"
+  ],
+  "乐钢": [
+   "esm"
+  ],
+  "乐钢琴": [
+   "esm"
+  ],
+  "乐钢琴旋": [
+   "esm"
+  ],
+  "乞讨": [
+   "dog",
+   "beg"
+  ],
+  "也许": [
+   "may"
+  ],
+  "乡村": [
+   "country"
+  ],
+  "书尾": [
+   "flappy",
+   "book-close-slam-flappy"
+  ],
+  "书尾猛": [
+   "flappy",
+   "book-close-slam-flappy"
+  ],
+  "书尾猛击": [
+   "flappy",
+   "book-close-slam-flappy"
+  ],
+  "书的": [
+   "book",
+   "close"
+  ],
+  "书的结": [
+   "book",
+   "close"
+  ],
+  "书的结尾": [
+   "book",
+   "close"
+  ],
+  "书籍下": [
+   "book",
+   "drop"
+  ],
+  "书籍下载": [
+   "book",
+   "drop"
+  ],
+  "乳动": [
+   "esm"
+  ],
+  "乳动物": [
+   "esm"
+  ],
+  "乳动物生": [
+   "esm"
+  ],
+  "了男性": [
+   "esm"
+  ],
+  "了男性表": [
+   "esm"
+  ],
+  "二场": [
+   "game"
+  ],
+  "二重奏": [
+   "duo"
+  ],
+  "亚洲": [
+   "asia"
+  ],
+  "亚洲流": [
+   "asian",
+   "hit"
+  ],
+  "亚洲流行": [
+   "asian",
+   "hit"
+  ],
+  "亚的斯": [
+   "addis"
+  ],
+  "亡伤": [
+   "esm"
+  ],
+  "亡伤害": [
+   "esm"
+  ],
+  "亡伤害呻": [
+   "esm"
+  ],
+  "亡击": [
+   "esm"
+  ],
+  "亡击扁": [
+   "esm"
+  ],
+  "亡击扁扁": [
+   "esm"
+  ],
+  "亡命中发": [
+   "esm",
+   "balor"
+  ],
+  "交响": [
+   "symphony"
+  ],
+  "交谈": [
+   "conversation",
+   "talking"
+  ],
+  "交通湿": [
+   "traffic-wet-snow-city"
+  ],
+  "交通湿雪": [
+   "traffic-wet-snow-city"
+  ],
+  "产完": [
+   "production",
+   "complete"
+  ],
+  "产完成": [
+   "production",
+   "complete"
+  ],
+  "亨奇曼一": [
+   "esm"
+  ],
+  "亮的嗖": [
+   "bright",
+   "whoosh"
+  ],
+  "亮的嗖嗖": [
+   "bright",
+   "whoosh"
+  ],
+  "人呼呼": [
+   "whoosh"
+  ],
+  "人呼呼声": [
+   "whoosh"
+  ],
+  "人声": [
+   "vocal"
+  ],
+  "人声兽": [
+   "esm"
+  ],
+  "人声兽人": [
+   "esm"
+  ],
+  "人声凯": [
+   "esm"
+  ],
+  "人声凯尔": [
+   "esm"
+  ],
+  "人声叛": [
+   "esm"
+  ],
+  "人声叛逆": [
+   "esm"
+  ],
+  "人声外": [
+   "esm",
+   "oneshot"
+  ],
+  "人声外星": [
+   "esm",
+   "oneshot"
+  ],
+  "人声幽": [
+   "esm"
+  ],
+  "人声幽灵": [
+   "esm"
+  ],
+  "人声怀": [
+   "esm"
+  ],
+  "人声怀特": [
+   "esm"
+  ],
+  "人声摇滚": [
+   "esm"
+  ],
+  "人声模": [
+   "esm"
+  ],
+  "人声模拟": [
+   "esm"
+  ],
+  "人声黑": [
+   "esm"
+  ],
+  "人声黑魔": [
+   "esm"
+  ],
+  "人大": [
+   "esm",
+   "oneshot"
+  ],
+  "人大伤": [
+   "esm",
+   "oneshot"
+  ],
+  "人大伤害": [
+   "esm",
+   "oneshot"
+  ],
+  "人大懒": [
+   "esm",
+   "oneshot"
+  ],
+  "人大懒散": [
+   "esm",
+   "oneshot"
+  ],
+  "人大攻": [
+   "esm",
+   "oneshot"
+  ],
+  "人大攻击": [
+   "esm",
+   "oneshot"
+  ],
+  "人大死": [
+   "esm",
+   "oneshot"
+  ],
+  "人大死亡": [
+   "esm",
+   "oneshot"
+  ],
+  "人大闲": [
+   "esm",
+   "oneshot"
+  ],
+  "人大闲置": [
+   "esm",
+   "oneshot"
+  ],
+  "人小": [
+   "esm"
+  ],
+  "人小伤": [
+   "esm",
+   "oneshot"
+  ],
+  "人小伤害": [
+   "esm",
+   "oneshot"
+  ],
+  "人小懒": [
+   "esm",
+   "oneshot"
+  ],
+  "人小懒虫": [
+   "esm",
+   "oneshot"
+  ],
+  "人小攻": [
+   "esm",
+   "oneshot"
+  ],
+  "人小攻击": [
+   "esm",
+   "oneshot"
+  ],
+  "人小死": [
+   "esm",
+   "oneshot"
+  ],
+  "人小死亡": [
+   "esm",
+   "oneshot"
+  ],
+  "人形": [
+   "esm"
+  ],
+  "人形巨": [
+   "esm"
+  ],
+  "人形巨魔": [
+   "esm"
+  ],
+  "人怪": [
+   "esm"
+  ],
+  "人怪物": [
+   "esm"
+  ],
+  "人怪物攻": [
+   "esm"
+  ],
+  "人怪物死": [
+   "esm"
+  ],
+  "人怪物痛": [
+   "esm"
+  ],
+  "人撞": [
+   "robot",
+   "impact"
+  ],
+  "人撞击": [
+   "robot",
+   "impact"
+  ],
+  "人机强": [
+   "esm"
+  ],
+  "人机强烈": [
+   "esm"
+  ],
+  "人气": [
+   "esm",
+   "oneshot"
+  ],
+  "人气闸": [
+   "esm",
+   "oneshot"
+  ],
+  "人气闸关": [
+   "esm",
+   "oneshot"
+  ],
+  "人气闸开": [
+   "esm",
+   "oneshot"
+  ],
+  "人游戏发": [
+   "esm",
+   "oneshot"
+  ],
+  "人游戏有": [
+   "esm",
+   "oneshot"
+  ],
+  "人游戏足": [
+   "esm",
+   "oneshot"
+  ],
+  "人激光射": [
+   "esm",
+   "oneshot"
+  ],
+  "人激光爆": [
+   "esm",
+   "oneshot"
+  ],
+  "人猎": [
+   "esm",
+   "oneshot"
+  ],
+  "人猎人": [
+   "esm",
+   "oneshot"
+  ],
+  "人猎人伤": [
+   "esm",
+   "oneshot"
+  ],
+  "人猎人攻": [
+   "esm",
+   "oneshot"
+  ],
+  "人猎人死": [
+   "esm",
+   "oneshot"
+  ],
+  "人猎人空": [
+   "esm",
+   "oneshot"
+  ],
+  "人生": [
+   "esm"
+  ],
+  "人生物": [
+   "esm"
+  ],
+  "人生物机": [
+   "esm"
+  ],
+  "人电缆": [
+   "esm",
+   "oneshot"
+  ],
+  "人电缆拾": [
+   "esm",
+   "oneshot"
+  ],
+  "人电缆放": [
+   "esm",
+   "oneshot"
+  ],
+  "人空闲": [
+   "esm",
+   "oneshot"
+  ],
+  "人类人": [
+   "esm"
+  ],
+  "人类人生": [
+   "esm"
+  ],
+  "人类昆": [
+   "esm",
+   "oneshot"
+  ],
+  "人类昆虫": [
+   "esm",
+   "oneshot"
+  ],
+  "人群": [
+   "crowd",
+   "people"
+  ],
+  "人菜": [
+   "robotic",
+   "menu"
+  ],
+  "人菜单": [
+   "robotic",
+   "menu"
+  ],
+  "人货": [
+   "esm",
+   "oneshot"
+  ],
+  "人货币": [
+   "esm",
+   "oneshot"
+  ],
+  "人货币收": [
+   "esm",
+   "oneshot"
+  ],
+  "人过渡深": [
+   "esm",
+   "oneshot"
+  ],
+  "人通知": [
+   "notification"
+  ],
+  "人部": [
+   "esm",
+   "oneshot"
+  ],
+  "人部件": [
+   "esm",
+   "oneshot"
+  ],
+  "人部件拾": [
+   "esm",
+   "oneshot"
+  ],
+  "人门保": [
+   "esm",
+   "oneshot"
+  ],
+  "人门保险": [
+   "esm",
+   "oneshot"
+  ],
+  "人门拱": [
+   "esm",
+   "oneshot"
+  ],
+  "人门拱顶": [
+   "esm",
+   "oneshot"
+  ],
+  "什么": [
+   "what"
+  ],
+  "什么男性": [
+   "esm"
+  ],
+  "什之": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "什之剑": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "什之剑命": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "什之剑重": [
+   "sword-khopesh-hits-hard"
+  ],
+  "仓滚动": [
+   "door-barn-rolling-metal"
+  ],
+  "仓滚动金": [
+   "door-barn-rolling-metal"
+  ],
+  "仓滚木": [
+   "door-barn-rolling-wood",
+   "bang"
+  ],
+  "仓滚木棒": [
+   "door-barn-rolling-wood"
+  ],
+  "仓滚长": [
+   "door-barn-rolling-long"
+  ],
+  "仓滚长滚": [
+   "door-barn-rolling-long"
+  ],
+  "他们": [
+   "they"
+  ],
+  "代的文": [
+   "type",
+   "writing"
+  ],
+  "代的文字": [
+   "type",
+   "writing"
+  ],
+  "代龙": [
+   "esm"
+  ],
+  "代龙怪": [
+   "esm"
+  ],
+  "以置": [
+   "unbelievable",
+   "notification"
+  ],
+  "以置信": [
+   "unbelievable",
+   "notification"
+  ],
+  "以置信的": [
+   "unbelievable",
+   "notification"
+  ],
+  "们男性": [
+   "esm"
+  ],
+  "们男性表": [
+   "esm"
+  ],
+  "仰点": [
+   "pitchy",
+   "click"
+  ],
+  "仰点击": [
+   "pitchy",
+   "click"
+  ],
+  "件拾": [
+   "esm",
+   "oneshot"
+  ],
+  "件拾取": [
+   "esm",
+   "oneshot"
+  ],
+  "任何": [
+   "any"
+  ],
+  "仿怪": [
+   "esm"
+  ],
+  "仿怪物": [
+   "esm"
+  ],
+  "众人说话": [
+   "crowd",
+   "talking",
+   "chatter",
+   "voices"
+  ],
+  "众汽": [
+   "car-vw"
+  ],
+  "众汽车": [
+   "car-vw"
+  ],
+  "众汽车高": [
+   "car-vw"
+  ],
+  "众高": [
+   "car-vw"
+  ],
+  "众高尔": [
+   "car-vw"
+  ],
+  "众高尔夫": [
+   "car-vw"
+  ],
+  "优美的": [
+   "melodic",
+   "win"
+  ],
+  "伙在": [
+   "esm"
+  ],
+  "伟大": [
+   "great"
+  ],
+  "传奇": [
+   "legend"
+  ],
+  "传说": [
+   "tale"
+  ],
+  "伤医": [
+   "mvs",
+   "sword-wood-mvs-scrapes-med"
+  ],
+  "伤医疗": [
+   "mvs",
+   "sword-wood-mvs-scrapes-med"
+  ],
+  "伤呻": [
+   "esm"
+  ],
+  "伤呻吟": [
+   "esm"
+  ],
+  "伤害呻": [
+   "esm"
+  ],
+  "伤害呻吟": [
+   "esm"
+  ],
+  "伤害打": [
+   "esm"
+  ],
+  "伤害打架": [
+   "esm"
+  ],
+  "伤序": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "伤序列": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "伤序列短": [
+   "sword-archer-hits-scrapes-seq-short"
+  ],
+  "伤序列长": [
+   "sword-archer-hits-scrapes-seq-long"
+  ],
+  "伤打": [
+   "esm"
+  ],
+  "伤打架": [
+   "esm"
+  ],
+  "伤打架咕": [
+   "esm"
+  ],
+  "伤男性": [
+   "esm"
+  ],
+  "伦敦": [
+   "subway-london",
+   "london"
+  ],
+  "伦敦地": [
+   "subway-london"
+  ],
+  "伦敦地铁": [
+   "subway-london"
+  ],
+  "伺服移": [
+   "servo-moving"
+  ],
+  "伺服移动": [
+   "servo-moving"
+  ],
+  "低关": [
+   "fan-japanese-low-close-bumpy"
+  ],
+  "低关闭": [
+   "fan-japanese-low-close-bumpy"
+  ],
+  "低关闭颠": [
+   "fan-japanese-low-close-bumpy"
+  ],
+  "低层": [
+   "low",
+   "rise"
+  ],
+  "低沉": [
+   "low"
+  ],
+  "低音提示": [
+   "bass",
+   "clue"
+  ],
+  "低音混": [
+   "esm"
+  ],
+  "低音混合": [
+   "esm"
+  ],
+  "低频颤": [
+   "fan-japanese-low-wave-flutter"
+  ],
+  "低频颤振": [
+   "fan-japanese-low-wave-flutter"
+  ],
+  "何处": [
+   "where"
+  ],
+  "何时": [
+   "when"
+  ],
+  "何计": [
+   "geometric",
+   "calculations"
+  ],
+  "何计算": [
+   "geometric",
+   "calculations"
+  ],
+  "作光": [
+   "esm",
+   "oneshot"
+  ],
+  "作光子": [
+   "esm",
+   "oneshot"
+  ],
+  "作光子充": [
+   "esm",
+   "oneshot"
+  ],
+  "作变": [
+   "action",
+   "morph"
+  ],
+  "作变形": [
+   "action",
+   "morph"
+  ],
+  "作响关": [
+   "door-wood-worn-creaky-close-slam"
+  ],
+  "作响关闭": [
+   "door-wood-worn-creaky-close-slam"
+  ],
+  "作响地": [
+   "door-wood-worn-creaks-open"
+  ],
+  "作响摆": [
+   "mvs",
+   "door-wood-worn-creaks-swing"
+  ],
+  "作响摆动": [
+   "mvs",
+   "door-wood-worn-creaks-swing"
+  ],
+  "作响的油": [
+   "food-sizzle-oil-french"
+  ],
+  "作地": [
+   "esm",
+   "oneshot"
+  ],
+  "作地中": [
+   "esm",
+   "oneshot"
+  ],
+  "作地中海": [
+   "esm",
+   "oneshot"
+  ],
+  "你好": [
+   "wav-iconic",
+   "hi"
+  ],
+  "你的": [
+   "your"
+  ],
+  "你看": [
+   "esm"
+  ],
+  "佩什": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "佩什之": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "佩什之剑": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "使球": [
+   "pb"
+  ],
+  "使球单": [
+   "pb",
+   "gun-angel-balls-single"
+  ],
+  "使球单打": [
+   "pb",
+   "gun-angel-balls-single"
+  ],
+  "使球爆": [
+   "pb",
+   "gun-angel-balls-burst"
+  ],
+  "使球爆炸": [
+   "pb",
+   "gun-angel-balls-burst"
+  ],
+  "使空": [
+   "pb"
+  ],
+  "便器": [
+   "urinal-flush-watery"
+  ],
+  "便器冲": [
+   "urinal-flush-watery"
+  ],
+  "便器冲洗": [
+   "urinal-flush-watery"
+  ],
+  "俏皮": [
+   "playful"
+  ],
+  "信念": [
+   "faith"
+  ],
+  "信的": [
+   "unbelievable",
+   "notification"
+  ],
+  "信的通": [
+   "unbelievable",
+   "notification"
+  ],
+  "信的通知": [
+   "unbelievable",
+   "notification"
+  ],
+  "修理车": [
+   "vehicle"
+  ],
+  "修理车辆": [
+   "vehicle"
+  ],
+  "俯仰点": [
+   "pitchy",
+   "click"
+  ],
+  "俯仰点击": [
+   "pitchy",
+   "click"
+  ],
+  "倒在地": [
+   "dirt",
+   "pour"
+  ],
+  "倒在地上": [
+   "dirt",
+   "pour"
+  ],
+  "倒热": [
+   "water-pour-hot-mug-tea"
+  ],
+  "倒热杯": [
+   "water-pour-hot-mug-tea"
+  ],
+  "倒热杯茶": [
+   "water-pour-hot-mug-tea"
+  ],
+  "倒男": [
+   "esm"
+  ],
+  "倒男性": [
+   "esm"
+  ],
+  "倒纸": [
+   "paper",
+   "pour"
+  ],
+  "假日": [
+   "holiday"
+  ],
+  "做过": [
+   "did"
+  ],
+  "停车制": [
+   "car-golf-parking",
+   "brake"
+  ],
+  "停车制动": [
+   "car-golf-parking",
+   "brake"
+  ],
+  "健康包": [
+   "pack"
+  ],
+  "傀儡": [
+   "esm"
+  ],
+  "傀儡怪": [
+   "esm"
+  ],
+  "傀儡怪物": [
+   "esm"
+  ],
+  "傻气": [
+   "silly"
+  ],
+  "儡怪": [
+   "esm"
+  ],
+  "儡怪物": [
+   "esm"
+  ],
+  "儡怪物痛": [
+   "esm"
+  ],
+  "儿童": [
+   "children",
+   "kids"
+  ],
+  "兄弟": [
+   "brothers",
+   "brother"
+  ],
+  "充满希望": [
+   "hopeful"
+  ],
+  "充电器拾": [
+   "esm",
+   "oneshot"
+  ],
+  "光子充": [
+   "esm",
+   "oneshot"
+  ],
+  "光子充电": [
+   "esm",
+   "oneshot"
+  ],
+  "光爆": [
+   "esm"
+  ],
+  "光爆发": [
+   "esm",
+   "oneshot"
+  ],
+  "光爆发射": [
+   "esm",
+   "oneshot"
+  ],
+  "克兰": [
+   "clangy",
+   "sequence"
+  ],
+  "克兰基": [
+   "clangy",
+   "sequence"
+  ],
+  "克兰基序": [
+   "clangy",
+   "sequence"
+  ],
+  "克失": [
+   "wind-mic",
+   "distortion-violent"
+  ],
+  "克失真": [
+   "wind-mic",
+   "distortion-violent"
+  ],
+  "克风触": [
+   "touch"
+  ],
+  "克风触摸": [
+   "touch"
+  ],
+  "免费": [
+   "wav-free"
+  ],
+  "入气泡短": [
+   "bong-water-pin"
+  ],
+  "入泡": [
+   "bong-water-pin"
+  ],
+  "入泡泡": [
+   "bong-water-pin"
+  ],
+  "入滑": [
+   "slide"
+  ],
+  "入电": [
+   "infused",
+   "charge"
+  ],
+  "入电荷": [
+   "infused",
+   "charge"
+  ],
+  "全部": [
+   "all"
+  ],
+  "公主": [
+   "princess"
+  ],
+  "公室磁": [
+   "office",
+   "tape"
+  ],
+  "公室磁带": [
+   "office",
+   "tape"
+  ],
+  "公开赛慢": [
+   "fan-japanese-open-slow-smooth"
+  ],
+  "公路交": [
+   "traffic-dt-spadina-far"
+  ],
+  "公路交通": [
+   "traffic-dt-spadina-far"
+  ],
+  "兰基": [
+   "clangy",
+   "sequence"
+  ],
+  "兰基序": [
+   "clangy",
+   "sequence"
+  ],
+  "兰基序列": [
+   "clangy",
+   "sequence"
+  ],
+  "共振颤": [
+   "esm"
+  ],
+  "共振颤抖": [
+   "esm"
+  ],
+  "关严": [
+   "fridge-door-close-hard"
+  ],
+  "关灯拉": [
+   "switch-light-pull-metal"
+  ],
+  "关灯拉金": [
+   "switch-light-pull-metal"
+  ],
+  "关短": [
+   "dustbuster-on-off-short"
+  ],
+  "关短路": [
+   "dustbuster-on-off-short"
+  ],
+  "关键动": [
+   "key",
+   "movement"
+  ],
+  "关键动作": [
+   "key",
+   "movement"
+  ],
+  "关键甜": [
+   "key",
+   "sweetner"
+  ],
+  "关键甜味": [
+   "key",
+   "sweetner"
+  ],
+  "关闭": [
+   "off",
+   "close"
+  ],
+  "关闭塑": [
+   "switch-plastic-bubble"
+  ],
+  "关闭塑料": [
+   "switch-plastic-bubble"
+  ],
+  "关闭慢": [
+   "fan-japanese-close-slow-soft"
+  ],
+  "关闭慢软": [
+   "fan-japanese-close-slow-soft"
+  ],
+  "关闭灯": [
+   "fridge-door-close-light"
+  ],
+  "关闭砰": [
+   "door-wood-worn-creaky-close-slam"
+  ],
+  "关闭砰的": [
+   "door-wood-worn-creaky-close-slam"
+  ],
+  "关闭颠": [
+   "fan-japanese-low-close-bumpy"
+  ],
+  "关闭颠簸": [
+   "fan-japanese-low-close-bumpy"
+  ],
+  "具开": [
+   "gadget",
+   "switch"
+  ],
+  "具开关": [
+   "gadget",
+   "switch"
+  ],
+  "具滑动接": [
+   "tool-slipjoint"
+  ],
+  "典型": [
+   "data-scrolling-typical"
+  ],
+  "典硬": [
+   "classic",
+   "coin"
+  ],
+  "典硬币": [
+   "classic",
+   "coin"
+  ],
+  "兽人怪": [
+   "esm"
+  ],
+  "兽人怪物": [
+   "esm"
+  ],
+  "内喷": [
+   "water-spray-int"
+  ],
+  "内喷水": [
+   "water-spray-int"
+  ],
+  "内喷水稳": [
+   "water-spray-int",
+   "car-steady-hard"
+  ],
+  "内开": [
+   "indoor",
+   "switch"
+  ],
+  "内开关": [
+   "indoor",
+   "switch"
+  ],
+  "内由": [
+   "water-spray-int"
+  ],
+  "内由软": [
+   "water-spray-int",
+   "car-by-soft-long"
+  ],
+  "内由软龙": [
+   "water-spray-int",
+   "car-by-soft-long"
+  ],
+  "内软": [
+   "water-spray-int",
+   "car-by-soft-slow"
+  ],
+  "内软慢": [
+   "water-spray-int",
+   "car-by-soft-slow"
+  ],
+  "内部喷": [
+   "water-spray-int"
+  ],
+  "内部喷水": [
+   "water-spray-int"
+  ],
+  "再次": [
+   "again"
+  ],
+  "冒险": [
+   "adventure"
+  ],
+  "写作": [
+   "pencil",
+   "writing"
+  ],
+  "写字": [
+   "writing"
+  ],
+  "冰刮得": [
+   "snow-slide-by-icy",
+   "scrape-smooth"
+  ],
+  "冰刮得光": [
+   "snow-slide-by-icy",
+   "scrape-smooth"
+  ],
+  "冰勺": [
+   "ice",
+   "scoop"
+  ],
+  "冰嘎": [
+   "ice-crunch-crack-impact-feet"
+  ],
+  "冰嘎吱": [
+   "ice-crunch-crack-impact-feet"
+  ],
+  "冰嘎吱嘎": [
+   "ice-crunch-crack-impact-feet"
+  ],
+  "冰奶": [
+   "ice",
+   "shake"
+  ],
+  "冰奶昔": [
+   "ice",
+   "shake"
+  ],
+  "冰岩": [
+   "ice"
+  ],
+  "冰激": [
+   "ice",
+   "shake"
+  ],
+  "冰激凌": [
+   "ice",
+   "shake"
+  ],
+  "冰的足": [
+   "wav-ice",
+   "footstep"
+  ],
+  "冰的足迹": [
+   "wav-ice",
+   "footstep"
+  ],
+  "冰箱门关": [
+   "fridge-door-close-light",
+   "fridge-door-close-hard"
+  ],
+  "冰箱门开": [
+   "fridge-door-open-light"
+  ],
+  "冰箱门打": [
+   "med",
+   "fridge-door-open-med"
+  ],
+  "冰箱门震": [
+   "fridge-door-shakes-rattles"
+  ],
+  "冰脆": [
+   "mvs"
+  ],
+  "冰脆裂": [
+   "mvs"
+  ],
+  "冰脆裂纹": [
+   "mvs"
+  ],
+  "冰裂": [
+   "ice-crunch-crack-splinter"
+  ],
+  "冰裂碎": [
+   "ice-crunch-crack-splinter"
+  ],
+  "冰裂碎片": [
+   "ice-crunch-crack-splinter"
+  ],
+  "冰足": [
+   "wav-ice",
+   "footstep"
+  ],
+  "冰足迹": [
+   "wav-ice",
+   "footstep"
+  ],
+  "冰雪滑": [
+   "snow-slide-by-icy"
+  ],
+  "冰雪滑落": [
+   "snow-slide-by-icy"
+  ],
+  "冲冲击通": [
+   "esm"
+  ],
+  "冲出": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "冲出稳": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "冲出稳定": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "冲击刺砂": [
+   "snow-impact-stab-gritty"
+  ],
+  "冲击喷": [
+   "esm"
+  ],
+  "冲击喷射": [
+   "esm"
+  ],
+  "冲击砂": [
+   "snow-impact-gritty-icy",
+   "scrape"
+  ],
+  "冲击砂砾": [
+   "snow-impact-gritty-icy",
+   "scrape"
+  ],
+  "冲击通": [
+   "esm"
+  ],
+  "冲击通知": [
+   "esm"
+  ],
+  "冲击防": [
+   "esm"
+  ],
+  "冲击防御": [
+   "esm"
+  ],
+  "冲影": [
+   "esm"
+  ],
+  "冲影响": [
+   "esm"
+  ],
+  "冲影响通": [
+   "esm"
+  ],
+  "冲水动": [
+   "toilet-flush-power-glugs"
+  ],
+  "冲水动力": [
+   "toilet-flush-power-glugs"
+  ],
+  "冲水呻": [
+   "waverley",
+   "toilet-waverley-flush-groan"
+  ],
+  "冲水呻吟": [
+   "waverley",
+   "toilet-waverley-flush-groan"
+  ],
+  "冲洗": [
+   "urinal-flush-watery"
+  ],
+  "冲洗水": [
+   "urinal-flush-watery"
+  ],
+  "几何": [
+   "geometric",
+   "calculations"
+  ],
+  "几何计": [
+   "geometric",
+   "calculations"
+  ],
+  "几何计算": [
+   "geometric",
+   "calculations"
+  ],
+  "凯尔": [
+   "esm"
+  ],
+  "凯尔比": [
+   "esm"
+  ],
+  "凯尔比怪": [
+   "esm"
+  ],
+  "凯尔派": [
+   "esm"
+  ],
+  "凯尔派怪": [
+   "esm"
+  ],
+  "凸不": [
+   "snow-slide-by-icy",
+   "scrape-bumpy"
+  ],
+  "凸不平": [
+   "snow-slide-by-icy",
+   "scrape-bumpy"
+  ],
+  "凹凸": [
+   "snow-slide-by-icy",
+   "scrape-bumpy"
+  ],
+  "凹凸不": [
+   "snow-slide-by-icy",
+   "scrape-bumpy"
+  ],
+  "凹凸不平": [
+   "snow-slide-by-icy",
+   "scrape-bumpy"
+  ],
+  "出吸": [
+   "bong-water-pin"
+  ],
+  "出吸入": [
+   "bong-water-pin"
+  ],
+  "出吸入气": [
+   "bong-water-pin"
+  ],
+  "出的": [
+   "esm"
+  ],
+  "出的话": [
+   "esm"
+  ],
+  "击中咆": [
+   "esm"
+  ],
+  "击中咆哮": [
+   "esm"
+  ],
+  "击中火": [
+   "match-strikes-flint-no",
+   "fire"
+  ],
+  "击中火石": [
+   "match-strikes-flint-no",
+   "fire"
+  ],
+  "击乐器通": [
+   "percussion",
+   "notification"
+  ],
+  "击了": [
+   "flam",
+   "newspaper-hit-flam-hard"
+  ],
+  "击击中强": [
+   "esm",
+   "oneshot"
+  ],
+  "击刺砂": [
+   "snow-impact-stab-gritty"
+  ],
+  "击刺砂砾": [
+   "snow-impact-stab-gritty"
+  ],
+  "击喷": [
+   "esm"
+  ],
+  "击喷射": [
+   "esm"
+  ],
+  "击多汁湿": [
+   "esm"
+  ],
+  "击并": [
+   "click",
+   "slide"
+  ],
+  "击并单": [
+   "click",
+   "slide"
+  ],
+  "击并单击": [
+   "click",
+   "slide"
+  ],
+  "击强光": [
+   "esm",
+   "oneshot"
+  ],
+  "击扁": [
+   "esm"
+  ],
+  "击扁扁": [
+   "esm"
+  ],
+  "击扁扁扁": [
+   "esm"
+  ],
+  "击摧": [
+   "esm"
+  ],
+  "击摧毁": [
+   "esm"
+  ],
+  "击故障远": [
+   "esm",
+   "oneshot"
+  ],
+  "击死": [
+   "esm"
+  ],
+  "击死亡": [
+   "esm"
+  ],
+  "击死亡伤": [
+   "esm"
+  ],
+  "击男性": [
+   "esm"
+  ],
+  "击砂": [
+   "snow-impact-gritty-icy",
+   "scrape"
+  ],
+  "击砂砾": [
+   "snow-impact-gritty-icy",
+   "scrape"
+  ],
+  "击砂砾状": [
+   "snow-impact-gritty-icy",
+   "scrape"
+  ],
+  "击重新": [
+   "esm",
+   "oneshot"
+  ],
+  "击重新加": [
+   "esm",
+   "oneshot"
+  ],
+  "击防": [
+   "esm"
+  ],
+  "击防御": [
+   "esm"
+  ],
+  "刀有机的": [
+   "esm"
+  ],
+  "分子": [
+   "esm"
+  ],
+  "分钟": [
+   "minute"
+  ],
+  "列短": [
+   "sword-archer-hits-scrapes-seq-short"
+  ],
+  "列长": [
+   "sword-archer-hits-scrapes-seq-long"
+  ],
+  "利刺耳": [
+   "esm",
+   "oneshot"
+  ],
+  "利刺耳可": [
+   "esm",
+   "oneshot"
+  ],
+  "利欢": [
+   "esm"
+  ],
+  "利欢呼": [
+   "esm"
+  ],
+  "利滚": [
+   "skateboard-olly-rolling-moves"
+  ],
+  "利滚动": [
+   "skateboard-olly-rolling-moves"
+  ],
+  "利滚动动": [
+   "skateboard-olly-rolling-moves"
+  ],
+  "利站": [
+   "skateboard-olly-standing"
+  ],
+  "利纸": [
+   "foley-cardboard-unwrap"
+  ],
+  "利纸板": [
+   "foley-cardboard-unwrap"
+  ],
+  "刮伤医": [
+   "mvs",
+   "sword-wood-mvs-scrapes-med"
+  ],
+  "刮伤医疗": [
+   "mvs",
+   "sword-wood-mvs-scrapes-med"
+  ],
+  "刮得": [
+   "snow-slide-by-icy"
+  ],
+  "刮得光": [
+   "snow-slide-by-icy",
+   "scrape-smooth"
+  ],
+  "刮得光滑": [
+   "snow-slide-by-icy",
+   "scrape-smooth"
+  ],
+  "刮得凹": [
+   "snow-slide-by-icy",
+   "scrape-bumpy"
+  ],
+  "刮得凹凸": [
+   "snow-slide-by-icy",
+   "scrape-bumpy"
+  ],
+  "刮硬": [
+   "mvs",
+   "sword-wood-mvs-scrapes-paper-hard"
+  ],
+  "刮硬纸": [
+   "mvs",
+   "sword-wood-mvs-scrapes-paper-hard"
+  ],
+  "制作光": [
+   "esm",
+   "oneshot"
+  ],
+  "制作光子": [
+   "esm",
+   "oneshot"
+  ],
+  "制作地": [
+   "esm",
+   "oneshot"
+  ],
+  "制作地中": [
+   "esm",
+   "oneshot"
+  ],
+  "制作机器": [
+   "esm"
+  ],
+  "制动器": [
+   "car-golf-parking",
+   "brake"
+  ],
+  "制皮": [
+   "wooden",
+   "pickup"
+  ],
+  "制皮卡": [
+   "wooden",
+   "pickup"
+  ],
+  "制科": [
+   "esm",
+   "oneshot"
+  ],
+  "制科幻": [
+   "esm",
+   "oneshot"
+  ],
+  "制科幻宇": [
+   "esm",
+   "oneshot"
+  ],
+  "制论过": [
+   "cybernetic",
+   "overload"
+  ],
+  "制论过载": [
+   "cybernetic",
+   "overload"
+  ],
+  "刷牙": [
+   "brushing",
+   "teeth"
+  ],
+  "刺砂": [
+   "snow-impact-stab-gritty"
+  ],
+  "刺砂砾": [
+   "snow-impact-stab-gritty"
+  ],
+  "刺耳可": [
+   "esm",
+   "oneshot"
+  ],
+  "刺耳可怕": [
+   "esm",
+   "oneshot"
+  ],
+  "刺耳的科": [
+   "esm",
+   "oneshot"
+  ],
+  "削铅": [
+   "sharpen",
+   "pencil"
+  ],
+  "削铅笔": [
+   "sharpen",
+   "pencil"
+  ],
+  "前奏": [
+   "intro"
+  ],
+  "前方": [
+   "ahead"
+  ],
+  "剑命": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "剑命中": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "剑命中擦": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "剑嗖": [
+   "sword"
+  ],
+  "剑嗖嗖": [
+   "sword"
+  ],
+  "剑宽重": [
+   "sword-broad-hits-hard"
+  ],
+  "剑宽重击": [
+   "sword-broad-hits-hard"
+  ],
+  "剑射手命": [
+   "sword-archer-hits-scrapes-seq-med"
+  ],
+  "剑拔弩": [
+   "draw"
+  ],
+  "剑拔弩张": [
+   "draw"
+  ],
+  "剑术快": [
+   "sword-schwing-fast"
+  ],
+  "剑术快速": [
+   "sword-schwing-fast"
+  ],
+  "剑术片": [
+   "sword-schwing-slice-strong-high",
+   "sword-schwing-slice-strong"
+  ],
+  "剑术片强": [
+   "sword-schwing-slice-strong-high",
+   "sword-schwing-slice-strong"
+  ],
+  "剑片强": [
+   "sword-schwing-slice-strong"
+  ],
+  "剑片强力": [
+   "sword-schwing-slice-strong"
+  ],
+  "剑重": [
+   "sword-khopesh-hits-hard"
+  ],
+  "剑重击": [
+   "sword-khopesh-hits-hard"
+  ],
+  "剑钩": [
+   "sword-med"
+  ],
+  "剑飞": [
+   "sword-schwing-fast-thin"
+  ],
+  "剑飞快": [
+   "sword-schwing-fast-thin"
+  ],
+  "剑飞快瘦": [
+   "sword-schwing-fast-thin"
+  ],
+  "剑鲁": [
+   "sword-ruby-schwing"
+  ],
+  "剑鲁比": [
+   "sword-ruby-schwing"
+  ],
+  "剑鲁比施": [
+   "sword-ruby-schwing"
+  ],
+  "剧情": [
+   "drama"
+  ],
+  "剪纸": [
+   "paper"
+  ],
+  "剪辑": [
+   "edit"
+  ],
+  "力学": [
+   "mechanical",
+   "mechinisim"
+  ],
+  "力胶": [
+   "toilet-flush-power-glugs"
+  ],
+  "力量": [
+   "strength",
+   "power"
+  ],
+  "办公室磁": [
+   "office",
+   "tape"
+  ],
+  "功的声": [
+   "esm"
+  ],
+  "功的声音": [
+   "esm"
+  ],
+  "加州": [
+   "california"
+  ],
+  "加载子": [
+   "wav-load",
+   "bullet"
+  ],
+  "加载子弹": [
+   "wav-load",
+   "bullet"
+  ],
+  "动作": [
+   "action"
+  ],
+  "动作变": [
+   "action",
+   "morph"
+  ],
+  "动作变形": [
+   "action",
+   "morph"
+  ],
+  "动典": [
+   "data-scrolling-typical"
+  ],
+  "动典型": [
+   "data-scrolling-typical"
+  ],
+  "动力胶": [
+   "toilet-flush-power-glugs"
+  ],
+  "动动作": [
+   "skateboard-olly-rolling-moves"
+  ],
+  "动卡": [
+   "servo-moving"
+  ],
+  "动卡车": [
+   "servo-moving"
+  ],
+  "动卡车长": [
+   "servo-moving",
+   "truck-long"
+  ],
+  "动呼": [
+   "whoosh"
+  ],
+  "动呼呼": [
+   "whoosh"
+  ],
+  "动嘎": [
+   "fridge-door-shakes-rattles"
+  ],
+  "动嘎嘎": [
+   "fridge-door-shakes-rattles"
+  ],
+  "动嘎嘎作": [
+   "fridge-door-shakes-rattles"
+  ],
+  "动手枪双": [
+   "esm",
+   "oneshot"
+  ],
+  "动手枪重": [
+   "esm",
+   "oneshot"
+  ],
+  "动接": [
+   "tool-slipjoint"
+  ],
+  "动接头": [
+   "tool-slipjoint"
+  ],
+  "动接头钳": [
+   "tool-slipjoint"
+  ],
+  "动版": [
+   "weedwacker",
+   "weedwacker-start-rev-off"
+  ],
+  "动版本": [
+   "weedwacker",
+   "weedwacker-start-rev-off"
+  ],
+  "动画呼": [
+   "animation"
+  ],
+  "动画嗖": [
+   "animation"
+  ],
+  "动画嗖嗖": [
+   "animation"
+  ],
+  "动的燃": [
+   "fluttering",
+   "fuel"
+  ],
+  "动的燃料": [
+   "fluttering",
+   "fuel"
+  ],
+  "动金属叮": [
+   "door-barn-rolling-metal"
+  ],
+  "劫犯": [
+   "esm"
+  ],
+  "劫犯暴": [
+   "esm"
+  ],
+  "劫犯暴徒": [
+   "esm"
+  ],
+  "劫犯犯": [
+   "esm"
+  ],
+  "劫犯犯罪": [
+   "esm"
+  ],
+  "劫犯罪": [
+   "esm"
+  ],
+  "劫犯罪分": [
+   "esm"
+  ],
+  "劫犯罪团": [
+   "esm"
+  ],
+  "劫犯罪暴": [
+   "esm"
+  ],
+  "劫罪": [
+   "esm"
+  ],
+  "劫罪犯": [
+   "esm"
+  ],
+  "劫罪犯暴": [
+   "esm"
+  ],
+  "勇敢": [
+   "brave"
+  ],
+  "勇气": [
+   "courage"
+  ],
+  "包机把": [
+   "toaster-handle"
+  ],
+  "包机把手": [
+   "toaster-handle"
+  ],
+  "包机蜂": [
+   "toaster-buzzer-short-handle"
+  ],
+  "包机蜂鸣": [
+   "toaster-buzzer-short-handle"
+  ],
+  "包装破": [
+   "package",
+   "break"
+  ],
+  "包装破损": [
+   "package",
+   "break"
+  ],
+  "匪犯": [
+   "esm"
+  ],
+  "匪犯罪": [
+   "esm"
+  ],
+  "匪犯罪暴": [
+   "esm"
+  ],
+  "匹撕": [
+   "cloth",
+   "rip"
+  ],
+  "匹撕裂": [
+   "cloth",
+   "rip"
+  ],
+  "升链发": [
+   "lift-chains-rattle-short"
+  ],
+  "升链发出": [
+   "lift-chains-rattle-short"
+  ],
+  "升链吱": [
+   "mvs"
+  ],
+  "升链吱吱": [
+   "mvs"
+  ],
+  "升降理": [
+   "ecu"
+  ],
+  "升降理疗": [
+   "ecu"
+  ],
+  "午后": [
+   "afternoon"
+  ],
+  "午夜": [
+   "midnight"
+  ],
+  "华尔兹": [
+   "waltz"
+  ],
+  "单击并": [
+   "click",
+   "slide"
+  ],
+  "单击并单": [
+   "click",
+   "slide"
+  ],
+  "单击幻": [
+   "click",
+   "slide"
+  ],
+  "单击幻灯": [
+   "click",
+   "slide"
+  ],
+  "单发声": [
+   "esm"
+  ],
+  "单发声带": [
+   "esm",
+   "balor"
+  ],
+  "单发声音": [
+   "esm"
+  ],
+  "单发格": [
+   "esm"
+  ],
+  "单发格斗": [
+   "esm"
+  ],
+  "单口": [
+   "esm"
+  ],
+  "单口对": [
+   "esm"
+  ],
+  "单口对白": [
+   "esm"
+  ],
+  "单枪发": [
+   "esm"
+  ],
+  "单枪发声": [
+   "esm"
+  ],
+  "单音": [
+   "esm"
+  ],
+  "单音口": [
+   "esm"
+  ],
+  "单音口语": [
+   "esm"
+  ],
+  "卡车长": [
+   "servo-moving",
+   "truck-long"
+  ],
+  "卡选": [
+   "select"
+  ],
+  "卡选择": [
+   "select"
+  ],
+  "卡通": [
+   "cartoon"
+  ],
+  "印度": [
+   "india"
+  ],
+  "厕所冲": [
+   "toilet",
+   "flush"
+  ],
+  "厕所冲水": [
+   "toilet",
+   "flush"
+  ],
+  "原声": [
+   "acoustic"
+  ],
+  "原声带": [
+   "soundtrack"
+  ],
+  "去扭": [
+   "losing",
+   "torque"
+  ],
+  "去扭矩": [
+   "losing",
+   "torque"
+  ],
+  "友男性": [
+   "esm"
+  ],
+  "双电": [
+   "esm",
+   "oneshot"
+  ],
+  "双电荷": [
+   "esm",
+   "oneshot"
+  ],
+  "发人声叛": [
+   "esm"
+  ],
+  "发人声呐": [
+   "esm",
+   "rogue"
+  ],
+  "发人声怀": [
+   "esm"
+  ],
+  "发人声摇": [
+   "esm"
+  ],
+  "发人声模": [
+   "esm"
+  ],
+  "发光": [
+   "glowing"
+  ],
+  "发发声呼": [
+   "esm"
+  ],
+  "发声凯": [
+   "esm"
+  ],
+  "发声凯尔": [
+   "esm"
+  ],
+  "发声古": [
+   "esm"
+  ],
+  "发声古代": [
+   "esm"
+  ],
+  "发声呼吸": [
+   "esm"
+  ],
+  "发声外": [
+   "esm",
+   "oneshot"
+  ],
+  "发声外星": [
+   "esm",
+   "oneshot"
+  ],
+  "发声对": [
+   "esm"
+  ],
+  "发声对话": [
+   "esm"
+  ],
+  "发声带": [
+   "esm",
+   "balor"
+  ],
+  "发声模": [
+   "esm"
+  ],
+  "发声模仿": [
+   "esm"
+  ],
+  "发声猫": [
+   "esm"
+  ],
+  "发声猫头": [
+   "esm"
+  ],
+  "发声白": [
+   "esm"
+  ],
+  "发声白痴": [
+   "esm"
+  ],
+  "发声竖": [
+   "esm"
+  ],
+  "发声竖琴": [
+   "esm"
+  ],
+  "发声蜘": [
+   "esm"
+  ],
+  "发声蜘蛛": [
+   "esm"
+  ],
+  "发声音": [
+   "esm"
+  ],
+  "发声音模": [
+   "esm"
+  ],
+  "发格": [
+   "esm"
+  ],
+  "发格斗": [
+   "esm"
+  ],
+  "发现": [
+   "finding",
+   "found"
+  ],
+  "发现男性": [
+   "esm"
+  ],
+  "受伤呻": [
+   "esm"
+  ],
+  "受伤呻吟": [
+   "esm"
+  ],
+  "受伤打": [
+   "esm"
+  ],
+  "受伤打架": [
+   "esm"
+  ],
+  "变异的": [
+   "mutated"
+  ],
+  "变异的触": [
+   "mutated",
+   "touch"
+  ],
+  "变形呼": [
+   "morph",
+   "whoosh"
+  ],
+  "变形呼呼": [
+   "morph",
+   "whoosh"
+  ],
+  "变形鞭": [
+   "morph",
+   "whip"
+  ],
+  "变形鞭子": [
+   "morph",
+   "whip"
+  ],
+  "变形项": [
+   "morph",
+   "item"
+  ],
+  "口哨": [
+   "whistle"
+  ],
+  "口对": [
+   "esm"
+  ],
+  "口对白": [
+   "esm"
+  ],
+  "口对白我": [
+   "esm"
+  ],
+  "口对白这": [
+   "esm"
+  ],
+  "口语": [
+   "esm"
+  ],
+  "古代龙": [
+   "esm"
+  ],
+  "古代龙怪": [
+   "esm"
+  ],
+  "古典": [
+   "classical"
+  ],
+  "古巡": [
+   "bicycle-retro"
+  ],
+  "古巡洋": [
+   "bicycle-retro"
+  ],
+  "古巡洋舰": [
+   "bicycle-retro"
+  ],
+  "古老": [
+   "ancient"
+  ],
+  "古龙": [
+   "esm"
+  ],
+  "古龙怪": [
+   "esm"
+  ],
+  "只是": [
+   "just"
+  ],
+  "叫啁啾死": [
+   "esm"
+  ],
+  "叫尖": [
+   "esm"
+  ],
+  "叫尖叫": [
+   "esm"
+  ],
+  "叫尖叫愤": [
+   "esm"
+  ],
+  "叫尖叫疼": [
+   "esm"
+  ],
+  "叫愤": [
+   "esm"
+  ],
+  "叫愤怒": [
+   "esm"
+  ],
+  "叫愤怒战": [
+   "esm"
+  ],
+  "叫疼": [
+   "esm"
+  ],
+  "叫疼痛": [
+   "esm"
+  ],
+  "叫疼痛受": [
+   "esm"
+  ],
+  "叭长": [
+   "car-vw",
+   "golf-horn-long"
+  ],
+  "可怕的毒": [
+   "esm"
+  ],
+  "可能": [
+   "could"
+  ],
+  "可见": [
+   "visible"
+  ],
+  "台灯": [
+   "desk",
+   "lamp"
+  ],
+  "史诗": [
+   "epic"
+  ],
+  "叶片": [
+   "wheel-spin-rollerblade-gritty"
+  ],
+  "号公": [
+   "traffic-dt-spadina-far"
+  ],
+  "号公路": [
+   "traffic-dt-spadina-far"
+  ],
+  "号公路交": [
+   "traffic-dt-spadina-far"
+  ],
+  "号笔": [
+   "marker"
+  ],
+  "号笔刷": [
+   "marker",
+   "swipe"
+  ],
+  "号笔轻": [
+   "marker",
+   "swipe"
+  ],
+  "号笔轻击": [
+   "marker",
+   "swipe"
+  ],
+  "号罐": [
+   "can",
+   "opener-front-runs-no"
+  ],
+  "号角": [
+   "horn"
+  ],
+  "号角警": [
+   "esm"
+  ],
+  "吃的声": [
+   "eating",
+   "voice"
+  ],
+  "吃的声音": [
+   "eating",
+   "voice"
+  ],
+  "合唱": [
+   "choir",
+   "chorus"
+  ],
+  "合成器": [
+   "synth",
+   "synthesizer"
+  ],
+  "吉他": [
+   "guitar"
+  ],
+  "名字": [
+   "name"
+  ],
+  "名男性": [
+   "esm"
+  ],
+  "后院": [
+   "stone"
+  ],
+  "吗男性": [
+   "esm"
+  ],
+  "吗男性表": [
+   "esm"
+  ],
+  "吟伤": [
+   "esm",
+   "balor"
+  ],
+  "吟伤害": [
+   "esm",
+   "balor"
+  ],
+  "吟伤害死": [
+   "esm",
+   "balor"
+  ],
+  "吟呻吟尖": [
+   "esm"
+  ],
+  "吠陀": [
+   "vedgitation"
+  ],
+  "吠陀嘎": [
+   "vedgitation",
+   "crunch"
+  ],
+  "吠陀嘎吱": [
+   "vedgitation",
+   "crunch"
+  ],
+  "吠陀撕": [
+   "vedgitation",
+   "rip"
+  ],
+  "吠陀撕裂": [
+   "vedgitation",
+   "rip"
+  ],
+  "吠陀皮": [
+   "vedgitation",
+   "peel"
+  ],
+  "吠陀运": [
+   "movement",
+   "vedgitation"
+  ],
+  "吠陀运动": [
+   "movement",
+   "vedgitation"
+  ],
+  "启动版": [
+   "weedwacker",
+   "weedwacker-start-rev-off"
+  ],
+  "启动版本": [
+   "weedwacker",
+   "weedwacker-start-rev-off"
+  ],
+  "启灯": [
+   "fridge-door-open-light"
+  ],
+  "吱作响关": [
+   "door-wood-worn-creaky-close-slam"
+  ],
+  "吱作响地": [
+   "door-wood-worn-creaks-open"
+  ],
+  "吱作响摆": [
+   "mvs",
+   "door-wood-worn-creaks-swing"
+  ],
+  "吱嘎吱嘎": [
+   "ice-crunch-crack-impact-feet"
+  ],
+  "吱嘎吱地": [
+   "door-wood-worn-creaky-open-med"
+  ],
+  "吱地": [
+   "door-wood-worn-creaky-open-med"
+  ],
+  "吱地开": [
+   "door-wood-worn-creaky-open-med"
+  ],
+  "吱地开着": [
+   "door-wood-worn-creaky-open-med"
+  ],
+  "吸人": [
+   "esm",
+   "rogue"
+  ],
+  "吸人类": [
+   "esm",
+   "rogue"
+  ],
+  "吸人类女": [
+   "esm",
+   "rogue"
+  ],
+  "吸入口": [
+   "suction"
+  ],
+  "吸入泡": [
+   "bong-water-pin"
+  ],
+  "吸入泡泡": [
+   "bong-water-pin"
+  ],
+  "吸气呼": [
+   "esm"
+  ],
+  "吸气呼气": [
+   "esm"
+  ],
+  "吸烟": [
+   "esm"
+  ],
+  "吸烟发": [
+   "esm"
+  ],
+  "吸烟发声": [
+   "esm"
+  ],
+  "呐喊人": [
+   "esm"
+  ],
+  "呐喊人类": [
+   "esm"
+  ],
+  "员受": [
+   "wav-player"
+  ],
+  "员受伤": [
+   "wav-player"
+  ],
+  "呜咽声": [
+   "animal",
+   "whimper"
+  ],
+  "呱呱": [
+   "esm"
+  ],
+  "呱呱呻": [
+   "esm"
+  ],
+  "呱呱呻吟": [
+   "esm"
+  ],
+  "呱呻": [
+   "esm"
+  ],
+  "呱呻吟": [
+   "esm"
+  ],
+  "呱呻吟呻": [
+   "esm"
+  ],
+  "呻吟伤": [
+   "esm",
+   "balor"
+  ],
+  "呻吟伤害": [
+   "esm",
+   "balor"
+  ],
+  "呼吸": [
+   "breath",
+   "breathe"
+  ],
+  "呼吸人": [
+   "esm",
+   "rogue"
+  ],
+  "呼吸人类": [
+   "esm",
+   "rogue"
+  ],
+  "呼气发": [
+   "esm"
+  ],
+  "呼气发声": [
+   "esm"
+  ],
+  "命中发": [
+   "esm",
+   "balor"
+  ],
+  "命中发声": [
+   "esm",
+   "balor"
+  ],
+  "命中擦": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "命中擦伤": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "命运": [
+   "destiny",
+   "fate"
+  ],
+  "咀嚼食": [
+   "chew",
+   "food"
+  ],
+  "咀嚼食物": [
+   "chew",
+   "food"
+  ],
+  "咆哮发": [
+   "esm"
+  ],
+  "咆哮发声": [
+   "esm"
+  ],
+  "和声": [
+   "harmony"
+  ],
+  "和平获": [
+   "peaceful",
+   "win"
+  ],
+  "和平获胜": [
+   "peaceful",
+   "win"
+  ],
+  "和弦": [
+   "chord"
+  ],
+  "咕哝咆": [
+   "esm"
+  ],
+  "咕哝咆哮": [
+   "esm"
+  ],
+  "咕噜短": [
+   "esm"
+  ],
+  "咕噜短击": [
+   "esm"
+  ],
+  "咕挤": [
+   "wav-goo",
+   "squeeze"
+  ],
+  "咖啡倒": [
+   "coffee"
+  ],
+  "咖啡杯": [
+   "coffee",
+   "cup-paper-drop"
+  ],
+  "咖啡杯纸": [
+   "coffee",
+   "cup-paper-drop"
+  ],
+  "咖啡研": [
+   "coffee",
+   "grinder"
+  ],
+  "咖啡研磨": [
+   "coffee",
+   "grinder"
+  ],
+  "咬一": [
+   "bite"
+  ],
+  "咬一口": [
+   "bite"
+  ],
+  "咬苹": [
+   "bite",
+   "apple"
+  ],
+  "咬苹果": [
+   "bite",
+   "apple"
+  ],
+  "咳嗽轻": [
+   "esm"
+  ],
+  "咽声": [
+   "animal",
+   "whimper"
+  ],
+  "哀愁": [
+   "sorrow"
+  ],
+  "哇哦": [
+   "wav-waaa"
+  ],
+  "哈深": [
+   "esm"
+  ],
+  "哈深度": [
+   "esm"
+  ],
+  "哈深度温": [
+   "esm"
+  ],
+  "响关": [
+   "door-wood-worn-creaky-close-slam"
+  ],
+  "响关闭": [
+   "door-wood-worn-creaky-close-slam"
+  ],
+  "响关闭砰": [
+   "door-wood-worn-creaky-close-slam"
+  ],
+  "响地": [
+   "door-wood-worn-creaks-open"
+  ],
+  "响摆": [
+   "mvs",
+   "door-wood-worn-creaks-swing"
+  ],
+  "响摆动": [
+   "mvs",
+   "door-wood-worn-creaks-swing"
+  ],
+  "响的油": [
+   "food-sizzle-oil-french"
+  ],
+  "响的油炸": [
+   "food-sizzle-oil-french"
+  ],
+  "响通": [
+   "esm"
+  ],
+  "响通知": [
+   "esm"
+  ],
+  "哔哔声玻": [
+   "data-beep-glassy"
+  ],
+  "哔声玻": [
+   "data-beep-glassy"
+  ],
+  "哔声玻璃": [
+   "data-beep-glassy"
+  ],
+  "哝咆": [
+   "esm"
+  ],
+  "哝咆哮": [
+   "esm"
+  ],
+  "哝咆哮发": [
+   "esm"
+  ],
+  "哪个": [
+   "which"
+  ],
+  "哭泣": [
+   "cry"
+  ],
+  "哮发": [
+   "esm"
+  ],
+  "哮发声": [
+   "esm"
+  ],
+  "哮发声表": [
+   "esm"
+  ],
+  "哮咆哮呻": [
+   "esm"
+  ],
+  "哺乳": [
+   "esm"
+  ],
+  "哺乳动": [
+   "esm"
+  ],
+  "哺乳动物": [
+   "esm"
+  ],
+  "啁啾死": [
+   "esm"
+  ],
+  "啁啾死亡": [
+   "esm"
+  ],
+  "商业农": [
+   "esm"
+  ],
+  "商业农场": [
+   "esm"
+  ],
+  "啡倒": [
+   "coffee"
+  ],
+  "啡杯": [
+   "coffee",
+   "cup-paper-drop"
+  ],
+  "啡杯纸": [
+   "coffee",
+   "cup-paper-drop"
+  ],
+  "啡杯纸杯": [
+   "coffee",
+   "cup-paper-drop"
+  ],
+  "啡研": [
+   "coffee",
+   "grinder"
+  ],
+  "啡研磨": [
+   "coffee",
+   "grinder"
+  ],
+  "啡研磨机": [
+   "coffee",
+   "grinder"
+  ],
+  "啾死": [
+   "esm"
+  ],
+  "啾死亡": [
+   "esm"
+  ],
+  "啾死亡击": [
+   "esm"
+  ],
+  "喇叭长": [
+   "car-vw",
+   "golf-horn-long"
+  ],
+  "喉缝": [
+   "wav-throat",
+   "slit"
+  ],
+  "喊人": [
+   "esm"
+  ],
+  "喊人类": [
+   "esm"
+  ],
+  "喊人类女": [
+   "esm"
+  ],
+  "喜剧": [
+   "comedy"
+  ],
+  "喜悦": [
+   "joy",
+   "joyful"
+  ],
+  "喜揭": [
+   "esm"
+  ],
+  "喜揭示": [
+   "esm"
+  ],
+  "喜揭示脉": [
+   "esm"
+  ],
+  "喷射器击": [
+   "flamethrower",
+   "hit"
+  ],
+  "喷枪": [
+   "pump"
+  ],
+  "喷枪泵": [
+   "pump",
+   "wav-shotgun"
+  ],
+  "喷水稳": [
+   "water-spray-int",
+   "car-steady-hard"
+  ],
+  "喷水稳定": [
+   "water-spray-int",
+   "car-steady-hard"
+  ],
+  "喷水花": [
+   "water-spray-garden"
+  ],
+  "喷水花园": [
+   "water-spray-garden"
+  ],
+  "喷水装": [
+   "water-spray-int"
+  ],
+  "喷水装置": [
+   "water-spray-int"
+  ],
+  "喷水软": [
+   "water-spray-garden"
+  ],
+  "喷水软管": [
+   "water-spray-garden"
+  ],
+  "喷水针": [
+   "bong-water-pin"
+  ],
+  "喷雾瓶": [
+   "bottle"
+  ],
+  "喷雾车": [
+   "water-spray-int"
+  ],
+  "喷雾车内": [
+   "water-spray-int"
+  ],
+  "嗓音": [
+   "voice"
+  ],
+  "嗖嗖火": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "嗖嗖火焰": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "嗖快速平": [
+   "fire-torch-whoosh-smooth-fast"
+  ],
+  "嗖快速短": [
+   "fire-torch-whoosh-fast-short"
+  ],
+  "嗖火": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "嗖火焰": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "嗖火焰般": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "嗽轻": [
+   "esm"
+  ],
+  "嘎吱地": [
+   "door-wood-worn-creaky-open-med"
+  ],
+  "嘎吱地开": [
+   "door-wood-worn-creaky-open-med"
+  ],
+  "嘴滑": [
+   "esm",
+   "oneshot"
+  ],
+  "嘴滑舌": [
+   "esm",
+   "oneshot"
+  ],
+  "嘶击中咆": [
+   "esm"
+  ],
+  "嘶嘶铁": [
+   "sizzle-iron-electrical",
+   "zap"
+  ],
+  "嘶嘶铁电": [
+   "sizzle-iron-electrical",
+   "zap"
+  ],
+  "嘶铁": [
+   "sizzle-iron-electrical",
+   "zap"
+  ],
+  "嘶铁电": [
+   "sizzle-iron-electrical",
+   "zap"
+  ],
+  "嘻哈": [
+   "hip",
+   "hop"
+  ],
+  "嘻哈深": [
+   "esm"
+  ],
+  "嘻哈深度": [
+   "esm"
+  ],
+  "噘嘴": [
+   "pucker"
+  ],
+  "噜短": [
+   "esm"
+  ],
+  "噜短击": [
+   "esm"
+  ],
+  "噜短击死": [
+   "esm"
+  ],
+  "器乐": [
+   "instrumental"
+  ],
+  "器人呼呼": [
+   "whoosh"
+  ],
+  "器人大": [
+   "esm",
+   "oneshot"
+  ],
+  "器人大攻": [
+   "esm",
+   "oneshot"
+  ],
+  "器人大闲": [
+   "esm",
+   "oneshot"
+  ],
+  "器人撞": [
+   "robot",
+   "impact"
+  ],
+  "器人撞击": [
+   "robot",
+   "impact"
+  ],
+  "器人气": [
+   "esm",
+   "oneshot"
+  ],
+  "器人气闸": [
+   "esm",
+   "oneshot"
+  ],
+  "器人电缆": [
+   "esm",
+   "oneshot"
+  ],
+  "器人类": [
+   "esm"
+  ],
+  "器人类人": [
+   "esm"
+  ],
+  "器人菜": [
+   "robotic",
+   "menu"
+  ],
+  "器人菜单": [
+   "robotic",
+   "menu"
+  ],
+  "器人通知": [
+   "notification"
+  ],
+  "器人部": [
+   "esm",
+   "oneshot"
+  ],
+  "器人部件": [
+   "esm",
+   "oneshot"
+  ],
+  "器人门": [
+   "esm",
+   "oneshot"
+  ],
+  "器人门保": [
+   "esm",
+   "oneshot"
+  ],
+  "器人门拱": [
+   "esm",
+   "oneshot"
+  ],
+  "器冲洗": [
+   "urinal-flush-watery"
+  ],
+  "器冲洗水": [
+   "urinal-flush-watery"
+  ],
+  "器击": [
+   "hit"
+  ],
+  "器击中": [
+   "hit"
+  ],
+  "器加农": [
+   "esm",
+   "oneshot"
+  ],
+  "器加农炮": [
+   "esm",
+   "oneshot"
+  ],
+  "器官": [
+   "organ"
+  ],
+  "器开关短": [
+   "dustbuster-on-off-short"
+  ],
+  "器滴": [
+   "data-beep-counter",
+   "tick"
+  ],
+  "器滴答": [
+   "data-beep-counter",
+   "tick"
+  ],
+  "器短手": [
+   "toaster-buzzer-short-handle"
+  ],
+  "器短手柄": [
+   "toaster-buzzer-short-handle"
+  ],
+  "器等": [
+   "esm",
+   "oneshot"
+  ],
+  "器等离": [
+   "esm",
+   "oneshot"
+  ],
+  "器等离子": [
+   "esm",
+   "oneshot"
+  ],
+  "器箱上": [
+   "breakerbox",
+   "rise"
+  ],
+  "器箱上升": [
+   "breakerbox",
+   "rise"
+  ],
+  "器轻扫": [
+   "marker",
+   "swipe"
+  ],
+  "器通": [
+   "notification"
+  ],
+  "器通告": [
+   "percussion",
+   "notification"
+  ],
+  "噪音": [
+   "noise"
+  ],
+  "嚼食": [
+   "chew",
+   "food"
+  ],
+  "嚼食物": [
+   "chew",
+   "food"
+  ],
+  "四场": [
+   "game"
+  ],
+  "四溅": [
+   "blood"
+  ],
+  "四重奏": [
+   "quartet"
+  ],
+  "回响": [
+   "dub"
+  ],
+  "回声提": [
+   "echo"
+  ],
+  "回归": [
+   "return"
+  ],
+  "回忆": [
+   "memory",
+   "memories"
+  ],
+  "因为": [
+   "because"
+  ],
+  "团伙": [
+   "esm"
+  ],
+  "园喷": [
+   "water-spray-garden"
+  ],
+  "园喷水": [
+   "water-spray-garden"
+  ],
+  "园喷水软": [
+   "water-spray-garden"
+  ],
+  "园软管喷": [
+   "water-spray-garden"
+  ],
+  "国人": [
+   "alien",
+   "notification"
+  ],
+  "国人通": [
+   "alien",
+   "notification"
+  ],
+  "国人通知": [
+   "alien",
+   "notification"
+  ],
+  "国牧": [
+   "dog-german"
+  ],
+  "国牧羊": [
+   "dog-german"
+  ],
+  "国牧羊犬": [
+   "dog-german"
+  ],
+  "国王": [
+   "king"
+  ],
+  "圈遮": [
+   "toilet-seat-glovers-up"
+  ],
+  "圈遮光": [
+   "toilet-seat-glovers-up"
+  ],
+  "土倒": [
+   "dirt",
+   "pour"
+  ],
+  "土倒在": [
+   "dirt",
+   "pour"
+  ],
+  "土倒在地": [
+   "dirt",
+   "pour"
+  ],
+  "土破": [
+   "wav-clay"
+  ],
+  "土破碎": [
+   "wav-clay"
+  ],
+  "圣诞": [
+   "christmas"
+  ],
+  "在你看": [
+   "esm"
+  ],
+  "在找一": [
+   "esm"
+  ],
+  "在找一个": [
+   "esm"
+  ],
+  "在汽": [
+   "water-spray-int"
+  ],
+  "在汽车": [
+   "water-spray-int"
+  ],
+  "地中海弹": [
+   "esm",
+   "oneshot"
+  ],
+  "地中海踏": [
+   "bicycle-retro",
+   "cruiser-by-med-pedaling"
+  ],
+  "地开": [
+   "door-wood-worn-creaky-open-med"
+  ],
+  "地开着": [
+   "door-wood-worn-creaky-open-med"
+  ],
+  "地环路": [
+   "loop"
+  ],
+  "地裤走": [
+   "feet-walk-by-snowpants"
+  ],
+  "地裤走路": [
+   "feet-walk-by-snowpants"
+  ],
+  "地警报进": [
+   "esm"
+  ],
+  "地选择商": [
+   "esm"
+  ],
+  "地选择堡": [
+   "esm"
+  ],
+  "圾接": [
+   "trash",
+   "touch"
+  ],
+  "圾接触": [
+   "trash",
+   "touch"
+  ],
+  "坠落": [
+   "fall",
+   "falling"
+  ],
+  "垃圾接": [
+   "trash",
+   "touch"
+  ],
+  "垃圾接触": [
+   "trash",
+   "touch"
+  ],
+  "垃圾摇滚": [
+   "grunge"
+  ],
+  "型手持式": [
+   "fan-small"
+  ],
+  "型运行": [
+   "electric"
+  ],
+  "型钻": [
+   "micro",
+   "drill"
+  ],
+  "型钻头": [
+   "micro",
+   "drill"
+  ],
+  "埃格蒙特": [
+   "egmont"
+  ],
+  "城堡": [
+   "castle",
+   "castles"
+  ],
+  "城市": [
+   "city"
+  ],
+  "基序": [
+   "clangy",
+   "sequence"
+  ],
+  "基序列": [
+   "clangy",
+   "sequence"
+  ],
+  "塑料书": [
+   "plastic",
+   "writing"
+  ],
+  "塑料书写": [
+   "plastic",
+   "writing"
+  ],
+  "塑料挤": [
+   "plastic",
+   "squeeze"
+  ],
+  "塑料挤压": [
+   "plastic",
+   "squeeze"
+  ],
+  "塑料泡": [
+   "switch-plastic-bubble"
+  ],
+  "塑料泡泡": [
+   "switch-plastic-bubble"
+  ],
+  "塑料短强": [
+   "wobble-plastic-short-strong"
+  ],
+  "塑料短薄": [
+   "wobble-plastic-short-thin"
+  ],
+  "塞进": [
+   "stuff",
+   "trash"
+  ],
+  "塞进垃": [
+   "stuff",
+   "trash"
+  ],
+  "塞进垃圾": [
+   "stuff",
+   "trash"
+  ],
+  "墨西": [
+   "water-laps-ocean-mexico"
+  ],
+  "墨西哥": [
+   "water-laps-ocean-mexico"
+  ],
+  "声兽": [
+   "esm"
+  ],
+  "声兽人": [
+   "esm"
+  ],
+  "声兽人怪": [
+   "esm"
+  ],
+  "声凯": [
+   "esm"
+  ],
+  "声凯尔": [
+   "esm"
+  ],
+  "声凯尔比": [
+   "esm"
+  ],
+  "声凯尔派": [
+   "esm"
+  ],
+  "声古": [
+   "esm"
+  ],
+  "声古代": [
+   "esm"
+  ],
+  "声古代龙": [
+   "esm"
+  ],
+  "声古龙": [
+   "esm"
+  ],
+  "声古龙怪": [
+   "esm"
+  ],
+  "声呐喊人": [
+   "esm"
+  ],
+  "声呼吸人": [
+   "esm",
+   "rogue"
+  ],
+  "声咳嗽轻": [
+   "esm"
+  ],
+  "声外": [
+   "esm",
+   "oneshot"
+  ],
+  "声外星": [
+   "esm",
+   "oneshot"
+  ],
+  "声外星人": [
+   "esm",
+   "oneshot"
+  ],
+  "声对": [
+   "esm"
+  ],
+  "声对话": [
+   "esm"
+  ],
+  "声对话不": [
+   "esm"
+  ],
+  "声对话你": [
+   "esm"
+  ],
+  "声对话告": [
+   "esm"
+  ],
+  "声对话嘿": [
+   "esm"
+  ],
+  "声对话好": [
+   "esm"
+  ],
+  "声对话我": [
+   "esm"
+  ],
+  "声对话看": [
+   "esm"
+  ],
+  "声对话让": [
+   "esm"
+  ],
+  "声对话谁": [
+   "esm"
+  ],
+  "声对话这": [
+   "esm"
+  ],
+  "声干": [
+   "esm"
+  ],
+  "声干巴": [
+   "esm"
+  ],
+  "声幽": [
+   "esm"
+  ],
+  "声幽灵": [
+   "esm"
+  ],
+  "声幽灵怪": [
+   "esm"
+  ],
+  "声怀": [
+   "esm"
+  ],
+  "声怀特": [
+   "esm"
+  ],
+  "声怀特怪": [
+   "esm"
+  ],
+  "声摇滚": [
+   "esm"
+  ],
+  "声摇滚傀": [
+   "esm"
+  ],
+  "声模": [
+   "esm"
+  ],
+  "声模仿": [
+   "esm"
+  ],
+  "声模仿怪": [
+   "esm"
+  ],
+  "声模拟": [
+   "esm"
+  ],
+  "声模拟怪": [
+   "esm"
+  ],
+  "声猫": [
+   "esm"
+  ],
+  "声猫头": [
+   "esm"
+  ],
+  "声猫头鹰": [
+   "esm"
+  ],
+  "声玻": [
+   "data-beep-glassy"
+  ],
+  "声玻璃": [
+   "data-beep-glassy"
+  ],
+  "声玻璃般": [
+   "data-beep-glassy"
+  ],
+  "声疼痛死": [
+   "esm"
+  ],
+  "声白": [
+   "esm"
+  ],
+  "声白痴": [
+   "esm"
+  ],
+  "声白痴怪": [
+   "esm"
+  ],
+  "声竖": [
+   "esm"
+  ],
+  "声竖琴": [
+   "esm"
+  ],
+  "声竖琴怪": [
+   "esm"
+  ],
+  "声蛇怪攻": [
+   "esm"
+  ],
+  "声蜘": [
+   "esm"
+  ],
+  "声蜘蛛": [
+   "esm"
+  ],
+  "声蜘蛛女": [
+   "esm"
+  ],
+  "声音": [
+   "sound",
+   "sounds"
+  ],
+  "声音口": [
+   "esm"
+  ],
+  "声音口语": [
+   "esm"
+  ],
+  "声音外": [
+   "esm",
+   "oneshot"
+  ],
+  "声音外星": [
+   "esm",
+   "oneshot"
+  ],
+  "声音模": [
+   "esm"
+  ],
+  "声音模拟": [
+   "esm"
+  ],
+  "声音说": [
+   "esm"
+  ],
+  "声音说出": [
+   "esm"
+  ],
+  "声音说的": [
+   "esm"
+  ],
+  "声音说话": [
+   "esm"
+  ],
+  "声音黑": [
+   "esm"
+  ],
+  "声音黑暗": [
+   "esm"
+  ],
+  "声黑": [
+   "esm"
+  ],
+  "声黑魔": [
+   "esm"
+  ],
+  "声黑魔王": [
+   "esm"
+  ],
+  "处理数字": [
+   "data-process-number",
+   "crunch"
+  ],
+  "复古巡": [
+   "bicycle-retro"
+  ],
+  "复古巡洋": [
+   "bicycle-retro"
+  ],
+  "夏夜环": [
+   "loop"
+  ],
+  "夏夜环线": [
+   "loop"
+  ],
+  "夏夜环路": [
+   "loop"
+  ],
+  "夏威夷": [
+   "hawaii"
+  ],
+  "夏普赢": [
+   "sharp",
+   "win"
+  ],
+  "夏普赢了": [
+   "sharp",
+   "win"
+  ],
+  "外国": [
+   "alien",
+   "notification"
+  ],
+  "外国人": [
+   "alien",
+   "notification"
+  ],
+  "外国人通": [
+   "alien",
+   "notification"
+  ],
+  "外星人伤": [
+   "esm",
+   "oneshot"
+  ],
+  "外星人大": [
+   "esm",
+   "oneshot"
+  ],
+  "外星人小": [
+   "esm",
+   "oneshot"
+  ],
+  "外星人猎": [
+   "esm",
+   "oneshot"
+  ],
+  "外星人硬": [
+   "esm",
+   "oneshot"
+  ],
+  "外星人空": [
+   "esm",
+   "oneshot"
+  ],
+  "外星人类": [
+   "esm",
+   "oneshot"
+  ],
+  "外星人货": [
+   "esm",
+   "oneshot"
+  ],
+  "夜环": [
+   "loop"
+  ],
+  "夜环线": [
+   "loop"
+  ],
+  "夜环路": [
+   "loop"
+  ],
+  "大众": [
+   "car-vw"
+  ],
+  "大众汽": [
+   "car-vw"
+  ],
+  "大众汽车": [
+   "car-vw"
+  ],
+  "大众高": [
+   "car-vw"
+  ],
+  "大众高尔": [
+   "car-vw"
+  ],
+  "大伤": [
+   "esm",
+   "oneshot"
+  ],
+  "大伤害": [
+   "esm",
+   "oneshot"
+  ],
+  "大咬": [
+   "large",
+   "bites"
+  ],
+  "大地": [
+   "earth"
+  ],
+  "大快": [
+   "tear-cloth-nylon-big-fast"
+  ],
+  "大恐": [
+   "esm",
+   "oneshot"
+  ],
+  "大恐怖": [
+   "esm",
+   "oneshot"
+  ],
+  "大懒": [
+   "esm",
+   "oneshot"
+  ],
+  "大懒散": [
+   "esm",
+   "oneshot"
+  ],
+  "大提琴": [
+   "cello"
+  ],
+  "大攻": [
+   "esm",
+   "oneshot"
+  ],
+  "大攻击": [
+   "esm",
+   "oneshot"
+  ],
+  "大死": [
+   "esm",
+   "oneshot"
+  ],
+  "大死亡": [
+   "esm",
+   "oneshot"
+  ],
+  "大气升": [
+   "atmospheric",
+   "upgrade"
+  ],
+  "大气升级": [
+   "atmospheric",
+   "upgrade"
+  ],
+  "大气降": [
+   "atmospheric",
+   "downgrade"
+  ],
+  "大气降级": [
+   "atmospheric",
+   "downgrade"
+  ],
+  "大的冲刺": [
+   "powerful",
+   "dash"
+  ],
+  "大的硬": [
+   "esm",
+   "oneshot"
+  ],
+  "大的硬碰": [
+   "esm",
+   "oneshot"
+  ],
+  "大皮": [
+   "hefty",
+   "pickup"
+  ],
+  "大皮卡": [
+   "hefty",
+   "pickup"
+  ],
+  "大草原": [
+   "prairie"
+  ],
+  "大象": [
+   "elephant"
+  ],
+  "大闲": [
+   "esm",
+   "oneshot"
+  ],
+  "大闲置": [
+   "esm",
+   "oneshot"
+  ],
+  "大雨": [
+   "rain"
+  ],
+  "大鞭": [
+   "big",
+   "whip"
+  ],
+  "大鞭子": [
+   "big",
+   "whip"
+  ],
+  "天使": [
+   "angel",
+   "angels"
+  ],
+  "天使球": [
+   "pb"
+  ],
+  "天使球单": [
+   "pb",
+   "gun-angel-balls-single"
+  ],
+  "天使球爆": [
+   "pb",
+   "gun-angel-balls-burst"
+  ],
+  "天使空": [
+   "pb"
+  ],
+  "天空": [
+   "sky"
+  ],
+  "天窗": [
+   "lrg",
+   "servo-lrg-skylift-drive"
+  ],
+  "天窗转": [
+   "lrg",
+   "servo-lrg-skylift-turn"
+  ],
+  "天窗转弯": [
+   "lrg",
+   "servo-lrg-skylift-turn"
+  ],
+  "天窗驱": [
+   "lrg",
+   "servo-lrg-skylift-drive"
+  ],
+  "天窗驱动": [
+   "lrg",
+   "servo-lrg-skylift-drive"
+  ],
+  "天鹅": [
+   "swan"
+  ],
+  "太空": [
+   "space"
+  ],
+  "太空水": [
+   "space"
+  ],
+  "太空船射": [
+   "esm",
+   "oneshot"
+  ],
+  "太阳": [
+   "sun"
+  ],
+  "太阳风": [
+   "solar"
+  ],
+  "夫停": [
+   "car-golf-parking",
+   "brake"
+  ],
+  "夫停车": [
+   "car-golf-parking",
+   "brake"
+  ],
+  "夫停车制": [
+   "car-golf-parking",
+   "brake"
+  ],
+  "夫喇叭长": [
+   "car-vw",
+   "golf-horn-long"
+  ],
+  "夫快": [
+   "car-vw",
+   "golf-by-fast"
+  ],
+  "夫门关": [
+   "car-vw",
+   "golf-door-close"
+  ],
+  "夫门关闭": [
+   "car-vw",
+   "golf-door-close"
+  ],
+  "夫门打": [
+   "car-vw",
+   "golf-door-open"
+  ],
+  "夫门打开": [
+   "car-vw",
+   "golf-door-open"
+  ],
+  "失去扭": [
+   "losing",
+   "torque"
+  ],
+  "失去扭矩": [
+   "losing",
+   "torque"
+  ],
+  "头切": [
+   "stone"
+  ],
+  "头切割": [
+   "stone"
+  ],
+  "头切割机": [
+   "stone"
+  ],
+  "头磨坏": [
+   "door-wood-worn-creaks-open"
+  ],
+  "头磨坏了": [
+   "door-wood-worn-creaks-open"
+  ],
+  "头磨得吱": [
+   "door-wood-worn-creaky-open-med",
+   "door-wood-worn-creaky-close-med"
+  ],
+  "头磨损": [
+   "door-wood-worn-creaky-open-fast"
+  ],
+  "头磨损得": [
+   "door-wood-worn-creaky-open-fast"
+  ],
+  "头转": [
+   "drill-mech-no",
+   "bit-revs"
+  ],
+  "头转速": [
+   "drill-mech-no",
+   "bit-revs"
+  ],
+  "头钳": [
+   "tool-slipjoint"
+  ],
+  "头钳动": [
+   "tool-slipjoint"
+  ],
+  "头钳动作": [
+   "tool-slipjoint"
+  ],
+  "头鹰": [
+   "esm"
+  ],
+  "头鹰熊": [
+   "esm"
+  ],
+  "头鹰熊怪": [
+   "esm"
+  ],
+  "奇幻": [
+   "fantasy"
+  ],
+  "奇普": [
+   "chipbell"
+  ],
+  "奇普贝": [
+   "chipbell"
+  ],
+  "奇普贝尔": [
+   "chipbell"
+  ],
+  "奇曼一": [
+   "esm"
+  ],
+  "奇曼一枪": [
+   "esm"
+  ],
+  "奇曼一次": [
+   "esm"
+  ],
+  "奇曼单口": [
+   "esm"
+  ],
+  "奇迹": [
+   "wonder"
+  ],
+  "奔跑": [
+   "running",
+   "run"
+  ],
+  "套作": [
+   "door-garage-glovers-op"
+  ],
+  "套作品": [
+   "door-garage-glovers-op"
+  ],
+  "奥利": [
+   "skateboard-olly-rolling-moves"
+  ],
+  "奥利滚": [
+   "skateboard-olly-rolling-moves"
+  ],
+  "奥利滚动": [
+   "skateboard-olly-rolling-moves"
+  ],
+  "奥利站": [
+   "skateboard-olly-standing"
+  ],
+  "女巫的": [
+   "witch's"
+  ],
+  "女巫的勇": [
+   "witch's",
+   "pluck"
+  ],
+  "女性呐": [
+   "esm"
+  ],
+  "女性呐喊": [
+   "esm"
+  ],
+  "女性呼": [
+   "esm",
+   "rogue"
+  ],
+  "女性呼吸": [
+   "esm",
+   "rogue"
+  ],
+  "女王": [
+   "queen"
+  ],
+  "女王怪": [
+   "esm"
+  ],
+  "女王怪物": [
+   "esm"
+  ],
+  "她们": [
+   "esm"
+  ],
+  "好吧": [
+   "esm"
+  ],
+  "如何": [
+   "how"
+  ],
+  "如果": [
+   "if"
+  ],
+  "如此": [
+   "so"
+  ],
+  "始第": [
+   "start",
+   "game"
+  ],
+  "威格": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "威格刮": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "婆生": [
+   "esm"
+  ],
+  "婆生物": [
+   "esm"
+  ],
+  "婚礼": [
+   "wedding"
+  ],
+  "婴儿": [
+   "baby"
+  ],
+  "子充电": [
+   "esm",
+   "oneshot"
+  ],
+  "子充电器": [
+   "esm",
+   "oneshot"
+  ],
+  "子弹运": [
+   "bullet",
+   "movement"
+  ],
+  "子弹运动": [
+   "bullet",
+   "movement"
+  ],
+  "子手": [
+   "esm",
+   "oneshot"
+  ],
+  "子手枪": [
+   "esm",
+   "oneshot"
+  ],
+  "子手枪射": [
+   "esm",
+   "oneshot"
+  ],
+  "子手枪爆": [
+   "esm",
+   "oneshot"
+  ],
+  "子手枪重": [
+   "esm",
+   "oneshot"
+  ],
+  "子拉": [
+   "zip",
+   "bag"
+  ],
+  "子拉链": [
+   "bag",
+   "zip"
+  ],
+  "子日": [
+   "fan-japanese-wave-flutter"
+  ],
+  "子日本": [
+   "fan-japanese-wave-flutter"
+  ],
+  "子日本波": [
+   "fan-japanese-wave-flutter"
+  ],
+  "子爬": [
+   "bugs",
+   "crawling"
+  ],
+  "子爬行": [
+   "bugs",
+   "crawling"
+  ],
+  "子破": [
+   "bottle",
+   "shatter"
+  ],
+  "子破碎": [
+   "bottle",
+   "shatter"
+  ],
+  "子粉": [
+   "wav-bug",
+   "crush"
+  ],
+  "子粉碎": [
+   "wav-bug",
+   "crush"
+  ],
+  "孔机械": [
+   "drill-mech-no",
+   "bit-long"
+  ],
+  "孔机械无": [
+   "drill-mech-no",
+   "bit-long"
+  ],
+  "字处": [
+   "data-process-number",
+   "crunch"
+  ],
+  "字处理": [
+   "data-process-number",
+   "crunch"
+  ],
+  "字风": [
+   "digital"
+  ],
+  "季森林环": [
+   "loop"
+  ],
+  "季节": [
+   "season"
+  ],
+  "孤独": [
+   "lonely"
+  ],
+  "宇升": [
+   "building",
+   "upgrade"
+  ],
+  "宇升级": [
+   "building",
+   "upgrade"
+  ],
+  "宇宙": [
+   "universe",
+   "cosmic"
+  ],
+  "安全": [
+   "safe"
+  ],
+  "安静": [
+   "quiet"
+  ],
+  "定关": [
+   "lighter-butane"
+  ],
+  "定硬": [
+   "water-spray-int",
+   "car-steady-hard"
+  ],
+  "宝剑红": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "宝剑红宝": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "宝石施": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "宝石施威": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "宝石施温": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "宝石混": [
+   "sword-ruby-drop-concrete"
+  ],
+  "宝石混凝": [
+   "sword-ruby-drop-concrete"
+  ],
+  "宝石硬": [
+   "mvs",
+   "sword-ruby-scrapes-mvs-hard"
+  ],
+  "宝石硬刮": [
+   "mvs",
+   "sword-ruby-scrapes-mvs-hard"
+  ],
+  "宝石重": [
+   "sword-ruby-hits-hard"
+  ],
+  "宝石重击": [
+   "sword-ruby-hits-hard"
+  ],
+  "室内开": [
+   "indoor",
+   "switch"
+  ],
+  "室内开关": [
+   "indoor",
+   "switch"
+  ],
+  "室磁": [
+   "office",
+   "tape"
+  ],
+  "室磁带": [
+   "office",
+   "tape"
+  ],
+  "宫殿": [
+   "palace"
+  ],
+  "害呻": [
+   "esm"
+  ],
+  "害呻吟": [
+   "esm"
+  ],
+  "害打": [
+   "esm"
+  ],
+  "害打架": [
+   "esm"
+  ],
+  "害打架咕": [
+   "esm"
+  ],
+  "害死亡命": [
+   "esm",
+   "balor"
+  ],
+  "家乡": [
+   "wav-my",
+   "hometown"
+  ],
+  "宽重": [
+   "sword-broad-hits-hard"
+  ],
+  "宽重击": [
+   "sword-broad-hits-hard"
+  ],
+  "密歇根": [
+   "michigan"
+  ],
+  "寒冷": [
+   "cold"
+  ],
+  "对白我": [
+   "esm"
+  ],
+  "对白这": [
+   "esm"
+  ],
+  "对话即": [
+   "esm"
+  ],
+  "对话即将": [
+   "esm"
+  ],
+  "对话告别": [
+   "esm"
+  ],
+  "对话嘿": [
+   "esm"
+  ],
+  "对话好吧": [
+   "esm"
+  ],
+  "寺庙": [
+   "temple"
+  ],
+  "寻找": [
+   "searching",
+   "search"
+  ],
+  "射击重": [
+   "esm",
+   "oneshot"
+  ],
+  "射击重新": [
+   "esm",
+   "oneshot"
+  ],
+  "射器击": [
+   "flamethrower",
+   "hit"
+  ],
+  "射器击中": [
+   "flamethrower",
+   "hit"
+  ],
+  "射手命": [
+   "sword-archer-hits-scrapes-seq-med"
+  ],
+  "射手命中": [
+   "sword-archer-hits-scrapes-seq-med"
+  ],
+  "将会": [
+   "would"
+  ],
+  "将食": [
+   "wheels-food",
+   "cart-metal-by"
+  ],
+  "将食物": [
+   "wheels-food",
+   "cart-metal-by"
+  ],
+  "将食物车": [
+   "wheels-food",
+   "cart-metal-by"
+  ],
+  "小便": [
+   "urinal-flush-watery"
+  ],
+  "小便器": [
+   "urinal-flush-watery"
+  ],
+  "小便器冲": [
+   "urinal-flush-watery"
+  ],
+  "小号": [
+   "trumpet"
+  ],
+  "小型运": [
+   "electric"
+  ],
+  "小型运行": [
+   "electric"
+  ],
+  "小工具开": [
+   "gadget",
+   "switch"
+  ],
+  "小懒": [
+   "esm",
+   "oneshot"
+  ],
+  "小懒虫": [
+   "esm",
+   "oneshot"
+  ],
+  "小手": [
+   "fan-small"
+  ],
+  "小手持": [
+   "fan-small"
+  ],
+  "小手持式": [
+   "fan-small"
+  ],
+  "小提琴": [
+   "violin"
+  ],
+  "小攻": [
+   "esm",
+   "oneshot"
+  ],
+  "小攻击": [
+   "esm",
+   "oneshot"
+  ],
+  "小时": [
+   "hour"
+  ],
+  "小死": [
+   "esm",
+   "oneshot"
+  ],
+  "小死亡": [
+   "esm",
+   "oneshot"
+  ],
+  "小溪": [
+   "brook"
+  ],
+  "小组": [
+   "esm"
+  ],
+  "小组小": [
+   "esm"
+  ],
+  "小船": [
+   "boat"
+  ],
+  "小软": [
+   "esm",
+   "oneshot"
+  ],
+  "小镇": [
+   "town"
+  ],
+  "尔冲出": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "尔冲出稳": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "尔冲击": [
+   "gore",
+   "impact"
+  ],
+  "尔夫停": [
+   "car-golf-parking",
+   "brake"
+  ],
+  "尔夫停车": [
+   "car-golf-parking",
+   "brake"
+  ],
+  "尔夫快": [
+   "car-vw",
+   "golf-by-fast"
+  ],
+  "尔夫门关": [
+   "car-vw",
+   "golf-door-close"
+  ],
+  "尔夫门打": [
+   "car-vw",
+   "golf-door-open"
+  ],
+  "尔比": [
+   "esm"
+  ],
+  "尔比怪": [
+   "esm"
+  ],
+  "尔比怪物": [
+   "esm"
+  ],
+  "尔派": [
+   "esm"
+  ],
+  "尔派怪": [
+   "esm"
+  ],
+  "尔派怪物": [
+   "esm"
+  ],
+  "尔研": [
+   "dremel",
+   "grinder"
+  ],
+  "尔研磨": [
+   "dremel",
+   "grinder"
+  ],
+  "尔研磨机": [
+   "dremel",
+   "grinder"
+  ],
+  "尔磨": [
+   "dremel",
+   "grinder"
+  ],
+  "尔磨床": [
+   "dremel",
+   "grinder"
+  ],
+  "尔运": [
+   "gore",
+   "movement"
+  ],
+  "尔运动": [
+   "gore",
+   "movement"
+  ],
+  "尔通知": [
+   "notification"
+  ],
+  "尖单": [
+   "esm",
+   "oneshot"
+  ],
+  "尖单打": [
+   "esm",
+   "oneshot"
+  ],
+  "尖叫尖": [
+   "esm"
+  ],
+  "尖叫尖叫": [
+   "esm"
+  ],
+  "尖叫愤": [
+   "esm"
+  ],
+  "尖叫愤怒": [
+   "esm"
+  ],
+  "尖叫疼": [
+   "esm"
+  ],
+  "尖叫疼痛": [
+   "esm"
+  ],
+  "尖锐的粘": [
+   "esm",
+   "oneshot"
+  ],
+  "尘器": [
+   "dustbuster-on-off-short"
+  ],
+  "尘器开": [
+   "dustbuster-on-off-short"
+  ],
+  "尘器开关": [
+   "dustbuster-on-off-short"
+  ],
+  "尘扫": [
+   "snow",
+   "dust-sweep-fast"
+  ],
+  "尘扫得": [
+   "snow",
+   "dust-sweep-fast"
+  ],
+  "就解锁属": [
+   "esm"
+  ],
+  "尼龙大": [
+   "tear-cloth-nylon-big-fast"
+  ],
+  "尼龙大快": [
+   "tear-cloth-nylon-big-fast"
+  ],
+  "尼龙飞": [
+   "nylon-airplane",
+   "slide"
+  ],
+  "尼龙飞机": [
+   "nylon-airplane",
+   "slide"
+  ],
+  "尾声": [
+   "outro"
+  ],
+  "尾是": [
+   "book",
+   "close"
+  ],
+  "尾猛": [
+   "flappy",
+   "book-close-slam-flappy"
+  ],
+  "尾猛击": [
+   "flappy",
+   "book-close-slam-flappy"
+  ],
+  "屑发": [
+   "steam"
+  ],
+  "屑发出": [
+   "steam"
+  ],
+  "屑硬": [
+   "steam",
+   "release-iron-chuff-hard"
+  ],
+  "属关": [
+   "door-dryer-metal-close"
+  ],
+  "属关闭": [
+   "door-dryer-metal-close"
+  ],
+  "属性": [
+   "esm"
+  ],
+  "属滑块": [
+   "metal",
+   "slide"
+  ],
+  "属滑板": [
+   "metal",
+   "slide"
+  ],
+  "属爆": [
+   "metal",
+   "explosion"
+  ],
+  "属爆炸": [
+   "metal",
+   "explosion"
+  ],
+  "属轮": [
+   "wheels-food",
+   "cart-metal-by"
+  ],
+  "山丘": [
+   "hill"
+  ],
+  "山谷": [
+   "valley"
+  ],
+  "岛屿": [
+   "island"
+  ],
+  "崩上": [
+   "avalanche",
+   "rise"
+  ],
+  "崩上升": [
+   "avalanche",
+   "rise"
+  ],
+  "巡洋舰上": [
+   "bicycle-retro"
+  ],
+  "巡洋舰爬": [
+   "bicycle-retro",
+   "cruiser-by-crawl-wobbly"
+  ],
+  "工具开": [
+   "gadget",
+   "switch"
+  ],
+  "工具开关": [
+   "gadget",
+   "switch"
+  ],
+  "巧的科": [
+   "esm",
+   "oneshot"
+  ],
+  "巧的科幻": [
+   "esm",
+   "oneshot"
+  ],
+  "巧科": [
+   "esm",
+   "oneshot"
+  ],
+  "巧科幻": [
+   "esm",
+   "oneshot"
+  ],
+  "巧科幻冲": [
+   "esm",
+   "oneshot"
+  ],
+  "巨魔": [
+   "esm"
+  ],
+  "巨魔部": [
+   "esm"
+  ],
+  "巨魔部落": [
+   "esm"
+  ],
+  "巫婆生": [
+   "esm"
+  ],
+  "巫婆生物": [
+   "esm"
+  ],
+  "巫的": [
+   "witch's"
+  ],
+  "巫的勇": [
+   "witch's",
+   "pluck"
+  ],
+  "巫的勇气": [
+   "witch's",
+   "pluck"
+  ],
+  "巴士": [
+   "bus"
+  ],
+  "巴巴": [
+   "esm"
+  ],
+  "巴巴的": [
+   "esm"
+  ],
+  "巴巴的一": [
+   "esm"
+  ],
+  "巴巴的单": [
+   "esm"
+  ],
+  "巴扑": [
+   "mud",
+   "plop"
+  ],
+  "巴扑通": [
+   "mud",
+   "plop"
+  ],
+  "巴扑通一": [
+   "mud",
+   "plop"
+  ],
+  "巴的": [
+   "esm"
+  ],
+  "巴的一": [
+   "esm"
+  ],
+  "巴的一枪": [
+   "esm"
+  ],
+  "巴的一次": [
+   "esm"
+  ],
+  "巴的单": [
+   "esm"
+  ],
+  "巴的单发": [
+   "esm"
+  ],
+  "巴的单音": [
+   "esm"
+  ],
+  "巴黎": [
+   "paris"
+  ],
+  "巴黎的": [
+   "parisian"
+  ],
+  "巾浴": [
+   "paper",
+   "towel-bathrm-pull-med"
+  ],
+  "巾浴盆": [
+   "paper",
+   "towel-bathrm-pull-med"
+  ],
+  "市集": [
+   "market",
+   "bazaar"
+  ],
+  "布匹撕": [
+   "cloth",
+   "rip"
+  ],
+  "布匹撕裂": [
+   "cloth",
+   "rip"
+  ],
+  "布尼": [
+   "tear-cloth-nylon-big-fast"
+  ],
+  "布尼龙": [
+   "tear-cloth-nylon-big-fast"
+  ],
+  "布尼龙大": [
+   "tear-cloth-nylon-big-fast"
+  ],
+  "布撕": [
+   "cloth"
+  ],
+  "布撕破": [
+   "cloth",
+   "rip"
+  ],
+  "布撕裂": [
+   "cloth"
+  ],
+  "布料撕": [
+   "cloth",
+   "rip"
+  ],
+  "布料撕裂": [
+   "cloth",
+   "rip"
+  ],
+  "布条": [
+   "cloth",
+   "rip"
+  ],
+  "师远": [
+   "lift-physio-far-med",
+   "lift-physio-far-short"
+  ],
+  "师远医": [
+   "lift-physio-far-med"
+  ],
+  "师远医学": [
+   "lift-physio-far-med"
+  ],
+  "师远短": [
+   "lift-physio-far-short"
+  ],
+  "师长": [
+   "lift-physio-far-long"
+  ],
+  "希望": [
+   "hope"
+  ],
+  "帕迪": [
+   "traffic-dt-spadina-far"
+  ],
+  "帕迪纳": [
+   "traffic-dt-spadina-far"
+  ],
+  "帚扫": [
+   "broom",
+   "sweeping"
+  ],
+  "帚扫地": [
+   "broom",
+   "sweeping"
+  ],
+  "帜的": [
+   "flag-flapping-small"
+  ],
+  "帜的小": [
+   "flag-flapping-small"
+  ],
+  "带辊": [
+   "coveyor",
+   "belt-rollers-metal"
+  ],
+  "带重新": [
+   "esm",
+   "oneshot"
+  ],
+  "带重新加": [
+   "esm",
+   "oneshot"
+  ],
+  "幕间": [
+   "intermission"
+  ],
+  "干一": [
+   "esm"
+  ],
+  "干单": [
+   "esm"
+  ],
+  "干单音": [
+   "esm"
+  ],
+  "干单音口": [
+   "esm"
+  ],
+  "干巴": [
+   "esm"
+  ],
+  "干巴巴": [
+   "esm"
+  ],
+  "干巴巴的": [
+   "esm"
+  ],
+  "干巴的": [
+   "esm"
+  ],
+  "干性": [
+   "esm"
+  ],
+  "干性一": [
+   "esm"
+  ],
+  "干性一次": [
+   "esm"
+  ],
+  "干性单": [
+   "esm"
+  ],
+  "干性单音": [
+   "esm"
+  ],
+  "干涸的": [
+   "esm"
+  ],
+  "干涸的一": [
+   "esm"
+  ],
+  "平局": [
+   "game"
+  ],
+  "平获": [
+   "peaceful",
+   "win"
+  ],
+  "平获胜": [
+   "peaceful",
+   "win"
+  ],
+  "平静": [
+   "peace",
+   "calm"
+  ],
+  "平面上": [
+   "cls",
+   "door-plane-overhead-cls"
+  ],
+  "平面上方": [
+   "cls",
+   "door-plane-overhead-cls"
+  ],
+  "年代的": [
+   "type",
+   "writing"
+  ],
+  "年代的文": [
+   "type",
+   "writing"
+  ],
+  "并单": [
+   "click",
+   "slide"
+  ],
+  "并单击": [
+   "click",
+   "slide"
+  ],
+  "并单击幻": [
+   "click",
+   "slide"
+  ],
+  "并释": [
+   "wav-bow",
+   "release"
+  ],
+  "并释放": [
+   "wav-bow",
+   "release"
+  ],
+  "幸福": [
+   "happiness"
+  ],
+  "幻冲": [
+   "esm",
+   "oneshot"
+  ],
+  "幻冲击": [
+   "esm",
+   "oneshot"
+  ],
+  "幻冲击击": [
+   "esm",
+   "oneshot"
+  ],
+  "幻冲击重": [
+   "esm",
+   "oneshot"
+  ],
+  "幻宇": [
+   "esm",
+   "oneshot"
+  ],
+  "幻宇宙": [
+   "esm",
+   "oneshot"
+  ],
+  "幻宇宙飞": [
+   "esm",
+   "oneshot"
+  ],
+  "幻未来派": [
+   "esm",
+   "oneshot"
+  ],
+  "幻机制": [
+   "esm",
+   "oneshot"
+  ],
+  "幻机制科": [
+   "esm",
+   "oneshot"
+  ],
+  "幽灵": [
+   "ghost"
+  ],
+  "幽灵怪": [
+   "esm"
+  ],
+  "幽灵怪物": [
+   "esm"
+  ],
+  "幽灵生": [
+   "esm"
+  ],
+  "幽灵生物": [
+   "esm"
+  ],
+  "庄严": [
+   "majestic"
+  ],
+  "床沙": [
+   "bed",
+   "rustle"
+  ],
+  "床沙沙": [
+   "bed",
+   "rustle"
+  ],
+  "床沙沙作": [
+   "bed",
+   "rustle"
+  ],
+  "序列短": [
+   "sword-archer-hits-scrapes-seq-short"
+  ],
+  "序列长": [
+   "sword-archer-hits-scrapes-seq-long"
+  ],
+  "序曲": [
+   "overture"
+  ],
+  "库门手": [
+   "door-garage-glovers-op",
+   "door-garage-glovers-cl"
+  ],
+  "库门手套": [
+   "door-garage-glovers-op",
+   "door-garage-glovers-cl"
+  ],
+  "应该": [
+   "should"
+  ],
+  "府攻": [
+   "esm"
+  ],
+  "府攻击": [
+   "esm"
+  ],
+  "府攻击摧": [
+   "esm"
+  ],
+  "度条快": [
+   "data-scroll-progress"
+  ],
+  "度条快速": [
+   "data-scroll-progress"
+  ],
+  "度温": [
+   "esm"
+  ],
+  "度温暖": [
+   "esm"
+  ],
+  "座圈": [
+   "toilet-seat-glovers-up"
+  ],
+  "座圈遮": [
+   "toilet-seat-glovers-up"
+  ],
+  "座圈遮光": [
+   "toilet-seat-glovers-up"
+  ],
+  "康包": [
+   "pack"
+  ],
+  "延迟呼": [
+   "delayed",
+   "whoosh"
+  ],
+  "延迟呼呼": [
+   "delayed",
+   "whoosh"
+  ],
+  "开保": [
+   "open",
+   "vault"
+  ],
+  "开保险": [
+   "open",
+   "vault"
+  ],
+  "开保险库": [
+   "open",
+   "vault"
+  ],
+  "开关灯拉": [
+   "switch-light-pull-metal"
+  ],
+  "开关短": [
+   "dustbuster-on-off-short"
+  ],
+  "开关短路": [
+   "dustbuster-on-off-short"
+  ],
+  "开启灯": [
+   "fridge-door-open-light"
+  ],
+  "开始第": [
+   "start",
+   "game"
+  ],
+  "开得": [
+   "door-wood-worn-creaky-open-fast"
+  ],
+  "开得很": [
+   "door-wood-worn-creaky-open-fast"
+  ],
+  "开得很快": [
+   "door-wood-worn-creaky-open-fast"
+  ],
+  "开时": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "开时吱": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "开时吱吱": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "开端": [
+   "beginning"
+  ],
+  "开赛慢": [
+   "fan-japanese-open-slow-smooth"
+  ],
+  "开赛慢滑": [
+   "fan-japanese-open-slow-smooth"
+  ],
+  "开音": [
+   "open",
+   "tone"
+  ],
+  "开音调": [
+   "open",
+   "tone"
+  ],
+  "异的触": [
+   "mutated",
+   "touch"
+  ],
+  "异的触摸": [
+   "mutated",
+   "touch"
+  ],
+  "式按": [
+   "vintage",
+   "button"
+  ],
+  "式按钮": [
+   "vintage",
+   "button"
+  ],
+  "式转速": [
+   "drill-handheld-revs-short"
+  ],
+  "式转速短": [
+   "drill-handheld-revs-short"
+  ],
+  "式运行": [
+   "fan-small",
+   "handheld-run-short"
+  ],
+  "式运行不": [
+   "fan-small",
+   "handheld-run-short"
+  ],
+  "弓形释": [
+   "wav-bow",
+   "release"
+  ],
+  "弓形释放": [
+   "wav-bow",
+   "release"
+  ],
+  "引擎盖": [
+   "water-spray-int"
+  ],
+  "引擎盖内": [
+   "water-spray-int"
+  ],
+  "张撕": [
+   "paper",
+   "rip"
+  ],
+  "张撕裂": [
+   "paper",
+   "rip"
+  ],
+  "张起": [
+   "paper"
+  ],
+  "张起皱": [
+   "paper"
+  ],
+  "张运": [
+   "paper",
+   "movement"
+  ],
+  "张运动": [
+   "paper",
+   "movement"
+  ],
+  "弦乐钢": [
+   "esm"
+  ],
+  "弦乐钢琴": [
+   "esm"
+  ],
+  "弩张": [
+   "draw"
+  ],
+  "弹运": [
+   "bullet",
+   "movement"
+  ],
+  "弹运动": [
+   "bullet",
+   "movement"
+  ],
+  "强光爆": [
+   "esm",
+   "oneshot"
+  ],
+  "强光爆发": [
+   "esm",
+   "oneshot"
+  ],
+  "强大的冲": [
+   "powerful",
+   "dash"
+  ],
+  "强烈心": [
+   "esm"
+  ],
+  "强烈心烦": [
+   "esm"
+  ],
+  "强烈烦": [
+   "esm"
+  ],
+  "强烈烦扰": [
+   "esm"
+  ],
+  "强盗": [
+   "esm"
+  ],
+  "强盗犯": [
+   "esm"
+  ],
+  "强盗犯罪": [
+   "esm"
+  ],
+  "强硬": [
+   "hard"
+  ],
+  "强高": [
+   "sword-schwing-slice-strong-high"
+  ],
+  "归来": [
+   "back"
+  ],
+  "形呼": [
+   "morph",
+   "whoosh"
+  ],
+  "形呼呼": [
+   "morph",
+   "whoosh"
+  ],
+  "形巨": [
+   "esm"
+  ],
+  "形巨魔": [
+   "esm"
+  ],
+  "形巨魔部": [
+   "esm"
+  ],
+  "形释": [
+   "wav-bow",
+   "release"
+  ],
+  "形释放": [
+   "wav-bow",
+   "release"
+  ],
+  "形释放器": [
+   "wav-bow",
+   "release"
+  ],
+  "形鞭": [
+   "morph",
+   "whip"
+  ],
+  "形鞭子": [
+   "morph",
+   "whip"
+  ],
+  "形项": [
+   "morph",
+   "item"
+  ],
+  "影响通": [
+   "esm"
+  ],
+  "影响通知": [
+   "esm"
+  ],
+  "影素": [
+   "matter",
+   "cinematic"
+  ],
+  "影素材": [
+   "matter",
+   "cinematic"
+  ],
+  "律优美的": [
+   "melodic",
+   "win"
+  ],
+  "律刺": [
+   "esm"
+  ],
+  "律损": [
+   "melodic",
+   "loss"
+  ],
+  "律损失": [
+   "melodic",
+   "loss"
+  ],
+  "律的": [
+   "melodic",
+   "loss"
+  ],
+  "律的失": [
+   "melodic",
+   "loss"
+  ],
+  "律的失落": [
+   "melodic",
+   "loss"
+  ],
+  "徒吗": [
+   "esm"
+  ],
+  "得光": [
+   "snow-slide-by-icy",
+   "scrape-smooth"
+  ],
+  "得光滑": [
+   "snow-slide-by-icy",
+   "scrape-smooth"
+  ],
+  "得凹": [
+   "snow-slide-by-icy",
+   "scrape-bumpy"
+  ],
+  "得凹凸": [
+   "snow-slide-by-icy",
+   "scrape-bumpy"
+  ],
+  "得凹凸不": [
+   "snow-slide-by-icy",
+   "scrape-bumpy"
+  ],
+  "得吱吱嘎": [
+   "door-wood-worn-creaky-open-med"
+  ],
+  "得比": [
+   "win"
+  ],
+  "得比赛": [
+   "win"
+  ],
+  "循环": [
+   "loop"
+  ],
+  "微型钻": [
+   "micro",
+   "drill"
+  ],
+  "微型钻头": [
+   "micro",
+   "drill"
+  ],
+  "微波门": [
+   "med"
+  ],
+  "微波门关": [
+   "med",
+   "microwave-door-close-med"
+  ],
+  "微波门打": [
+   "med",
+   "microwave-door-open-med"
+  ],
+  "微笑": [
+   "smile"
+  ],
+  "微米": [
+   "captured",
+   "micron"
+  ],
+  "微风": [
+   "breeze"
+  ],
+  "德国": [
+   "dog-german"
+  ],
+  "德国牧": [
+   "dog-german"
+  ],
+  "德国牧羊": [
+   "dog-german"
+  ],
+  "德雷": [
+   "dremel",
+   "grinder"
+  ],
+  "德雷梅": [
+   "dremel",
+   "grinder"
+  ],
+  "德雷梅尔": [
+   "dremel",
+   "grinder"
+  ],
+  "心灵": [
+   "mind"
+  ],
+  "心烦通": [
+   "esm"
+  ],
+  "心烦通知": [
+   "esm"
+  ],
+  "心腹": [
+   "esm"
+  ],
+  "心腹一": [
+   "esm"
+  ],
+  "心腹一枪": [
+   "esm"
+  ],
+  "心腹一次": [
+   "esm"
+  ],
+  "志性圈": [
+   "wav-iconic",
+   "snare"
+  ],
+  "志性圈套": [
+   "wav-iconic",
+   "snare"
+  ],
+  "志性游": [
+   "wav-iconic",
+   "rides"
+  ],
+  "志性游乐": [
+   "wav-iconic",
+   "rides"
+  ],
+  "志性的一": [
+   "wav-iconic",
+   "kick"
+  ],
+  "志性的掌": [
+   "wav-iconic",
+   "clap"
+  ],
+  "志性的汤": [
+   "wav-iconic",
+   "toms"
+  ],
+  "志性的第": [
+   "wav-iconic",
+   "roll"
+  ],
+  "志性的裂": [
+   "wav-iconic",
+   "crackle"
+  ],
+  "志性的踢": [
+   "wav-iconic",
+   "kick"
+  ],
+  "志性的钹": [
+   "wav-iconic",
+   "cymbal"
+  ],
+  "志性的陷": [
+   "wav-iconic",
+   "snare"
+  ],
+  "志性的骑": [
+   "wav-iconic",
+   "ride"
+  ],
+  "志性的鼓": [
+   "wav-iconic",
+   "clap"
+  ],
+  "志性钹": [
+   "wav-iconic",
+   "cymbal"
+  ],
+  "志性陷": [
+   "wav-iconic",
+   "snare"
+  ],
+  "志性陷阱": [
+   "wav-iconic",
+   "snare"
+  ],
+  "忘记": [
+   "forget"
+  ],
+  "忧郁": [
+   "melancholic"
+  ],
+  "快乐": [
+   "happy"
+  ],
+  "快瘦": [
+   "sword-schwing-fast-thin"
+  ],
+  "快速": [
+   "fast"
+  ],
+  "快速啁": [
+   "data-scroll-progress"
+  ],
+  "快速啁啾": [
+   "data-scroll-progress"
+  ],
+  "快速喷": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "快速喷水": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "快速平": [
+   "fire-torch-whoosh-smooth-fast"
+  ],
+  "快速平稳": [
+   "fire-torch-whoosh-smooth-fast"
+  ],
+  "快速滚": [
+   "wheels-marshall"
+  ],
+  "快速滚动": [
+   "wheels-marshall"
+  ],
+  "快速短路": [
+   "fire-torch-whoosh-fast-short"
+  ],
+  "怀特": [
+   "esm"
+  ],
+  "怀特怪": [
+   "esm"
+  ],
+  "怀特怪物": [
+   "esm"
+  ],
+  "态上": [
+   "static",
+   "rise"
+  ],
+  "态上升": [
+   "static",
+   "rise"
+  ],
+  "怒战": [
+   "esm"
+  ],
+  "怒战斗": [
+   "esm"
+  ],
+  "怕的毒": [
+   "esm"
+  ],
+  "怕的毒刺": [
+   "esm"
+  ],
+  "怖无": [
+   "esm"
+  ],
+  "怖无人": [
+   "esm"
+  ],
+  "怖无人机": [
+   "esm"
+  ],
+  "思念": [
+   "longing"
+  ],
+  "思绪": [
+   "thought"
+  ],
+  "性一": [
+   "esm"
+  ],
+  "性一次": [
+   "esm"
+  ],
+  "性一次性": [
+   "esm"
+  ],
+  "性单": [
+   "esm"
+  ],
+  "性单音": [
+   "esm"
+  ],
+  "性单音口": [
+   "esm"
+  ],
+  "性发声凯": [
+   "esm"
+  ],
+  "性发声呼": [
+   "esm"
+  ],
+  "性发声对": [
+   "esm"
+  ],
+  "性发声模": [
+   "esm"
+  ],
+  "性发声蜘": [
+   "esm"
+  ],
+  "性吸": [
+   "esm"
+  ],
+  "性吸气": [
+   "esm"
+  ],
+  "性吸气呼": [
+   "esm"
+  ],
+  "性呐": [
+   "esm"
+  ],
+  "性呐喊": [
+   "esm"
+  ],
+  "性呼": [
+   "esm",
+   "rogue"
+  ],
+  "性呼吸": [
+   "esm",
+   "rogue"
+  ],
+  "性咳嗽黑": [
+   "esm"
+  ],
+  "性声": [
+   "esm"
+  ],
+  "性声音": [
+   "esm"
+  ],
+  "性声音口": [
+   "esm"
+  ],
+  "性声音说": [
+   "esm"
+  ],
+  "性干": [
+   "esm"
+  ],
+  "性干单": [
+   "esm"
+  ],
+  "性干单音": [
+   "esm"
+  ],
+  "性干巴": [
+   "esm"
+  ],
+  "性干巴巴": [
+   "esm"
+  ],
+  "性干性": [
+   "esm"
+  ],
+  "性干性一": [
+   "esm"
+  ],
+  "性干涸": [
+   "esm"
+  ],
+  "性干涸的": [
+   "esm"
+  ],
+  "性干练": [
+   "esm"
+  ],
+  "性快乐": [
+   "esm"
+  ],
+  "性快乐发": [
+   "esm"
+  ],
+  "性游": [
+   "wav-iconic",
+   "rides"
+  ],
+  "性游乐": [
+   "wav-iconic",
+   "rides"
+  ],
+  "性游乐设": [
+   "wav-iconic",
+   "rides"
+  ],
+  "性生病": [
+   "esm"
+  ],
+  "性生病吸": [
+   "esm"
+  ],
+  "性疼": [
+   "esm"
+  ],
+  "性疼痛": [
+   "esm"
+  ],
+  "性疼痛伤": [
+   "esm"
+  ],
+  "性疼痛受": [
+   "esm"
+  ],
+  "性的一": [
+   "wav-iconic",
+   "kick"
+  ],
+  "性的一脚": [
+   "wav-iconic",
+   "kick"
+  ],
+  "性的掌": [
+   "wav-iconic",
+   "clap"
+  ],
+  "性的掌声": [
+   "wav-iconic",
+   "clap"
+  ],
+  "性的汤": [
+   "wav-iconic",
+   "toms"
+  ],
+  "性的汤姆": [
+   "wav-iconic",
+   "toms"
+  ],
+  "性的第": [
+   "wav-iconic",
+   "roll"
+  ],
+  "性的裂": [
+   "wav-iconic",
+   "crackle"
+  ],
+  "性的裂纹": [
+   "wav-iconic",
+   "crackle"
+  ],
+  "性的踢": [
+   "wav-iconic",
+   "kick"
+  ],
+  "性的踢腿": [
+   "wav-iconic",
+   "kick"
+  ],
+  "性的钹": [
+   "wav-iconic",
+   "cymbal"
+  ],
+  "性的陷": [
+   "wav-iconic",
+   "snare"
+  ],
+  "性的陷阱": [
+   "wav-iconic",
+   "snare"
+  ],
+  "性的骑": [
+   "wav-iconic",
+   "ride"
+  ],
+  "性的骑行": [
+   "wav-iconic",
+   "ride"
+  ],
+  "性的鼓": [
+   "wav-iconic",
+   "clap"
+  ],
+  "性的鼓掌": [
+   "wav-iconic",
+   "clap"
+  ],
+  "性表": [
+   "esm"
+  ],
+  "性表情": [
+   "esm"
+  ],
+  "性表情强": [
+   "esm"
+  ],
+  "性表情抢": [
+   "esm"
+  ],
+  "性语": [
+   "esm"
+  ],
+  "性语音": [
+   "esm"
+  ],
+  "性语音对": [
+   "esm"
+  ],
+  "性陷": [
+   "snare",
+   "wav-iconic"
+  ],
+  "性陷阱": [
+   "snare",
+   "wav-iconic"
+  ],
+  "怪物生": [
+   "esm",
+   "oneshot"
+  ],
+  "怪物生物": [
+   "esm",
+   "oneshot"
+  ],
+  "怪物痛": [
+   "esm"
+  ],
+  "怪物痛苦": [
+   "esm"
+  ],
+  "怪物聊": [
+   "esm"
+  ],
+  "怪物聊天": [
+   "esm"
+  ],
+  "总是": [
+   "always"
+  ],
+  "恋人": [
+   "lovers"
+  ],
+  "恐怖": [
+   "horror"
+  ],
+  "恐怖无": [
+   "esm"
+  ],
+  "恐怖无人": [
+   "esm"
+  ],
+  "恐惧": [
+   "fear"
+  ],
+  "恐龙巫": [
+   "esm"
+  ],
+  "恐龙巫婆": [
+   "esm"
+  ],
+  "恐龙生": [
+   "esm"
+  ],
+  "恐龙生物": [
+   "esm"
+  ],
+  "恶魔": [
+   "devil",
+   "demon"
+  ],
+  "悔恨": [
+   "remorse"
+  ],
+  "悚然各": [
+   "esm"
+  ],
+  "悚然各种": [
+   "esm"
+  ],
+  "悚然的各": [
+   "esm"
+  ],
+  "悬崖": [
+   "cliff"
+  ],
+  "悬念": [
+   "suspense"
+  ],
+  "悬疑令": [
+   "esm"
+  ],
+  "悬疑令人": [
+   "esm"
+  ],
+  "悲伤": [
+   "sad"
+  ],
+  "悲痛": [
+   "grief"
+  ],
+  "情强": [
+   "esm"
+  ],
+  "情强盗": [
+   "esm"
+  ],
+  "情强盗犯": [
+   "esm"
+  ],
+  "情抢": [
+   "esm"
+  ],
+  "情抢劫": [
+   "esm"
+  ],
+  "情抢劫犯": [
+   "esm"
+  ],
+  "情抢劫罪": [
+   "esm"
+  ],
+  "情抢匪": [
+   "esm"
+  ],
+  "情抢匪犯": [
+   "esm"
+  ],
+  "情景": [
+   "scape"
+  ],
+  "惊喜": [
+   "esm"
+  ],
+  "惊喜揭": [
+   "esm"
+  ],
+  "惊喜揭示": [
+   "esm"
+  ],
+  "惊悚": [
+   "thriller"
+  ],
+  "意大利": [
+   "italy"
+  ],
+  "愤怒战": [
+   "esm"
+  ],
+  "愤怒战斗": [
+   "esm"
+  ],
+  "慢滑": [
+   "fan-japanese-open-slow-smooth"
+  ],
+  "慢滚": [
+   "wheels-marshall"
+  ],
+  "慢滚动": [
+   "wheels-marshall"
+  ],
+  "慢踏": [
+   "bicycle-retro",
+   "cruiser-by-slow-pedaling"
+  ],
+  "慢踏板": [
+   "bicycle-retro",
+   "cruiser-by-slow-pedaling"
+  ],
+  "慢软": [
+   "fan-japanese-close-slow-soft"
+  ],
+  "懒散": [
+   "esm",
+   "oneshot"
+  ],
+  "懒虫": [
+   "esm",
+   "oneshot"
+  ],
+  "戈尔冲": [
+   "gore",
+   "impact"
+  ],
+  "戈尔冲击": [
+   "gore",
+   "impact"
+  ],
+  "戈尔运": [
+   "gore",
+   "movement"
+  ],
+  "戈尔运动": [
+   "gore",
+   "movement"
+  ],
+  "戏人声外": [
+   "esm",
+   "oneshot"
+  ],
+  "戏制作光": [
+   "esm",
+   "oneshot"
+  ],
+  "戏制作地": [
+   "esm",
+   "oneshot"
+  ],
+  "戏发声": [
+   "esm",
+   "oneshot"
+  ],
+  "戏发声外": [
+   "esm",
+   "oneshot"
+  ],
+  "戏声音外": [
+   "esm",
+   "oneshot"
+  ],
+  "戏成就解": [
+   "esm"
+  ],
+  "戏有声": [
+   "esm",
+   "oneshot"
+  ],
+  "戏有声外": [
+   "esm",
+   "oneshot"
+  ],
+  "戏有声机": [
+   "esm",
+   "oneshot"
+  ],
+  "戏武器加": [
+   "esm",
+   "oneshot"
+  ],
+  "戏武器等": [
+   "esm",
+   "oneshot"
+  ],
+  "戏爆炸冲": [
+   "esm",
+   "oneshot"
+  ],
+  "戏爆炸远": [
+   "esm",
+   "oneshot"
+  ],
+  "戏爆炸遥": [
+   "esm",
+   "oneshot"
+  ],
+  "戏足迹小": [
+   "esm"
+  ],
+  "戏足迹猎": [
+   "esm",
+   "oneshot"
+  ],
+  "成为男": [
+   "esm"
+  ],
+  "成为男性": [
+   "esm"
+  ],
+  "成功的声": [
+   "esm"
+  ],
+  "成平": [
+   "wav-tie",
+   "game"
+  ],
+  "成平局": [
+   "wav-tie",
+   "game"
+  ],
+  "我们": [
+   "we"
+  ],
+  "我们的": [
+   "our"
+  ],
+  "我的": [
+   "my"
+  ],
+  "我的家": [
+   "wav-my",
+   "hometown"
+  ],
+  "我的家乡": [
+   "wav-my",
+   "hometown"
+  ],
+  "或许": [
+   "might"
+  ],
+  "战争": [
+   "war"
+  ],
+  "战斗": [
+   "battle",
+   "fight"
+  ],
+  "截止": [
+   "book",
+   "close"
+  ],
+  "截止日": [
+   "book",
+   "close"
+  ],
+  "截止日期": [
+   "book",
+   "close"
+  ],
+  "房子": [
+   "house"
+  ],
+  "房间": [
+   "room"
+  ],
+  "所冲": [
+   "toilet",
+   "flush"
+  ],
+  "所冲水": [
+   "toilet",
+   "flush"
+  ],
+  "扁扁": [
+   "esm"
+  ],
+  "扁扁扁": [
+   "esm"
+  ],
+  "扁扁扁扁": [
+   "esm"
+  ],
+  "扇子": [
+   "fan-japanese-wave-flutter"
+  ],
+  "扇子日": [
+   "fan-japanese-wave-flutter"
+  ],
+  "扇子日本": [
+   "fan-japanese-wave-flutter"
+  ],
+  "扇小手": [
+   "fan-small"
+  ],
+  "扇小手持": [
+   "fan-small"
+  ],
+  "扇日本低": [
+   "fan-japanese-low-wave-flutter",
+   "fan-japanese-low-close-bumpy"
+  ],
+  "扇日本公": [
+   "fan-japanese-open-slow-smooth"
+  ],
+  "扇日本关": [
+   "fan-japanese-close-slow-soft"
+  ],
+  "手命": [
+   "sword-archer-hits-scrapes-seq-med"
+  ],
+  "手命中": [
+   "sword-archer-hits-scrapes-seq-med"
+  ],
+  "手命中擦": [
+   "sword-archer-hits-scrapes-seq-med"
+  ],
+  "手套作": [
+   "door-garage-glovers-op"
+  ],
+  "手套作品": [
+   "door-garage-glovers-op"
+  ],
+  "手持式转": [
+   "drill-handheld-revs-short"
+  ],
+  "手持式运": [
+   "fan-small",
+   "handheld-run-short"
+  ],
+  "手指撕": [
+   "vedgitation"
+  ],
+  "手指撕裂": [
+   "vedgitation"
+  ],
+  "手推车": [
+   "trolley"
+  ],
+  "手放下": [
+   "toaster-handle"
+  ],
+  "手枪双": [
+   "esm",
+   "oneshot"
+  ],
+  "手枪双电": [
+   "esm",
+   "oneshot"
+  ],
+  "手枪爆": [
+   "esm",
+   "oneshot"
+  ],
+  "手枪爆炸": [
+   "esm",
+   "oneshot"
+  ],
+  "手枪重": [
+   "esm",
+   "oneshot"
+  ],
+  "手枪重新": [
+   "esm",
+   "oneshot"
+  ],
+  "手道呼": [
+   "karate",
+   "whoosh"
+  ],
+  "手锯切": [
+   "hand",
+   "saw-cutting"
+  ],
+  "手锯切割": [
+   "hand",
+   "saw-cutting"
+  ],
+  "手风琴": [
+   "accordion"
+  ],
+  "扑动呼": [
+   "flutter",
+   "whoosh"
+  ],
+  "扑动呼呼": [
+   "flutter",
+   "whoosh"
+  ],
+  "扑通一": [
+   "plop"
+  ],
+  "扑通一声": [
+   "plop"
+  ],
+  "打倒男": [
+   "esm"
+  ],
+  "打倒男性": [
+   "esm"
+  ],
+  "打单": [
+   "mud-splats-short-singles"
+  ],
+  "打单打": [
+   "mud-splats-short-singles"
+  ],
+  "打孔机": [
+   "paper",
+   "punch"
+  ],
+  "打开保": [
+   "open",
+   "vault"
+  ],
+  "打开保险": [
+   "open",
+   "vault"
+  ],
+  "打开时": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "打开时吱": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "打开音": [
+   "open",
+   "tone"
+  ],
+  "打开音调": [
+   "open",
+   "tone"
+  ],
+  "打成": [
+   "wav-tie",
+   "game"
+  ],
+  "打成平": [
+   "wav-tie",
+   "game"
+  ],
+  "打成平局": [
+   "wav-tie",
+   "game"
+  ],
+  "打架咕": [
+   "esm"
+  ],
+  "打架咕哝": [
+   "esm"
+  ],
+  "打架的": [
+   "esm"
+  ],
+  "打架的男": [
+   "esm"
+  ],
+  "打通": [
+   "knock",
+   "notification"
+  ],
+  "打通知": [
+   "knock",
+   "notification"
+  ],
+  "扔鸽": [
+   "wav-thrown"
+  ],
+  "扔鸽子": [
+   "wav-thrown"
+  ],
+  "托举": [
+   "cu"
+  ],
+  "托举理": [
+   "cu"
+  ],
+  "托举理疗": [
+   "cu"
+  ],
+  "扣撕": [
+   "velcro",
+   "tear"
+  ],
+  "扣撕裂": [
+   "velcro",
+   "tear"
+  ],
+  "扫地": [
+   "broom",
+   "sweeping"
+  ],
+  "扫帚": [
+   "broom",
+   "sweeping"
+  ],
+  "扫帚扫": [
+   "broom",
+   "sweeping"
+  ],
+  "扫帚扫地": [
+   "broom",
+   "sweeping"
+  ],
+  "扬旗": [
+   "flag-flapping-small"
+  ],
+  "扬旗帜": [
+   "flag-flapping-small"
+  ],
+  "扬旗帜的": [
+   "flag-flapping-small"
+  ],
+  "扭曲项": [
+   "item"
+  ],
+  "扭曲项目": [
+   "item"
+  ],
+  "扭矩": [
+   "losing",
+   "torque"
+  ],
+  "扰通知": [
+   "esm"
+  ],
+  "找一": [
+   "esm"
+  ],
+  "找一个": [
+   "esm"
+  ],
+  "找一个打": [
+   "esm"
+  ],
+  "承磨": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "承磨粒": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "技术出": [
+   "tech",
+   "appear"
+  ],
+  "技术出现": [
+   "tech",
+   "appear"
+  ],
+  "技术升": [
+   "tech",
+   "upgrade"
+  ],
+  "技术升级": [
+   "tech",
+   "upgrade"
+  ],
+  "技点": [
+   "click"
+  ],
+  "技点击": [
+   "click"
+  ],
+  "技转型": [
+   "transition"
+  ],
+  "把东西塞": [
+   "stuff",
+   "trash"
+  ],
+  "把嗖嗖快": [
+   "fire-torch-whoosh-fast-short"
+  ],
+  "把手放": [
+   "toaster-handle"
+  ],
+  "把手放下": [
+   "toaster-handle"
+  ],
+  "投掷武": [
+   "wav-throw",
+   "weapon"
+  ],
+  "投掷武器": [
+   "wav-throw",
+   "weapon"
+  ],
+  "投递": [
+   "book",
+   "drop"
+  ],
+  "抖玻": [
+   "esm"
+  ],
+  "抖玻璃": [
+   "esm"
+  ],
+  "抖玻璃混": [
+   "esm"
+  ],
+  "抢劫": [
+   "esm"
+  ],
+  "抢劫犯": [
+   "esm"
+  ],
+  "抢劫犯暴": [
+   "esm"
+  ],
+  "抢劫犯犯": [
+   "esm"
+  ],
+  "抢劫犯罪": [
+   "esm"
+  ],
+  "抢劫罪": [
+   "esm"
+  ],
+  "抢劫罪犯": [
+   "esm"
+  ],
+  "抢匪": [
+   "esm"
+  ],
+  "抢匪犯": [
+   "esm"
+  ],
+  "抢匪犯罪": [
+   "esm"
+  ],
+  "报旋": [
+   "esm"
+  ],
+  "报旋律": [
+   "esm"
+  ],
+  "报旋律毒": [
+   "esm"
+  ],
+  "报管": [
+   "esm"
+  ],
+  "报管弦": [
+   "esm"
+  ],
+  "报管弦乐": [
+   "esm"
+  ],
+  "报纸大": [
+   "newspaper-hit-flam"
+  ],
+  "报纸大热": [
+   "newspaper-hit-flam"
+  ],
+  "报纸猛": [
+   "flam",
+   "newspaper-hit-flam-hard"
+  ],
+  "报纸猛烈": [
+   "flam",
+   "newspaper-hit-flam-hard"
+  ],
+  "报负": [
+   "esm"
+  ],
+  "报负面": [
+   "esm"
+  ],
+  "报负面失": [
+   "esm"
+  ],
+  "报身": [
+   "esm"
+  ],
+  "报身份": [
+   "esm"
+  ],
+  "抨击": [
+   "flam",
+   "newspaper-hit-flam-hard"
+  ],
+  "抨击了": [
+   "flam",
+   "newspaper-hit-flam-hard"
+  ],
+  "抽血": [
+   "blood",
+   "squeeze"
+  ],
+  "拉丁": [
+   "latin"
+  ],
+  "拉金": [
+   "switch-light-pull-metal"
+  ],
+  "拉金属": [
+   "switch-light-pull-metal"
+  ],
+  "拉链短": [
+   "zipper-pants-short"
+  ],
+  "拉链短裤": [
+   "zipper-pants-short"
+  ],
+  "拔弩": [
+   "draw"
+  ],
+  "拔弩张": [
+   "draw"
+  ],
+  "拟怪": [
+   "esm"
+  ],
+  "拟怪物": [
+   "esm"
+  ],
+  "拟怪物攻": [
+   "esm"
+  ],
+  "拟怪物疼": [
+   "esm"
+  ],
+  "拟过": [
+   "wav-simulated",
+   "transition"
+  ],
+  "拟过渡": [
+   "wav-simulated",
+   "transition"
+  ],
+  "拟音": [
+   "foley"
+  ],
+  "拨动高": [
+   "data-beep-glassy"
+  ],
+  "择商": [
+   "esm"
+  ],
+  "择商业": [
+   "esm"
+  ],
+  "择商业农": [
+   "esm"
+  ],
+  "择堡": [
+   "esm"
+  ],
+  "择堡垒": [
+   "esm"
+  ],
+  "择机": [
+   "select",
+   "robot"
+  ],
+  "择机器": [
+   "select",
+   "robot"
+  ],
+  "择机器人": [
+   "select",
+   "robot"
+  ],
+  "拱顶": [
+   "esm",
+   "oneshot"
+  ],
+  "拱顶关": [
+   "esm",
+   "oneshot"
+  ],
+  "拱顶关闭": [
+   "esm",
+   "oneshot"
+  ],
+  "拱顶打": [
+   "esm",
+   "oneshot"
+  ],
+  "拱顶打开": [
+   "esm",
+   "oneshot"
+  ],
+  "拳男": [
+   "esm"
+  ],
+  "拳男性": [
+   "esm"
+  ],
+  "拳男性干": [
+   "esm"
+  ],
+  "持式转": [
+   "drill-handheld-revs-short"
+  ],
+  "持式转速": [
+   "drill-handheld-revs-short"
+  ],
+  "持式运": [
+   "fan-small",
+   "handheld-run-short"
+  ],
+  "持式运行": [
+   "fan-small",
+   "handheld-run-short"
+  ],
+  "持续低鸣": [
+   "drone"
+  ],
+  "指撕": [
+   "vedgitation"
+  ],
+  "指撕裂": [
+   "vedgitation"
+  ],
+  "按钮金": [
+   "sml",
+   "button-metal-sml-loose-push"
+  ],
+  "按钮金属": [
+   "sml",
+   "button-metal-sml-loose-push"
+  ],
+  "振颤": [
+   "esm"
+  ],
+  "振颤抖": [
+   "esm"
+  ],
+  "振颤抖玻": [
+   "esm"
+  ],
+  "捕获微": [
+   "captured",
+   "micron"
+  ],
+  "捕获微米": [
+   "captured",
+   "micron"
+  ],
+  "捕鼠": [
+   "mouse"
+  ],
+  "捕鼠器": [
+   "mouse"
+  ],
+  "损得": [
+   "door-wood-worn-creaky-open-fast"
+  ],
+  "损得吱": [
+   "door-wood-worn-creaky-open-fast"
+  ],
+  "损得吱吱": [
+   "door-wood-worn-creaky-open-fast"
+  ],
+  "损砰": [
+   "door-wood-worn-bang-fist"
+  ],
+  "换人": [
+   "wav-player",
+   "change"
+  ],
+  "换管": [
+   "tube",
+   "change"
+  ],
+  "据处理数": [
+   "data-process-number",
+   "crunch"
+  ],
+  "据滚动典": [
+   "data-scrolling-typical"
+  ],
+  "据蜂鸣声": [
+   "data-beep-chirp"
+  ],
+  "据蜂鸣现": [
+   "data-beep-modern"
+  ],
+  "据蜂鸣计": [
+   "data-beep-counter",
+   "tick"
+  ],
+  "探戈": [
+   "tango"
+  ],
+  "接头钳": [
+   "tool-slipjoint"
+  ],
+  "接头钳动": [
+   "tool-slipjoint"
+  ],
+  "控制论过": [
+   "cybernetic",
+   "overload"
+  ],
+  "推进": [
+   "boost"
+  ],
+  "掷武": [
+   "wav-throw",
+   "weapon"
+  ],
+  "掷武器": [
+   "wav-throw",
+   "weapon"
+  ],
+  "提升链发": [
+   "lift-chains-rattle-short"
+  ],
+  "提升链吱": [
+   "mvs"
+  ],
+  "揭示脉": [
+   "esm"
+  ],
+  "揭示脉冲": [
+   "esm"
+  ],
+  "搭扣撕": [
+   "velcro",
+   "tear"
+  ],
+  "搭扣撕裂": [
+   "velcro",
+   "tear"
+  ],
+  "摇滚": [
+   "rock"
+  ],
+  "摇滚傀": [
+   "esm"
+  ],
+  "摇滚傀儡": [
+   "esm"
+  ],
+  "撕布": [
+   "tear-cloth-nylon-big-fast"
+  ],
+  "撕布尼": [
+   "tear-cloth-nylon-big-fast"
+  ],
+  "撕布尼龙": [
+   "tear-cloth-nylon-big-fast"
+  ],
+  "撞擦": [
+   "skateboard-curb",
+   "crash-scrape"
+  ],
+  "撞擦伤": [
+   "skateboard-curb",
+   "crash-scrape"
+  ],
+  "撞故障远": [
+   "esm",
+   "oneshot"
+  ],
+  "撞故障遥": [
+   "esm",
+   "oneshot"
+  ],
+  "操练": [
+   "drill-handheld-revs-short"
+  ],
+  "操练手": [
+   "drill-handheld-revs-short"
+  ],
+  "操练手持": [
+   "drill-handheld-revs-short"
+  ],
+  "擎盖": [
+   "water-spray-int"
+  ],
+  "擎盖内": [
+   "water-spray-int"
+  ],
+  "擦伤序": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "擦伤序列": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "攻击摧": [
+   "esm"
+  ],
+  "攻击摧毁": [
+   "esm"
+  ],
+  "攻击男性": [
+   "esm"
+  ],
+  "放克": [
+   "funk"
+  ],
+  "放声": [
+   "esm"
+  ],
+  "放声大": [
+   "esm"
+  ],
+  "放声大笑": [
+   "esm"
+  ],
+  "放铁": [
+   "steam"
+  ],
+  "放铁吹": [
+   "steam",
+   "release-iron-puff"
+  ],
+  "放铁吹气": [
+   "steam",
+   "release-iron-puff"
+  ],
+  "放铁呼": [
+   "steam"
+  ],
+  "放铁呼吸": [
+   "steam"
+  ],
+  "放铁屑": [
+   "steam"
+  ],
+  "放铁屑发": [
+   "steam"
+  ],
+  "放铁屑硬": [
+   "steam",
+   "release-iron-chuff-hard"
+  ],
+  "放铁槽": [
+   "steam",
+   "release-iron-chuff-doppler"
+  ],
+  "政府攻": [
+   "esm"
+  ],
+  "政府攻击": [
+   "esm"
+  ],
+  "故事": [
+   "story"
+  ],
+  "故障远": [
+   "esm",
+   "oneshot"
+  ],
+  "故障远程": [
+   "esm",
+   "oneshot"
+  ],
+  "故障遥": [
+   "esm",
+   "oneshot"
+  ],
+  "故障遥远": [
+   "esm",
+   "oneshot"
+  ],
+  "教堂": [
+   "church"
+  ],
+  "敦地": [
+   "subway-london"
+  ],
+  "敦地铁": [
+   "subway-london"
+  ],
+  "数到": [
+   "count",
+   "score"
+  ],
+  "数器滴": [
+   "data-beep-counter",
+   "tick"
+  ],
+  "数器滴答": [
+   "data-beep-counter",
+   "tick"
+  ],
+  "数字": [
+   "number"
+  ],
+  "数字处": [
+   "data-process-number",
+   "crunch"
+  ],
+  "数字处理": [
+   "data-process-number",
+   "crunch"
+  ],
+  "数字风": [
+   "digital"
+  ],
+  "敲打通": [
+   "knock",
+   "notification"
+  ],
+  "敲打通知": [
+   "knock",
+   "notification"
+  ],
+  "文字": [
+   "word"
+  ],
+  "斗呻": [
+   "esm"
+  ],
+  "斗呻吟": [
+   "esm"
+  ],
+  "斗呼噜": [
+   "esm"
+  ],
+  "斗呼噜呼": [
+   "esm"
+  ],
+  "料书": [
+   "plastic",
+   "writing"
+  ],
+  "料书写": [
+   "plastic",
+   "writing"
+  ],
+  "料倒": [
+   "drink",
+   "pour"
+  ],
+  "料挤": [
+   "plastic",
+   "squeeze"
+  ],
+  "料挤压": [
+   "plastic",
+   "squeeze"
+  ],
+  "料撕": [
+   "cloth",
+   "rip"
+  ],
+  "料撕裂": [
+   "cloth",
+   "rip"
+  ],
+  "料泡": [
+   "switch-plastic-bubble"
+  ],
+  "料泡泡": [
+   "switch-plastic-bubble"
+  ],
+  "料泡泡机": [
+   "switch-plastic-bubble"
+  ],
+  "料短强": [
+   "wobble-plastic-short-strong"
+  ],
+  "料短薄": [
+   "wobble-plastic-short-thin"
+  ],
+  "料磨": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "料磨损": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "断路": [
+   "breakerbox",
+   "rise"
+  ],
+  "断路器": [
+   "breakerbox",
+   "rise"
+  ],
+  "断路器箱": [
+   "breakerbox",
+   "rise"
+  ],
+  "斯尔": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "斯尔冲": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "斯尔冲出": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "斯帕迪": [
+   "traffic-dt-spadina-far"
+  ],
+  "斯帕迪纳": [
+   "traffic-dt-spadina-far"
+  ],
+  "斯沃": [
+   "swoosh"
+  ],
+  "斯沃什": [
+   "swoosh"
+  ],
+  "斯派": [
+   "spacey",
+   "win"
+  ],
+  "斯派西": [
+   "spacey",
+   "win"
+  ],
+  "斯派西赢": [
+   "spacey",
+   "win"
+  ],
+  "方打": [
+   "door-plane-overhead-open"
+  ],
+  "方打开": [
+   "door-plane-overhead-open"
+  ],
+  "施威": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "施威格": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "施威格刮": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "施温": [
+   "sword-ruby-schwing",
+   "sword-ruby-schwing-scrape"
+  ],
+  "施温刮": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "旅程": [
+   "journey"
+  ],
+  "旅行": [
+   "travel"
+  ],
+  "旋律": [
+   "melody"
+  ],
+  "旋律刺": [
+   "esm"
+  ],
+  "旋律损": [
+   "melodic",
+   "loss"
+  ],
+  "旋律损失": [
+   "melodic",
+   "loss"
+  ],
+  "旋律的": [
+   "melodic",
+   "loss"
+  ],
+  "旋律的失": [
+   "melodic",
+   "loss"
+  ],
+  "旋转滚": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "旋转滚珠": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "旋转滚轴": [
+   "wheel-spin-rollerblade-gritty"
+  ],
+  "旗帜的": [
+   "flag-flapping-small"
+  ],
+  "旗帜的小": [
+   "flag-flapping-small"
+  ],
+  "无人机强": [
+   "esm"
+  ],
+  "无形": [
+   "invisible"
+  ],
+  "无钻": [
+   "drill-mech-no"
+  ],
+  "无钻头": [
+   "drill-mech-no"
+  ],
+  "无钻头转": [
+   "drill-mech-no",
+   "bit-revs"
+  ],
+  "无钻头长": [
+   "drill-mech-no",
+   "bit-long"
+  ],
+  "日本低": [
+   "fan-japanese-low-wave-flutter",
+   "fan-japanese-low-close-bumpy"
+  ],
+  "日本低关": [
+   "fan-japanese-low-close-bumpy"
+  ],
+  "日本低频": [
+   "fan-japanese-low-wave-flutter"
+  ],
+  "日本关": [
+   "fan-japanese-close-slow-soft"
+  ],
+  "日本关闭": [
+   "fan-japanese-close-slow-soft"
+  ],
+  "日本波": [
+   "fan-japanese-wave-flutter"
+  ],
+  "日本波浪": [
+   "fan-japanese-wave-flutter"
+  ],
+  "早上": [
+   "esm"
+  ],
+  "早上好": [
+   "esm"
+  ],
+  "时代": [
+   "age"
+  ],
+  "时吱": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "时吱吱": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "时吱吱作": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "时钟": [
+   "clock"
+  ],
+  "时间": [
+   "time"
+  ],
+  "昆虫": [
+   "insect"
+  ],
+  "昆虫伤": [
+   "esm",
+   "oneshot"
+  ],
+  "昆虫伤害": [
+   "esm",
+   "oneshot"
+  ],
+  "昆虫攻": [
+   "esm",
+   "oneshot"
+  ],
+  "昆虫攻击": [
+   "esm",
+   "oneshot"
+  ],
+  "昆虫死": [
+   "esm",
+   "oneshot"
+  ],
+  "昆虫死亡": [
+   "esm",
+   "oneshot"
+  ],
+  "昆虫空": [
+   "esm",
+   "oneshot"
+  ],
+  "昆虫空闲": [
+   "esm",
+   "oneshot"
+  ],
+  "明亮": [
+   "bright"
+  ],
+  "明亮的嗖": [
+   "bright",
+   "whoosh"
+  ],
+  "星人伤": [
+   "esm",
+   "oneshot"
+  ],
+  "星人伤害": [
+   "esm",
+   "oneshot"
+  ],
+  "星人大": [
+   "esm",
+   "oneshot"
+  ],
+  "星人大伤": [
+   "esm",
+   "oneshot"
+  ],
+  "星人大懒": [
+   "esm",
+   "oneshot"
+  ],
+  "星人大攻": [
+   "esm",
+   "oneshot"
+  ],
+  "星人大死": [
+   "esm",
+   "oneshot"
+  ],
+  "星人小": [
+   "esm",
+   "oneshot"
+  ],
+  "星人小伤": [
+   "esm",
+   "oneshot"
+  ],
+  "星人小懒": [
+   "esm",
+   "oneshot"
+  ],
+  "星人小攻": [
+   "esm",
+   "oneshot"
+  ],
+  "星人小死": [
+   "esm",
+   "oneshot"
+  ],
+  "星人机制": [
+   "esm",
+   "oneshot"
+  ],
+  "星人猎": [
+   "esm",
+   "oneshot"
+  ],
+  "星人猎人": [
+   "esm",
+   "oneshot"
+  ],
+  "星人硬": [
+   "esm",
+   "oneshot"
+  ],
+  "星人空": [
+   "esm",
+   "oneshot"
+  ],
+  "星人空闲": [
+   "esm",
+   "oneshot"
+  ],
+  "星人类": [
+   "esm",
+   "oneshot"
+  ],
+  "星人类昆": [
+   "esm",
+   "oneshot"
+  ],
+  "星人货": [
+   "esm",
+   "oneshot"
+  ],
+  "星人货币": [
+   "esm",
+   "oneshot"
+  ],
+  "春雨循": [
+   "loop"
+  ],
+  "春雨循环": [
+   "loop"
+  ],
+  "是男性": [
+   "esm"
+  ],
+  "是男性表": [
+   "esm"
+  ],
+  "晃晃的装": [
+   "rickety",
+   "contraption"
+  ],
+  "晃的装": [
+   "rickety",
+   "contraption"
+  ],
+  "晃的装置": [
+   "rickety",
+   "contraption"
+  ],
+  "普贝": [
+   "chipbell"
+  ],
+  "普贝尔": [
+   "chipbell"
+  ],
+  "普赢": [
+   "sharp",
+   "win"
+  ],
+  "普赢了": [
+   "sharp",
+   "win"
+  ],
+  "晶破": [
+   "crystal",
+   "shatter"
+  ],
+  "晶破碎": [
+   "crystal",
+   "shatter"
+  ],
+  "暗魔王": [
+   "esm"
+  ],
+  "暗魔王哭": [
+   "esm"
+  ],
+  "暗魔王战": [
+   "esm"
+  ],
+  "暴圈": [
+   "loop",
+   "thunderstorm"
+  ],
+  "暴徒": [
+   "esm"
+  ],
+  "暴徒吗": [
+   "esm"
+  ],
+  "曲目": [
+   "track"
+  ],
+  "曲项": [
+   "item"
+  ],
+  "曲项目": [
+   "item"
+  ],
+  "更多": [
+   "more"
+  ],
+  "更好": [
+   "better"
+  ],
+  "更少": [
+   "less"
+  ],
+  "更轻": [
+   "bic"
+  ],
+  "更轻的": [
+   "bic"
+  ],
+  "曼一": [
+   "esm"
+  ],
+  "曼一枪": [
+   "esm"
+  ],
+  "曼一枪发": [
+   "esm"
+  ],
+  "曼一次": [
+   "esm"
+  ],
+  "曼一次发": [
+   "esm"
+  ],
+  "曼一次成": [
+   "esm"
+  ],
+  "曼单口": [
+   "esm"
+  ],
+  "曼单口对": [
+   "esm"
+  ],
+  "曾是": [
+   "was",
+   "were",
+   "been"
+  ],
+  "曾有": [
+   "had"
+  ],
+  "最后": [
+   "last"
+  ],
+  "最好": [
+   "best"
+  ],
+  "有声": [
+   "esm"
+  ],
+  "有声外": [
+   "esm",
+   "oneshot"
+  ],
+  "有声外星": [
+   "esm",
+   "oneshot"
+  ],
+  "有声机": [
+   "esm",
+   "oneshot"
+  ],
+  "有声机器": [
+   "esm",
+   "oneshot"
+  ],
+  "有声黑": [
+   "esm"
+  ],
+  "有声黑魔": [
+   "esm"
+  ],
+  "有时": [
+   "sometimes"
+  ],
+  "有机的血": [
+   "esm"
+  ],
+  "朋友男性": [
+   "esm"
+  ],
+  "服移": [
+   "servo-moving"
+  ],
+  "服移动": [
+   "servo-moving"
+  ],
+  "服移动卡": [
+   "servo-moving"
+  ],
+  "朝胜": [
+   "dynasty",
+   "victory"
+  ],
+  "朝胜利": [
+   "dynasty",
+   "victory"
+  ],
+  "木制皮": [
+   "wooden",
+   "pickup"
+  ],
+  "木制皮卡": [
+   "wooden",
+   "pickup"
+  ],
+  "木办": [
+   "o-c"
+  ],
+  "木办公": [
+   "o-c"
+  ],
+  "木办公室": [
+   "o-c"
+  ],
+  "木头": [
+   "wood"
+  ],
+  "木头磨坏": [
+   "door-wood-worn-creaks-open"
+  ],
+  "木头磨损": [
+   "door-wood-worn-creaky-open-fast"
+  ],
+  "木料磨": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "木料磨损": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "木棒": [
+   "door-barn-rolling-wood"
+  ],
+  "木磨损吱": [
+   "mvs",
+   "door-wood-worn-creaks-swing"
+  ],
+  "木磨损砰": [
+   "door-wood-worn-bang-fist"
+  ],
+  "未来": [
+   "future"
+  ],
+  "本低": [
+   "fan-japanese-low-wave-flutter",
+   "fan-japanese-low-close-bumpy"
+  ],
+  "本低关": [
+   "fan-japanese-low-close-bumpy"
+  ],
+  "本低关闭": [
+   "fan-japanese-low-close-bumpy"
+  ],
+  "本低频": [
+   "fan-japanese-low-wave-flutter"
+  ],
+  "本低频颤": [
+   "fan-japanese-low-wave-flutter"
+  ],
+  "本关": [
+   "fan-japanese-close-slow-soft"
+  ],
+  "本关闭": [
+   "fan-japanese-close-slow-soft"
+  ],
+  "本关闭慢": [
+   "fan-japanese-close-slow-soft"
+  ],
+  "本波": [
+   "fan-japanese-wave-flutter"
+  ],
+  "本波浪": [
+   "fan-japanese-wave-flutter"
+  ],
+  "术出": [
+   "appear"
+  ],
+  "术出现": [
+   "appear"
+  ],
+  "术升": [
+   "tech",
+   "upgrade"
+  ],
+  "术升级": [
+   "tech",
+   "upgrade"
+  ],
+  "术快": [
+   "sword-schwing-fast"
+  ],
+  "术快速": [
+   "sword-schwing-fast"
+  ],
+  "术片": [
+   "sword-schwing-slice-strong-high",
+   "sword-schwing-slice-strong"
+  ],
+  "术片强": [
+   "sword-schwing-slice-strong-high",
+   "sword-schwing-slice-strong"
+  ],
+  "术片强高": [
+   "sword-schwing-slice-strong-high"
+  ],
+  "机制科": [
+   "esm",
+   "oneshot"
+  ],
+  "机制科幻": [
+   "esm",
+   "oneshot"
+  ],
+  "机器人": [
+   "robot",
+   "bot"
+  ],
+  "机器人大": [
+   "esm",
+   "oneshot"
+  ],
+  "机器人撞": [
+   "robot",
+   "impact"
+  ],
+  "机器人气": [
+   "esm",
+   "oneshot"
+  ],
+  "机器人类": [
+   "esm"
+  ],
+  "机器人菜": [
+   "robotic",
+   "menu"
+  ],
+  "机器人部": [
+   "esm",
+   "oneshot"
+  ],
+  "机器人门": [
+   "esm",
+   "oneshot"
+  ],
+  "机小型": [
+   "electric"
+  ],
+  "机小型运": [
+   "electric"
+  ],
+  "机强": [
+   "esm"
+  ],
+  "机强烈": [
+   "esm"
+  ],
+  "机强烈心": [
+   "esm"
+  ],
+  "机强烈烦": [
+   "esm"
+  ],
+  "机把": [
+   "toaster-handle"
+  ],
+  "机把手": [
+   "toaster-handle"
+  ],
+  "机把手放": [
+   "toaster-handle"
+  ],
+  "机智": [
+   "witty"
+  ],
+  "机机械无": [
+   "drill-mech-no",
+   "bit-revs"
+  ],
+  "机械": [
+   "mechanical",
+   "machine",
+   "robotic"
+  ],
+  "机械力学": [
+   "mechanical",
+   "mechinisim"
+  ],
+  "机械无": [
+   "drill-mech-no"
+  ],
+  "机械无钻": [
+   "drill-mech-no"
+  ],
+  "机械重": [
+   "thump"
+  ],
+  "机械重击": [
+   "thump"
+  ],
+  "机滑梯": [
+   "nylon-airplane",
+   "slide"
+  ],
+  "机的血": [
+   "esm"
+  ],
+  "机的血淋": [
+   "esm"
+  ],
+  "机绳": [
+   "weedwacker-cord-retract"
+  ],
+  "机绳收": [
+   "weedwacker-cord-retract"
+  ],
+  "机绳缩": [
+   "weedwacker-cord-retract"
+  ],
+  "机绳缩回": [
+   "weedwacker-cord-retract"
+  ],
+  "机蜂": [
+   "toaster-buzzer-short-handle"
+  ],
+  "机蜂鸣": [
+   "toaster-buzzer-short-handle"
+  ],
+  "机蜂鸣器": [
+   "toaster-buzzer-short-handle"
+  ],
+  "机计": [
+   "computer"
+  ],
+  "机计算": [
+   "computer"
+  ],
+  "机驾": [
+   "beep-plane-cockpit"
+  ],
+  "机驾驶": [
+   "beep-plane-cockpit"
+  ],
+  "机驾驶舱": [
+   "beep-plane-cockpit"
+  ],
+  "杂项": [
+   "esm"
+  ],
+  "杂项可": [
+   "esm"
+  ],
+  "杂项可怕": [
+   "esm"
+  ],
+  "杂项各": [
+   "esm"
+  ],
+  "杂项各种": [
+   "esm"
+  ],
+  "杆踢腿低": [
+   "esm"
+  ],
+  "李箱关": [
+   "car-vw",
+   "golf-trunk-close"
+  ],
+  "李箱关闭": [
+   "car-vw",
+   "golf-trunk-close"
+  ],
+  "李箱空": [
+   "car-golf-trunk-air-open"
+  ],
+  "李箱空气": [
+   "car-golf-trunk-air-open"
+  ],
+  "村庄": [
+   "village"
+  ],
+  "束通": [
+   "end"
+  ],
+  "束通话": [
+   "end"
+  ],
+  "条快": [
+   "data-scroll-progress"
+  ],
+  "条快速": [
+   "data-scroll-progress"
+  ],
+  "条快速啁": [
+   "data-scroll-progress"
+  ],
+  "杯子叮": [
+   "mug",
+   "clank"
+  ],
+  "杯子叮当": [
+   "mug",
+   "clank"
+  ],
+  "杯纸": [
+   "coffee",
+   "cup-paper-drop"
+  ],
+  "杯纸杯": [
+   "coffee",
+   "cup-paper-drop"
+  ],
+  "杯茶": [
+   "water-pour-hot-mug-tea"
+  ],
+  "松推": [
+   "sml",
+   "button-metal-sml-loose-push"
+  ],
+  "松的通": [
+   "lighthearted",
+   "notification"
+  ],
+  "松的通知": [
+   "lighthearted",
+   "notification"
+  ],
+  "板上路": [
+   "skateboard-up-curb",
+   "hit-crash"
+  ],
+  "板上路缘": [
+   "skateboard-up-curb",
+   "hit-crash"
+  ],
+  "板声": [
+   "skateboard",
+   "sound"
+  ],
+  "板奥": [
+   "skateboard-olly-rolling-moves",
+   "skateboard-olly-standing"
+  ],
+  "板奥利": [
+   "skateboard-olly-rolling-moves",
+   "skateboard-olly-standing"
+  ],
+  "板奥利滚": [
+   "skateboard-olly-rolling-moves"
+  ],
+  "板奥利站": [
+   "skateboard-olly-standing"
+  ],
+  "板电": [
+   "sizzle-iron-electrical",
+   "zap"
+  ],
+  "板电震": [
+   "sizzle-iron-electrical",
+   "zap"
+  ],
+  "板粗": [
+   "mtn",
+   "bike-gears-pedal-rough"
+  ],
+  "板粗糙": [
+   "mtn",
+   "bike-gears-pedal-rough"
+  ],
+  "板跌": [
+   "skateboard-drop-crash-bounce"
+  ],
+  "板跌落": [
+   "skateboard-drop-crash-bounce"
+  ],
+  "板跌落碰": [
+   "skateboard-drop-crash-bounce"
+  ],
+  "板路": [
+   "skateboard-curb",
+   "crash-scrape"
+  ],
+  "板路缘": [
+   "skateboard-curb",
+   "crash-scrape"
+  ],
+  "板路缘碰": [
+   "skateboard-curb",
+   "crash-scrape"
+  ],
+  "板跳": [
+   "skateboard-jump-wheel",
+   "spin-land"
+  ],
+  "板跳轮": [
+   "skateboard-jump-wheel",
+   "spin-land"
+  ],
+  "板跳轮旋": [
+   "skateboard-jump-wheel",
+   "spin-land"
+  ],
+  "极乐": [
+   "bliss"
+  ],
+  "极转": [
+   "positive",
+   "transition"
+  ],
+  "极转变": [
+   "positive",
+   "transition"
+  ],
+  "林地环路": [
+   "loop"
+  ],
+  "林自": [
+   "mtn"
+  ],
+  "林自行": [
+   "mtn"
+  ],
+  "林自行车": [
+   "mtn"
+  ],
+  "果刺": [
+   "fruit",
+   "stab"
+  ],
+  "果撕": [
+   "fruit",
+   "tear"
+  ],
+  "果撕裂": [
+   "fruit",
+   "tear"
+  ],
+  "果汁运": [
+   "juices",
+   "movement"
+  ],
+  "果汁运动": [
+   "juices",
+   "movement"
+  ],
+  "枪人声兽": [
+   "esm"
+  ],
+  "枪人声凯": [
+   "esm"
+  ],
+  "枪人声呐": [
+   "esm"
+  ],
+  "枪人声幽": [
+   "esm"
+  ],
+  "枪双": [
+   "esm",
+   "oneshot"
+  ],
+  "枪双电": [
+   "esm",
+   "oneshot"
+  ],
+  "枪双电荷": [
+   "esm",
+   "oneshot"
+  ],
+  "枪发声": [
+   "esm"
+  ],
+  "枪发声古": [
+   "esm"
+  ],
+  "枪发声对": [
+   "esm"
+  ],
+  "枪发声猫": [
+   "esm"
+  ],
+  "枪发声竖": [
+   "esm"
+  ],
+  "枪声": [
+   "gunshot",
+   "gun"
+  ],
+  "枪声音": [
+   "esm"
+  ],
+  "枪声音对": [
+   "esm"
+  ],
+  "枪声音疼": [
+   "esm"
+  ],
+  "枪声音说": [
+   "esm"
+  ],
+  "枪天": [
+   "pb"
+  ],
+  "枪天使": [
+   "pb"
+  ],
+  "枪天使球": [
+   "pb"
+  ],
+  "枪天使空": [
+   "pb"
+  ],
+  "枪对": [
+   "esm"
+  ],
+  "枪对白": [
+   "esm"
+  ],
+  "枪械": [
+   "gunparts"
+  ],
+  "枪泵": [
+   "pump",
+   "wav-shotgun"
+  ],
+  "枪爆炸射": [
+   "esm",
+   "oneshot"
+  ],
+  "枪矩": [
+   "pb"
+  ],
+  "枪矩阵": [
+   "pb"
+  ],
+  "枪矩阵球": [
+   "pb",
+   "gun-matrix-balls-single"
+  ],
+  "枪矩阵空": [
+   "pb"
+  ],
+  "枪装弹": [
+   "wav-shotgun"
+  ],
+  "枪说": [
+   "esm"
+  ],
+  "枪说话": [
+   "esm"
+  ],
+  "枪过渡杂": [
+   "esm"
+  ],
+  "架咕": [
+   "esm"
+  ],
+  "架咕哝": [
+   "esm"
+  ],
+  "架咕哝咆": [
+   "esm"
+  ],
+  "架快": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "架快速": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "架快速喷": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "架的": [
+   "esm"
+  ],
+  "架的男": [
+   "esm"
+  ],
+  "架的男性": [
+   "esm"
+  ],
+  "柏林": [
+   "berlin"
+  ],
+  "柔和": [
+   "soft"
+  ],
+  "查站": [
+   "checkpoint"
+  ],
+  "查站闪": [
+   "checkpoint",
+   "blitz"
+  ],
+  "查站闪电": [
+   "checkpoint",
+   "blitz"
+  ],
+  "柴击": [
+   "match-strikes-flint-no",
+   "fire"
+  ],
+  "柴击中": [
+   "match-strikes-flint-no",
+   "fire"
+  ],
+  "柴击中火": [
+   "match-strikes-flint-no",
+   "fire"
+  ],
+  "标志性圈": [
+   "wav-iconic",
+   "snare"
+  ],
+  "标志性游": [
+   "wav-iconic",
+   "rides"
+  ],
+  "标志性钹": [
+   "wav-iconic",
+   "cymbal"
+  ],
+  "标志性陷": [
+   "wav-iconic",
+   "snare"
+  ],
+  "标记写": [
+   "marker",
+   "write"
+  ],
+  "标记刷": [
+   "marker",
+   "swipe"
+  ],
+  "标记器": [
+   "marker",
+   "swipe"
+  ],
+  "标记器滑": [
+   "marker",
+   "swipe"
+  ],
+  "标记器轻": [
+   "marker",
+   "swipe"
+  ],
+  "树生物呱": [
+   "esm"
+  ],
+  "格刮": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "格斗呼": [
+   "esm"
+  ],
+  "格斗呼噜": [
+   "esm"
+  ],
+  "桶冲水动": [
+   "toilet-flush-power-glugs"
+  ],
+  "桶座圈": [
+   "toilet-seat-glovers-up"
+  ],
+  "桶座圈遮": [
+   "toilet-seat-glovers-up"
+  ],
+  "梅尔": [
+   "dremel",
+   "grinder"
+  ],
+  "梅尔研": [
+   "dremel",
+   "grinder"
+  ],
+  "梅尔研磨": [
+   "dremel",
+   "grinder"
+  ],
+  "梅尔磨": [
+   "dremel",
+   "grinder"
+  ],
+  "梅尔磨床": [
+   "dremel",
+   "grinder"
+  ],
+  "梦想": [
+   "dreams"
+  ],
+  "械力学": [
+   "mechanical",
+   "mechinisim"
+  ],
+  "械无": [
+   "drill-mech-no"
+  ],
+  "械无钻": [
+   "drill-mech-no"
+  ],
+  "械无钻头": [
+   "drill-mech-no"
+  ],
+  "械重": [
+   "thump"
+  ],
+  "械重击": [
+   "thump"
+  ],
+  "检查站": [
+   "checkpoint"
+  ],
+  "检查站闪": [
+   "checkpoint",
+   "blitz"
+  ],
+  "棒状": [
+   "bong-water-pin"
+  ],
+  "棒状水": [
+   "bong-water-pin"
+  ],
+  "棒状水针": [
+   "bong-water-pin"
+  ],
+  "棘手": [
+   "intractable"
+  ],
+  "森林": [
+   "forest"
+  ],
+  "森林自": [
+   "mtn"
+  ],
+  "森林自行": [
+   "mtn"
+  ],
+  "楼宇": [
+   "building",
+   "upgrade"
+  ],
+  "楼宇升": [
+   "building",
+   "upgrade"
+  ],
+  "楼宇升级": [
+   "building",
+   "upgrade"
+  ],
+  "模仿怪": [
+   "esm"
+  ],
+  "模仿怪物": [
+   "esm"
+  ],
+  "模拟怪": [
+   "esm"
+  ],
+  "模拟怪物": [
+   "esm"
+  ],
+  "模拟过": [
+   "wav-simulated",
+   "transition"
+  ],
+  "模拟过渡": [
+   "wav-simulated",
+   "transition"
+  ],
+  "次发": [
+   "esm"
+  ],
+  "次发声": [
+   "esm"
+  ],
+  "次发声对": [
+   "esm"
+  ],
+  "次性声": [
+   "esm"
+  ],
+  "次性声音": [
+   "esm"
+  ],
+  "次性语": [
+   "esm"
+  ],
+  "次性语音": [
+   "esm"
+  ],
+  "次成功的": [
+   "esm"
+  ],
+  "次放": [
+   "esm"
+  ],
+  "次放声": [
+   "esm"
+  ],
+  "次放声大": [
+   "esm"
+  ],
+  "次故": [
+   "esm",
+   "oneshot"
+  ],
+  "次故障": [
+   "esm",
+   "oneshot"
+  ],
+  "次故障科": [
+   "esm",
+   "oneshot"
+  ],
+  "欢呼": [
+   "hail"
+  ],
+  "欢欣": [
+   "elation"
+  ],
+  "欧洲": [
+   "europe"
+  ],
+  "歌曲": [
+   "songs"
+  ],
+  "止日": [
+   "book",
+   "close"
+  ],
+  "止日期": [
+   "book",
+   "close"
+  ],
+  "正午": [
+   "noon",
+   "midday"
+  ],
+  "正声": [
+   "sound"
+  ],
+  "正确": [
+   "right"
+  ],
+  "正确的声": [
+   "wav-correct",
+   "sound"
+  ],
+  "正转": [
+   "positive",
+   "transition"
+  ],
+  "正转变": [
+   "positive",
+   "transition"
+  ],
+  "正输": [
+   "wav-positive"
+  ],
+  "正输出": [
+   "wav-positive"
+  ],
+  "正面信": [
+   "wav-positive",
+   "message"
+  ],
+  "正面信息": [
+   "wav-positive",
+   "message"
+  ],
+  "武器加": [
+   "esm",
+   "oneshot"
+  ],
+  "武器加农": [
+   "esm",
+   "oneshot"
+  ],
+  "武器等": [
+   "esm",
+   "oneshot"
+  ],
+  "武器等离": [
+   "esm",
+   "oneshot"
+  ],
+  "死亡": [
+   "death"
+  ],
+  "死亡伤": [
+   "esm"
+  ],
+  "死亡伤害": [
+   "esm"
+  ],
+  "死亡击": [
+   "esm"
+  ],
+  "死亡击扁": [
+   "esm"
+  ],
+  "死的压": [
+   "wav-bloody",
+   "squish"
+  ],
+  "死的压扁": [
+   "wav-bloody",
+   "squish"
+  ],
+  "毁灭": [
+   "doom"
+  ],
+  "每个": [
+   "every"
+  ],
+  "每分钟节拍": [
+   "bpm"
+  ],
+  "比怪": [
+   "esm"
+  ],
+  "比怪物": [
+   "esm"
+  ],
+  "比斯": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "比斯尔": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "比斯尔冲": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "比施": [
+   "sword-ruby-schwing"
+  ],
+  "比施温": [
+   "sword-ruby-schwing"
+  ],
+  "比赛中突": [
+   "match-strike-flare",
+   "up"
+  ],
+  "民谣": [
+   "ballad",
+   "folk"
+  ],
+  "气升级": [
+   "atmospheric",
+   "upgrade"
+  ],
+  "气发": [
+   "esm"
+  ],
+  "气发声": [
+   "esm"
+  ],
+  "气发声表": [
+   "esm"
+  ],
+  "气呼气": [
+   "esm"
+  ],
+  "气呼气发": [
+   "esm"
+  ],
+  "气开启": [
+   "car-golf-trunk-air-open"
+  ],
+  "气泡叮": [
+   "bubble",
+   "clink"
+  ],
+  "气泡叮当": [
+   "bubble",
+   "clink"
+  ],
+  "气泡短": [
+   "bong-water-pin"
+  ],
+  "气球流": [
+   "ballon",
+   "pop"
+  ],
+  "气球流行": [
+   "ballon",
+   "pop"
+  ],
+  "气瓶拾": [
+   "esm",
+   "oneshot"
+  ],
+  "气瓶拾起": [
+   "esm",
+   "oneshot"
+  ],
+  "气闸关": [
+   "esm",
+   "oneshot"
+  ],
+  "气闸关闭": [
+   "esm",
+   "oneshot"
+  ],
+  "气闸开": [
+   "esm",
+   "oneshot"
+  ],
+  "气闸开启": [
+   "esm",
+   "oneshot"
+  ],
+  "气降": [
+   "atmospheric",
+   "downgrade"
+  ],
+  "气降级": [
+   "atmospheric",
+   "downgrade"
+  ],
+  "氛围": [
+   "ambient"
+  ],
+  "氧气瓶拾": [
+   "esm",
+   "oneshot"
+  ],
+  "水下嗖": [
+   "underwater-whoosh"
+  ],
+  "水下嗖嗖": [
+   "underwater-whoosh"
+  ],
+  "水倒热": [
+   "water-pour-hot-mug-tea"
+  ],
+  "水倒热杯": [
+   "water-pour-hot-mug-tea"
+  ],
+  "水动": [
+   "toilet-flush-power-glugs"
+  ],
+  "水动力": [
+   "toilet-flush-power-glugs"
+  ],
+  "水动力胶": [
+   "toilet-flush-power-glugs"
+  ],
+  "水呻": [
+   "waverley",
+   "toilet-waverley-flush-groan"
+  ],
+  "水呻吟": [
+   "waverley",
+   "toilet-waverley-flush-groan"
+  ],
+  "水喷雾车": [
+   "water-spray-int"
+  ],
+  "水声": [
+   "water"
+  ],
+  "水晶破": [
+   "crystal",
+   "shatter"
+  ],
+  "水晶破碎": [
+   "crystal",
+   "shatter"
+  ],
+  "水果刺": [
+   "fruit",
+   "stab"
+  ],
+  "水果撕": [
+   "fruit",
+   "tear"
+  ],
+  "水果撕裂": [
+   "fruit",
+   "tear"
+  ],
+  "水滴下": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "水滴下泡": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "水滴文": [
+   "droplet",
+   "text"
+  ],
+  "水滴文本": [
+   "droplet",
+   "text"
+  ],
+  "水滴落": [
+   "water-drips-paper-singles"
+  ],
+  "水滴落纸": [
+   "water-drips-paper-singles"
+  ],
+  "水炸": [
+   "depth",
+   "charge"
+  ],
+  "水炸弹": [
+   "depth",
+   "charge"
+  ],
+  "水环绕": [
+   "water-laps-ocean-mexico"
+  ],
+  "水环绕海": [
+   "water-laps-ocean-mexico"
+  ],
+  "水稳": [
+   "water-spray-int",
+   "car-steady-hard"
+  ],
+  "水稳定": [
+   "water-spray-int",
+   "car-steady-hard"
+  ],
+  "水稳定硬": [
+   "water-spray-int",
+   "car-steady-hard"
+  ],
+  "水精": [
+   "esm"
+  ],
+  "水精灵": [
+   "esm"
+  ],
+  "水精灵马": [
+   "esm"
+  ],
+  "水纸": [
+   "water-trickle-paper-short"
+  ],
+  "水罐晃": [
+   "water-javex",
+   "jug-sloshes-moves"
+  ],
+  "水罐晃动": [
+   "water-javex",
+   "jug-sloshes-moves"
+  ],
+  "水蒸": [
+   "sizzle-iron-burning",
+   "water-steam"
+  ],
+  "水蒸汽": [
+   "sizzle-iron-burning",
+   "water-steam"
+  ],
+  "水装": [
+   "water-spray-int"
+  ],
+  "水装置": [
+   "water-spray-int"
+  ],
+  "水针": [
+   "bong-water-pin"
+  ],
+  "永不": [
+   "never"
+  ],
+  "永恒": [
+   "eternity"
+  ],
+  "永远": [
+   "forever"
+  ],
+  "汁运": [
+   "juices",
+   "movement"
+  ],
+  "汁运动": [
+   "juices",
+   "movement"
+  ],
+  "池塘": [
+   "pond"
+  ],
+  "汽车": [
+   "car",
+   "vehicle"
+  ],
+  "汽车加": [
+   "car",
+   "acceleration"
+  ],
+  "汽车加速": [
+   "car",
+   "acceleration"
+  ],
+  "汽车大": [
+   "car-vw"
+  ],
+  "汽车大众": [
+   "car-vw"
+  ],
+  "汽车怠": [
+   "car",
+   "idle"
+  ],
+  "汽车怠速": [
+   "car",
+   "idle"
+  ],
+  "汽车烤": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "汽车烤架": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "汽释": [
+   "steam"
+  ],
+  "汽释放": [
+   "steam"
+  ],
+  "汽释放铁": [
+   "steam"
+  ],
+  "沃什": [
+   "swoosh"
+  ],
+  "沉睡": [
+   "sleeping",
+   "sleep"
+  ],
+  "沉重": [
+   "heavy"
+  ],
+  "沉重的呼": [
+   "heavy"
+  ],
+  "沙漠": [
+   "desert"
+  ],
+  "沫状": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "沫状的": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "沫状的飞": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "油嘴": [
+   "esm",
+   "oneshot"
+  ],
+  "油嘴滑": [
+   "esm",
+   "oneshot"
+  ],
+  "油嘴滑舌": [
+   "esm",
+   "oneshot"
+  ],
+  "油炸薯": [
+   "food-sizzle-oil-french"
+  ],
+  "油炸薯条": [
+   "food-sizzle-oil-french"
+  ],
+  "沼泽": [
+   "swamp"
+  ],
+  "泡中": [
+   "bong-water-pin"
+  ],
+  "泡中的": [
+   "bong-water-pin"
+  ],
+  "泡叮": [
+   "bubble",
+   "clink"
+  ],
+  "泡叮当": [
+   "bubble",
+   "clink"
+  ],
+  "泡叮当声": [
+   "bubble",
+   "clink"
+  ],
+  "泡呜": [
+   "bubble",
+   "woosh"
+  ],
+  "泡呜呜": [
+   "bubble",
+   "woosh"
+  ],
+  "泡沫状": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "泡沫状的": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "泡泡呜": [
+   "bubble",
+   "woosh"
+  ],
+  "泡泡呜呜": [
+   "bubble",
+   "woosh"
+  ],
+  "泡泡机": [
+   "switch-plastic-bubble"
+  ],
+  "泡短": [
+   "bong-water-pin"
+  ],
+  "波浪": [
+   "wave"
+  ],
+  "波特兰": [
+   "portland"
+  ],
+  "波门": [
+   "med"
+  ],
+  "波门关": [
+   "med",
+   "microwave-door-close-med"
+  ],
+  "波门关闭": [
+   "med",
+   "microwave-door-close-med"
+  ],
+  "波门打": [
+   "med",
+   "microwave-door-open-med"
+  ],
+  "波门打开": [
+   "med",
+   "microwave-door-open-med"
+  ],
+  "泥土倒": [
+   "dirt",
+   "pour"
+  ],
+  "泥土倒在": [
+   "dirt",
+   "pour"
+  ],
+  "泥巴扑": [
+   "mud",
+   "plop"
+  ],
+  "泥巴扑通": [
+   "mud",
+   "plop"
+  ],
+  "泥扑": [
+   "wav-mud",
+   "plop"
+  ],
+  "泥扑通": [
+   "wav-mud",
+   "plop"
+  ],
+  "泥扑通一": [
+   "wav-mud",
+   "plop"
+  ],
+  "泥浆吸": [
+   "mud",
+   "suction"
+  ],
+  "泥浆吸入": [
+   "mud",
+   "suction"
+  ],
+  "泥浆滴": [
+   "mud",
+   "drop"
+  ],
+  "注入电": [
+   "infused",
+   "charge"
+  ],
+  "注入电荷": [
+   "infused",
+   "charge"
+  ],
+  "注定灭亡": [
+   "doomed"
+  ],
+  "泪水": [
+   "tears"
+  ],
+  "泵动": [
+   "pump"
+  ],
+  "洋墨": [
+   "water-laps-ocean-mexico"
+  ],
+  "洋墨西": [
+   "water-laps-ocean-mexico"
+  ],
+  "洋墨西哥": [
+   "water-laps-ocean-mexico"
+  ],
+  "洋舰上": [
+   "bicycle-retro"
+  ],
+  "洋舰爬": [
+   "bicycle-retro",
+   "cruiser-by-crawl-wobbly"
+  ],
+  "洋舰爬行": [
+   "bicycle-retro",
+   "cruiser-by-crawl-wobbly"
+  ],
+  "洗水": [
+   "urinal-flush-watery"
+  ],
+  "洞穴": [
+   "cave"
+  ],
+  "洞穴雄": [
+   "cave",
+   "drone"
+  ],
+  "洞穴雄蜂": [
+   "cave",
+   "drone"
+  ],
+  "洲流": [
+   "asian",
+   "hit"
+  ],
+  "洲流行": [
+   "asian",
+   "hit"
+  ],
+  "活陷": [
+   "activate",
+   "trap"
+  ],
+  "活陷阱": [
+   "activate",
+   "trap"
+  ],
+  "派对": [
+   "party"
+  ],
+  "派怪": [
+   "esm"
+  ],
+  "派怪物": [
+   "esm"
+  ],
+  "派西": [
+   "spacey",
+   "win"
+  ],
+  "派西赢": [
+   "spacey",
+   "win"
+  ],
+  "派西赢了": [
+   "spacey",
+   "win"
+  ],
+  "流行": [
+   "pop"
+  ],
+  "浆吸": [
+   "mud",
+   "suction"
+  ],
+  "浆吸入": [
+   "mud",
+   "suction"
+  ],
+  "浆吸入口": [
+   "mud",
+   "suction"
+  ],
+  "浆呼": [
+   "plasma",
+   "whoosh"
+  ],
+  "浆呼呼": [
+   "plasma",
+   "whoosh"
+  ],
+  "浆扑通一": [
+   "plop",
+   "wav-mud"
+  ],
+  "浆滴": [
+   "mud",
+   "drop"
+  ],
+  "浆飞溅短": [
+   "mud-splats-short-singles"
+  ],
+  "浪漫": [
+   "romance"
+  ],
+  "浪漫的": [
+   "romantic"
+  ],
+  "浴盆": [
+   "paper",
+   "towel-bathrm-pull-med"
+  ],
+  "浴缸水管": [
+   "water-gurgle-bathtub-pipes"
+  ],
+  "海弹": [
+   "esm",
+   "oneshot"
+  ],
+  "海弹药": [
+   "esm",
+   "oneshot"
+  ],
+  "海弹药拾": [
+   "esm",
+   "oneshot"
+  ],
+  "海洋": [
+   "ocean"
+  ],
+  "海洋墨": [
+   "water-laps-ocean-mexico"
+  ],
+  "海洋墨西": [
+   "water-laps-ocean-mexico"
+  ],
+  "海浪": [
+   "ocean",
+   "wave"
+  ],
+  "海滩": [
+   "beach"
+  ],
+  "海豚": [
+   "dolphin"
+  ],
+  "海踏": [
+   "bicycle-retro",
+   "cruiser-by-med-pedaling"
+  ],
+  "海踏板": [
+   "bicycle-retro",
+   "cruiser-by-med-pedaling"
+  ],
+  "液分": [
+   "soap"
+  ],
+  "液分配": [
+   "soap"
+  ],
+  "液分配器": [
+   "soap"
+  ],
+  "液喷": [
+   "blood",
+   "spurt"
+  ],
+  "液喷射": [
+   "blood",
+   "spurt"
+  ],
+  "液挤": [
+   "squeeze"
+  ],
+  "液挤压": [
+   "squeeze"
+  ],
+  "涸的": [
+   "esm"
+  ],
+  "涸的一": [
+   "esm"
+  ],
+  "涸的一枪": [
+   "esm"
+  ],
+  "淋淋的恐": [
+   "esm"
+  ],
+  "淋淋的扣": [
+   "wav-bloody",
+   "smash"
+  ],
+  "淋淋的粉": [
+   "esm"
+  ],
+  "淋的恐": [
+   "esm"
+  ],
+  "淋的恐怖": [
+   "esm"
+  ],
+  "淋的扣": [
+   "wav-bloody",
+   "smash"
+  ],
+  "淋的扣杀": [
+   "wav-bloody",
+   "smash"
+  ],
+  "淋的粉": [
+   "esm"
+  ],
+  "淋的粉碎": [
+   "esm"
+  ],
+  "淋的血淋": [
+   "esm"
+  ],
+  "深度温": [
+   "esm"
+  ],
+  "深度温暖": [
+   "esm"
+  ],
+  "深水炸": [
+   "depth",
+   "charge"
+  ],
+  "深水炸弹": [
+   "depth",
+   "charge"
+  ],
+  "深深的呼": [
+   "deep",
+   "whoosh"
+  ],
+  "深的呼": [
+   "deep",
+   "whoosh"
+  ],
+  "深的呼呼": [
+   "deep",
+   "whoosh"
+  ],
+  "深短下": [
+   "esm",
+   "oneshot"
+  ],
+  "深短下一": [
+   "esm",
+   "oneshot"
+  ],
+  "深转": [
+   "transtion"
+  ],
+  "深转换": [
+   "transtion"
+  ],
+  "深邃": [
+   "deep"
+  ],
+  "混音": [
+   "mix",
+   "remix"
+  ],
+  "清醒": [
+   "awake"
+  ],
+  "渡杂": [
+   "esm"
+  ],
+  "渡杂项": [
+   "esm"
+  ],
+  "渡杂项可": [
+   "esm"
+  ],
+  "渡杂项各": [
+   "esm"
+  ],
+  "渡深": [
+   "esm",
+   "oneshot"
+  ],
+  "渡深短": [
+   "esm",
+   "oneshot"
+  ],
+  "渡深短下": [
+   "esm",
+   "oneshot"
+  ],
+  "温刮": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "温暖": [
+   "warm"
+  ],
+  "温柔": [
+   "tender"
+  ],
+  "渴望": [
+   "desire",
+   "yearning"
+  ],
+  "游乐": [
+   "wav-iconic",
+   "rides"
+  ],
+  "游乐设": [
+   "wav-iconic",
+   "rides"
+  ],
+  "游乐设施": [
+   "wav-iconic",
+   "rides"
+  ],
+  "游戏": [
+   "game"
+  ],
+  "游戏发声": [
+   "esm",
+   "oneshot"
+  ],
+  "游戏有声": [
+   "esm",
+   "oneshot"
+  ],
+  "湿的粉": [
+   "esm"
+  ],
+  "湿的粉碎": [
+   "esm"
+  ],
+  "湿雪": [
+   "traffic-wet-snow-city"
+  ],
+  "湿雪城": [
+   "traffic-wet-snow-city"
+  ],
+  "溅短": [
+   "mud-splats-short-singles"
+  ],
+  "溅短打": [
+   "mud-splats-short-singles"
+  ],
+  "溅短打单": [
+   "mud-splats-short-singles"
+  ],
+  "源充": [
+   "power",
+   "charge"
+  ],
+  "源充电": [
+   "power",
+   "charge"
+  ],
+  "源组": [
+   "power",
+   "pack"
+  ],
+  "溪流": [
+   "stream"
+  ],
+  "滑动接": [
+   "tool-slipjoint"
+  ],
+  "滑动接头": [
+   "tool-slipjoint"
+  ],
+  "滑手": [
+   "skater"
+  ],
+  "滑板上": [
+   "skateboard-up-curb",
+   "hit-crash"
+  ],
+  "滑板上路": [
+   "skateboard-up-curb",
+   "hit-crash"
+  ],
+  "滑板声": [
+   "skateboard",
+   "sound"
+  ],
+  "滑板奥": [
+   "skateboard-olly-rolling-moves",
+   "skateboard-olly-standing"
+  ],
+  "滑板奥利": [
+   "skateboard-olly-rolling-moves",
+   "skateboard-olly-standing"
+  ],
+  "滑板跌": [
+   "skateboard-drop-crash-bounce"
+  ],
+  "滑板跌落": [
+   "skateboard-drop-crash-bounce"
+  ],
+  "滑板路": [
+   "skateboard-curb",
+   "crash-scrape"
+  ],
+  "滑板路缘": [
+   "skateboard-curb",
+   "crash-scrape"
+  ],
+  "滑板跳": [
+   "skateboard-jump-wheel",
+   "spin-land"
+  ],
+  "滑板跳轮": [
+   "skateboard-jump-wheel",
+   "spin-land"
+  ],
+  "滑稽": [
+   "goofy"
+  ],
+  "滑舌": [
+   "esm",
+   "oneshot"
+  ],
+  "滑过": [
+   "snow-slide-by-icy",
+   "scrape-bumpy"
+  ],
+  "滑过冰": [
+   "snow-slide-by-icy"
+  ],
+  "滚傀": [
+   "esm"
+  ],
+  "滚傀儡": [
+   "esm"
+  ],
+  "滚傀儡怪": [
+   "esm"
+  ],
+  "滚动典": [
+   "data-scrolling-typical"
+  ],
+  "滚动典型": [
+   "data-scrolling-typical"
+  ],
+  "滚动动": [
+   "skateboard-olly-rolling-moves"
+  ],
+  "滚动动作": [
+   "skateboard-olly-rolling-moves"
+  ],
+  "滚动金": [
+   "door-barn-rolling-metal"
+  ],
+  "滚动金属": [
+   "door-barn-rolling-metal"
+  ],
+  "滚木": [
+   "door-barn-rolling-wood",
+   "bang"
+  ],
+  "滚木棒": [
+   "door-barn-rolling-wood"
+  ],
+  "滚珠": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "滚珠轴": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "滚珠轴承": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "滚轴叶": [
+   "wheel-spin-rollerblade-gritty"
+  ],
+  "滚轴叶片": [
+   "wheel-spin-rollerblade-gritty"
+  ],
+  "滚长": [
+   "door-barn-rolling-long"
+  ],
+  "滚长滚": [
+   "door-barn-rolling-long"
+  ],
+  "滚音": [
+   "rollover-music-chordal"
+  ],
+  "滚音乐": [
+   "rollover-music-chordal"
+  ],
+  "滚音乐和": [
+   "rollover-music-chordal"
+  ],
+  "滴下泡": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "滴下泡沫": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "滴文": [
+   "droplet",
+   "text"
+  ],
+  "滴文本": [
+   "droplet",
+   "text"
+  ],
+  "滴水纸": [
+   "water-trickle-paper-short"
+  ],
+  "滴落纸": [
+   "water-drips-paper-singles"
+  ],
+  "滴落纸片": [
+   "water-drips-paper-singles"
+  ],
+  "漂浮": [
+   "floating"
+  ],
+  "激光爆发": [
+   "esm",
+   "oneshot"
+  ],
+  "激凌": [
+   "ice",
+   "shake"
+  ],
+  "激情": [
+   "passion"
+  ],
+  "激活陷": [
+   "activate",
+   "trap"
+  ],
+  "激活陷阱": [
+   "activate",
+   "trap"
+  ],
+  "瀑布": [
+   "waterfall"
+  ],
+  "火山": [
+   "volcano"
+  ],
+  "火星": [
+   "mars"
+  ],
+  "火柴击": [
+   "match-strikes-flint-no",
+   "fire"
+  ],
+  "火柴击中": [
+   "match-strikes-flint-no",
+   "fire"
+  ],
+  "火炬小": [
+   "lighter-butane"
+  ],
+  "火焰": [
+   "fire"
+  ],
+  "火焰熔": [
+   "fire-lava"
+  ],
+  "火焰熔岩": [
+   "fire-lava"
+  ],
+  "火焰般": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "火焰般巨": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "火环": [
+   "loop"
+  ],
+  "火球嗖": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "火球嗖嗖": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "火球燃": [
+   "fireball-flaming",
+   "rock"
+  ],
+  "火球燃烧": [
+   "fireball-flaming",
+   "rock"
+  ],
+  "火球猛": [
+   "fireball",
+   "slam"
+  ],
+  "火球猛击": [
+   "fireball",
+   "slam"
+  ],
+  "火车": [
+   "train"
+  ],
+  "灯拉": [
+   "switch-light-pull-metal"
+  ],
+  "灯拉金": [
+   "switch-light-pull-metal"
+  ],
+  "灯拉金属": [
+   "switch-light-pull-metal"
+  ],
+  "灵幽": [
+   "esm"
+  ],
+  "灵幽灵": [
+   "esm"
+  ],
+  "灵幽灵生": [
+   "esm"
+  ],
+  "灵怪": [
+   "esm"
+  ],
+  "灵怪物": [
+   "esm"
+  ],
+  "灵怪物攻": [
+   "esm"
+  ],
+  "灵生": [
+   "esm"
+  ],
+  "灵生物": [
+   "esm"
+  ],
+  "灵精": [
+   "esm"
+  ],
+  "灵精灵": [
+   "esm"
+  ],
+  "灵精灵幽": [
+   "esm"
+  ],
+  "灵马": [
+   "esm"
+  ],
+  "灵马生": [
+   "esm"
+  ],
+  "灵马生物": [
+   "esm"
+  ],
+  "灵魂": [
+   "soul"
+  ],
+  "炎热": [
+   "hot"
+  ],
+  "炬小": [
+   "lighter-butane"
+  ],
+  "炸冲击波": [
+   "esm",
+   "oneshot"
+  ],
+  "炸薯": [
+   "food-sizzle-oil-french"
+  ],
+  "炸薯条": [
+   "food-sizzle-oil-french"
+  ],
+  "炸远": [
+   "esm",
+   "oneshot"
+  ],
+  "炸远程": [
+   "esm",
+   "oneshot"
+  ],
+  "炸远程力": [
+   "esm",
+   "oneshot"
+  ],
+  "炸远程机": [
+   "esm",
+   "oneshot"
+  ],
+  "炸远程电": [
+   "esm",
+   "oneshot"
+  ],
+  "炸远程等": [
+   "esm",
+   "oneshot"
+  ],
+  "炸遥": [
+   "esm",
+   "oneshot"
+  ],
+  "炸遥远": [
+   "esm",
+   "oneshot"
+  ],
+  "炸遥远的": [
+   "esm",
+   "oneshot"
+  ],
+  "烈心": [
+   "esm"
+  ],
+  "烈心烦": [
+   "esm"
+  ],
+  "烈心烦通": [
+   "esm"
+  ],
+  "烈抨": [
+   "flam",
+   "newspaper-hit-flam-hard"
+  ],
+  "烈抨击": [
+   "flam",
+   "newspaper-hit-flam-hard"
+  ],
+  "烈抨击了": [
+   "flam",
+   "newspaper-hit-flam-hard"
+  ],
+  "烈烦": [
+   "esm"
+  ],
+  "烈烦扰": [
+   "esm"
+  ],
+  "烈烦扰通": [
+   "esm"
+  ],
+  "烟发": [
+   "esm"
+  ],
+  "烟发声": [
+   "esm"
+  ],
+  "烟发声表": [
+   "esm"
+  ],
+  "烤架快": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "烤架快速": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "烦扰通": [
+   "esm"
+  ],
+  "烦扰通知": [
+   "esm"
+  ],
+  "烦通": [
+   "esm"
+  ],
+  "烦通知": [
+   "esm"
+  ],
+  "烧岩": [
+   "fireball-flaming",
+   "rock"
+  ],
+  "烧水": [
+   "sizzle-iron-burning"
+  ],
+  "烧熔": [
+   "fire-lava",
+   "by"
+  ],
+  "烧熔岩": [
+   "fire-lava",
+   "by"
+  ],
+  "热情": [
+   "passionate"
+  ],
+  "热杯": [
+   "water-pour-hot-mug-tea"
+  ],
+  "热杯茶": [
+   "water-pour-hot-mug-tea"
+  ],
+  "热烈": [
+   "hype"
+  ],
+  "烷火": [
+   "lighter-butane"
+  ],
+  "烷火炬": [
+   "lighter-butane"
+  ],
+  "烷火炬小": [
+   "lighter-butane"
+  ],
+  "焰熔": [
+   "fire-lava"
+  ],
+  "焰熔岩": [
+   "fire-lava"
+  ],
+  "焰般": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "焰般巨": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "焰般巨大": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "然各": [
+   "esm"
+  ],
+  "然各种": [
+   "esm"
+  ],
+  "然各种通": [
+   "esm"
+  ],
+  "然爆": [
+   "match-strike-flare",
+   "up"
+  ],
+  "然爆发": [
+   "match-strike-flare",
+   "up"
+  ],
+  "然生物呻": [
+   "esm",
+   "balor"
+  ],
+  "然生物尖": [
+   "esm"
+  ],
+  "然的各": [
+   "esm"
+  ],
+  "然的各种": [
+   "esm"
+  ],
+  "然神": [
+   "esm"
+  ],
+  "然神话": [
+   "esm"
+  ],
+  "然神话生": [
+   "esm"
+  ],
+  "熊怪": [
+   "esm"
+  ],
+  "熊怪物": [
+   "esm"
+  ],
+  "熊怪物攻": [
+   "esm"
+  ],
+  "燃烧": [
+   "burning",
+   "burn"
+  ],
+  "燃烧岩": [
+   "fireball-flaming",
+   "rock"
+  ],
+  "爆发射": [
+   "esm",
+   "oneshot"
+  ],
+  "爆发射击": [
+   "esm",
+   "oneshot"
+  ],
+  "爆炸": [
+   "explosion",
+   "blast"
+  ],
+  "爆炸远": [
+   "esm",
+   "oneshot"
+  ],
+  "爆炸远程": [
+   "esm",
+   "oneshot"
+  ],
+  "爆炸遥": [
+   "esm",
+   "oneshot"
+  ],
+  "爆炸遥远": [
+   "esm",
+   "oneshot"
+  ],
+  "爬行摇": [
+   "bicycle-retro",
+   "cruiser-by-crawl-wobbly"
+  ],
+  "爬行摇摆": [
+   "bicycle-retro",
+   "cruiser-by-crawl-wobbly"
+  ],
+  "爱人": [
+   "lover"
+  ],
+  "爵士": [
+   "jazz"
+  ],
+  "片强力": [
+   "sword-schwing-slice-strong"
+  ],
+  "片强高": [
+   "sword-schwing-slice-strong-high"
+  ],
+  "片选": [
+   "select"
+  ],
+  "片选择": [
+   "select"
+  ],
+  "版本": [
+   "version"
+  ],
+  "牙线": [
+   "floss"
+  ],
+  "牙线分": [
+   "floss",
+   "dispenser"
+  ],
+  "牙线分配": [
+   "floss",
+   "dispenser"
+  ],
+  "牧羊": [
+   "dog-german"
+  ],
+  "牧羊犬": [
+   "dog-german"
+  ],
+  "牧羊犬吠": [
+   "dog-german"
+  ],
+  "牧羊犬呜": [
+   "dog-german"
+  ],
+  "牧羊犬裤": [
+   "dog-german"
+  ],
+  "牧羊犬长": [
+   "dog-german"
+  ],
+  "物中尖": [
+   "esm",
+   "oneshot"
+  ],
+  "物中尖单": [
+   "esm",
+   "oneshot"
+  ],
+  "物呱": [
+   "esm"
+  ],
+  "物呱呱": [
+   "esm"
+  ],
+  "物呱呱呻": [
+   "esm"
+  ],
+  "物呻吟伤": [
+   "esm",
+   "balor"
+  ],
+  "物咆哮咆": [
+   "esm"
+  ],
+  "物咕噜短": [
+   "esm"
+  ],
+  "物嘶嘶作": [
+   "food-sizzle-oil-french"
+  ],
+  "物嘶嘶击": [
+   "esm"
+  ],
+  "物大恐": [
+   "esm",
+   "oneshot"
+  ],
+  "物大恐怖": [
+   "esm",
+   "oneshot"
+  ],
+  "物小软": [
+   "esm",
+   "oneshot"
+  ],
+  "物尖": [
+   "esm",
+   "oneshot"
+  ],
+  "物尖锐": [
+   "esm",
+   "oneshot"
+  ],
+  "物尖锐的": [
+   "esm",
+   "oneshot"
+  ],
+  "物撕": [
+   "fabric",
+   "tear"
+  ],
+  "物撕裂": [
+   "fabric",
+   "tear"
+  ],
+  "物机": [
+   "esm"
+  ],
+  "物机械": [
+   "esm"
+  ],
+  "物生": [
+   "esm"
+  ],
+  "物生物": [
+   "esm"
+  ],
+  "物生物中": [
+   "esm",
+   "oneshot"
+  ],
+  "物生物大": [
+   "esm",
+   "oneshot"
+  ],
+  "物生物小": [
+   "esm",
+   "oneshot"
+  ],
+  "物生物尖": [
+   "esm",
+   "oneshot"
+  ],
+  "物生物锋": [
+   "esm",
+   "oneshot"
+  ],
+  "物痛": [
+   "esm"
+  ],
+  "物痛苦": [
+   "esm"
+  ],
+  "物聊": [
+   "esm"
+  ],
+  "物聊天": [
+   "esm"
+  ],
+  "物锋": [
+   "esm",
+   "oneshot"
+  ],
+  "物锋利": [
+   "esm",
+   "oneshot"
+  ],
+  "物锋利刺": [
+   "esm",
+   "oneshot"
+  ],
+  "特怪": [
+   "esm"
+  ],
+  "特怪物": [
+   "esm"
+  ],
+  "特怪物死": [
+   "esm"
+  ],
+  "特怪物痛": [
+   "esm"
+  ],
+  "犬吠": [
+   "dog-german"
+  ],
+  "犬呜": [
+   "dog-german"
+  ],
+  "犬呜呜": [
+   "dog-german"
+  ],
+  "犬呜呜叫": [
+   "dog-german"
+  ],
+  "犬裤": [
+   "dog-german"
+  ],
+  "犬长": [
+   "dog-german"
+  ],
+  "犬长裤": [
+   "dog-german"
+  ],
+  "犬长裤呜": [
+   "dog-german"
+  ],
+  "犯暴": [
+   "esm"
+  ],
+  "犯暴徒": [
+   "esm"
+  ],
+  "犯犯": [
+   "esm"
+  ],
+  "犯犯罪": [
+   "esm"
+  ],
+  "犯犯罪团": [
+   "esm"
+  ],
+  "犯犯罪暴": [
+   "esm"
+  ],
+  "犯罪": [
+   "esm"
+  ],
+  "犯罪分": [
+   "esm"
+  ],
+  "犯罪分子": [
+   "esm"
+  ],
+  "犯罪团": [
+   "esm"
+  ],
+  "犯罪团伙": [
+   "esm"
+  ],
+  "犯罪暴": [
+   "esm"
+  ],
+  "犯罪暴徒": [
+   "esm"
+  ],
+  "状冰": [
+   "snow-impact-gritty-icy",
+   "scrape"
+  ],
+  "状冰刮": [
+   "snow-impact-gritty-icy",
+   "scrape"
+  ],
+  "状水": [
+   "bong-water-pin"
+  ],
+  "状水针": [
+   "bong-water-pin"
+  ],
+  "状的飞": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "状的飞溅": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "狂喜": [
+   "ecstasy"
+  ],
+  "狂收": [
+   "frenzy",
+   "collect"
+  ],
+  "狂收集": [
+   "frenzy",
+   "collect"
+  ],
+  "狂欢节": [
+   "carnival"
+  ],
+  "狂野": [
+   "wild"
+  ],
+  "狂风": [
+   "gale"
+  ],
+  "狐狸": [
+   "fox"
+  ],
+  "狗乞": [
+   "dog",
+   "beg"
+  ],
+  "狗乞讨": [
+   "dog",
+   "beg"
+  ],
+  "狗吠": [
+   "dog",
+   "bark"
+  ],
+  "狗呜": [
+   "dog",
+   "whine"
+  ],
+  "狗呜呜": [
+   "dog",
+   "whine"
+  ],
+  "狗呜呜叫": [
+   "dog",
+   "whine"
+  ],
+  "狗咆": [
+   "dog",
+   "growl"
+  ],
+  "狗咆哮": [
+   "dog",
+   "growl"
+  ],
+  "狗德": [
+   "dog-german"
+  ],
+  "狗德国": [
+   "dog-german"
+  ],
+  "狗德国牧": [
+   "dog-german"
+  ],
+  "狗狗德": [
+   "dog-german"
+  ],
+  "狗狗德国": [
+   "dog-german"
+  ],
+  "狗玩": [
+   "dog",
+   "toy"
+  ],
+  "狗玩具": [
+   "dog",
+   "toy"
+  ],
+  "独自": [
+   "alone"
+  ],
+  "猎人": [
+   "esm",
+   "oneshot"
+  ],
+  "猎人伤": [
+   "esm",
+   "oneshot"
+  ],
+  "猎人伤害": [
+   "esm",
+   "oneshot"
+  ],
+  "猎人外": [
+   "esm",
+   "oneshot"
+  ],
+  "猎人外星": [
+   "esm",
+   "oneshot"
+  ],
+  "猎人攻": [
+   "esm",
+   "oneshot"
+  ],
+  "猎人攻击": [
+   "esm",
+   "oneshot"
+  ],
+  "猎人死": [
+   "esm",
+   "oneshot"
+  ],
+  "猎人死亡": [
+   "esm",
+   "oneshot"
+  ],
+  "猎人空": [
+   "esm",
+   "oneshot"
+  ],
+  "猎人空闲": [
+   "esm",
+   "oneshot"
+  ],
+  "猛烈抨": [
+   "flam",
+   "newspaper-hit-flam-hard"
+  ],
+  "猛烈抨击": [
+   "flam",
+   "newspaper-hit-flam-hard"
+  ],
+  "猫头": [
+   "esm"
+  ],
+  "猫头鹰": [
+   "esm"
+  ],
+  "猫头鹰熊": [
+   "esm"
+  ],
+  "王呼": [
+   "esm"
+  ],
+  "王呼吸": [
+   "esm"
+  ],
+  "王哭": [
+   "esm"
+  ],
+  "王哭泣": [
+   "esm"
+  ],
+  "王大": [
+   "esm"
+  ],
+  "王大笑": [
+   "esm"
+  ],
+  "王子": [
+   "prince"
+  ],
+  "王对": [
+   "esm"
+  ],
+  "王对话": [
+   "esm"
+  ],
+  "王对话保": [
+   "esm"
+  ],
+  "王对话我": [
+   "esm"
+  ],
+  "王怪": [
+   "esm"
+  ],
+  "王怪物": [
+   "esm"
+  ],
+  "王怪物攻": [
+   "esm"
+  ],
+  "王怪物死": [
+   "esm"
+  ],
+  "王怪物疼": [
+   "esm"
+  ],
+  "王战": [
+   "esm"
+  ],
+  "王战斗": [
+   "esm"
+  ],
+  "王朝": [
+   "dynasty"
+  ],
+  "王朝胜": [
+   "dynasty",
+   "victory"
+  ],
+  "王朝胜利": [
+   "dynasty",
+   "victory"
+  ],
+  "王痛": [
+   "esm"
+  ],
+  "王痛苦": [
+   "esm"
+  ],
+  "王痛苦人": [
+   "esm"
+  ],
+  "王笑": [
+   "esm"
+  ],
+  "王跳": [
+   "esm"
+  ],
+  "王跳跃": [
+   "esm"
+  ],
+  "玩具": [
+   "toy"
+  ],
+  "环绕海": [
+   "water-laps-ocean-mexico"
+  ],
+  "环绕海洋": [
+   "water-laps-ocean-mexico"
+  ],
+  "现代": [
+   "modern"
+  ],
+  "现在": [
+   "now"
+  ],
+  "现场": [
+   "live"
+  ],
+  "现男性": [
+   "esm"
+  ],
+  "玻片": [
+   "slide",
+   "ceramic"
+  ],
+  "玻璃": [
+   "glass"
+  ],
+  "玻璃叮": [
+   "glass",
+   "clank"
+  ],
+  "玻璃叮当": [
+   "glass",
+   "clank"
+  ],
+  "玻璃混": [
+   "esm"
+  ],
+  "玻璃混响": [
+   "esm"
+  ],
+  "玻璃般拨": [
+   "data-beep-glassy"
+  ],
+  "珠轴": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "珠轴承": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "珠轴承磨": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "球单": [
+   "pb",
+   "gun-matrix-balls-single"
+  ],
+  "球单打": [
+   "pb",
+   "gun-angel-balls-single"
+  ],
+  "球员": [
+   "wav-player"
+  ],
+  "球员受": [
+   "wav-player"
+  ],
+  "球员受伤": [
+   "wav-player"
+  ],
+  "球嗖嗖火": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "球流": [
+   "ballon",
+   "pop"
+  ],
+  "球流行": [
+   "ballon",
+   "pop"
+  ],
+  "球流行音": [
+   "ballon",
+   "pop"
+  ],
+  "球燃": [
+   "fireball-flaming",
+   "rock"
+  ],
+  "球燃烧": [
+   "fireball-flaming",
+   "rock"
+  ],
+  "球燃烧岩": [
+   "fireball-flaming",
+   "rock"
+  ],
+  "球爆炸": [
+   "pb",
+   "gun-angel-balls-burst"
+  ],
+  "球猛": [
+   "fireball",
+   "slam"
+  ],
+  "球猛击": [
+   "fireball",
+   "slam"
+  ],
+  "理数字": [
+   "data-process-number",
+   "crunch"
+  ],
+  "理数字处": [
+   "data-process-number",
+   "crunch"
+  ],
+  "理疗师远": [
+   "lift-physio-far-med",
+   "lift-physio-far-short"
+  ],
+  "理疗师长": [
+   "lift-physio-far-long"
+  ],
+  "理车": [
+   "vehicle"
+  ],
+  "理车辆": [
+   "vehicle"
+  ],
+  "琴怪": [
+   "esm"
+  ],
+  "琴怪物": [
+   "esm"
+  ],
+  "琴怪物攻": [
+   "esm"
+  ],
+  "琴旋律刺": [
+   "esm"
+  ],
+  "琴粉": [
+   "organ",
+   "crush"
+  ],
+  "琴粉碎": [
+   "organ",
+   "crush"
+  ],
+  "璃叮": [
+   "glass",
+   "clank"
+  ],
+  "璃叮当": [
+   "glass",
+   "clank"
+  ],
+  "璃混": [
+   "esm"
+  ],
+  "璃混响": [
+   "esm"
+  ],
+  "璃般拨": [
+   "data-beep-glassy"
+  ],
+  "璃般拨动": [
+   "data-beep-glassy"
+  ],
+  "瓦瓦": [
+   "wav-oawaaa"
+  ],
+  "瓦瓦阿": [
+   "wav-oawaaa"
+  ],
+  "瓦砾": [
+   "rubble"
+  ],
+  "瓶子破": [
+   "bottle",
+   "shatter"
+  ],
+  "瓶子破碎": [
+   "bottle",
+   "shatter"
+  ],
+  "瓶拾起": [
+   "esm",
+   "oneshot"
+  ],
+  "瓷盖": [
+   "ceramic",
+   "lid"
+  ],
+  "瓷载": [
+   "ceramic",
+   "slide"
+  ],
+  "瓷载玻": [
+   "ceramic",
+   "slide"
+  ],
+  "瓷载玻片": [
+   "ceramic",
+   "slide"
+  ],
+  "甜瓜": [
+   "melon",
+   "drop"
+  ],
+  "甜美": [
+   "sweet"
+  ],
+  "生产完": [
+   "production",
+   "complete"
+  ],
+  "生产完成": [
+   "production",
+   "complete"
+  ],
+  "生命": [
+   "life"
+  ],
+  "生日": [
+   "birthday"
+  ],
+  "生物中": [
+   "esm",
+   "oneshot"
+  ],
+  "生物中尖": [
+   "esm",
+   "oneshot"
+  ],
+  "生物呱": [
+   "esm"
+  ],
+  "生物呱呱": [
+   "esm"
+  ],
+  "生物大恐": [
+   "esm",
+   "oneshot"
+  ],
+  "生物小软": [
+   "esm",
+   "oneshot"
+  ],
+  "生物尖": [
+   "esm",
+   "oneshot"
+  ],
+  "生物尖叫": [
+   "esm"
+  ],
+  "生物尖锐": [
+   "esm",
+   "oneshot"
+  ],
+  "生物机": [
+   "esm"
+  ],
+  "生物机械": [
+   "esm"
+  ],
+  "生物锋": [
+   "esm",
+   "oneshot"
+  ],
+  "生物锋利": [
+   "esm",
+   "oneshot"
+  ],
+  "生病": [
+   "esm"
+  ],
+  "生病吸": [
+   "esm"
+  ],
+  "生病吸烟": [
+   "esm"
+  ],
+  "用砂": [
+   "snow-scrape-shovel-by-gritty"
+  ],
+  "用砂砾": [
+   "snow-scrape-shovel-by-gritty"
+  ],
+  "用砂砾铲": [
+   "snow-scrape-shovel-by-gritty"
+  ],
+  "田野": [
+   "field"
+  ],
+  "由软": [
+   "water-spray-int",
+   "car-by-soft-long"
+  ],
+  "由软龙": [
+   "water-spray-int",
+   "car-by-soft-long"
+  ],
+  "电嗡嗡作": [
+   "electricity",
+   "hum"
+  ],
+  "电器拾": [
+   "esm",
+   "oneshot"
+  ],
+  "电器拾取": [
+   "esm",
+   "oneshot"
+  ],
+  "电子": [
+   "electronic",
+   "electro"
+  ],
+  "电影素": [
+   "matter",
+   "cinematic"
+  ],
+  "电影素材": [
+   "matter",
+   "cinematic"
+  ],
+  "电影配乐": [
+   "cinematic"
+  ],
+  "电战": [
+   "checkpoint",
+   "blitz"
+  ],
+  "电机小": [
+   "electric"
+  ],
+  "电机小型": [
+   "electric"
+  ],
+  "电源充": [
+   "power",
+   "charge"
+  ],
+  "电源充电": [
+   "power",
+   "charge"
+  ],
+  "电源组": [
+   "power",
+   "pack"
+  ],
+  "电缆": [
+   "esm",
+   "oneshot"
+  ],
+  "电缆拾": [
+   "esm",
+   "oneshot"
+  ],
+  "电缆拾取": [
+   "esm",
+   "oneshot"
+  ],
+  "电缆放": [
+   "esm",
+   "oneshot"
+  ],
+  "电缆放置": [
+   "esm",
+   "oneshot"
+  ],
+  "电钻": [
+   "drill",
+   "power"
+  ],
+  "电震": [
+   "sizzle-iron-electrical",
+   "zap"
+  ],
+  "男声干": [
+   "esm"
+  ],
+  "男声干巴": [
+   "esm"
+  ],
+  "男干": [
+   "esm"
+  ],
+  "男干巴": [
+   "esm"
+  ],
+  "男干巴巴": [
+   "esm"
+  ],
+  "男干性": [
+   "esm"
+  ],
+  "男性吸": [
+   "esm"
+  ],
+  "男性吸气": [
+   "esm"
+  ],
+  "男性干": [
+   "esm"
+  ],
+  "男性干单": [
+   "esm"
+  ],
+  "男性干巴": [
+   "esm"
+  ],
+  "男性干性": [
+   "esm"
+  ],
+  "男性干涸": [
+   "esm"
+  ],
+  "男性干练": [
+   "esm"
+  ],
+  "男性快": [
+   "esm"
+  ],
+  "男性快乐": [
+   "esm"
+  ],
+  "男性生": [
+   "esm"
+  ],
+  "男性生病": [
+   "esm"
+  ],
+  "男性疼": [
+   "esm"
+  ],
+  "男性疼痛": [
+   "esm"
+  ],
+  "男性表": [
+   "esm"
+  ],
+  "男性表情": [
+   "esm"
+  ],
+  "男表": [
+   "esm"
+  ],
+  "男表情": [
+   "esm"
+  ],
+  "男表情强": [
+   "esm"
+  ],
+  "画呼": [
+   "animation"
+  ],
+  "画嗖": [
+   "animation"
+  ],
+  "画嗖嗖": [
+   "animation"
+  ],
+  "疑令": [
+   "esm"
+  ],
+  "疑令人": [
+   "esm"
+  ],
+  "疑令人毛": [
+   "esm"
+  ],
+  "疗师远": [
+   "lift-physio-far-med",
+   "lift-physio-far-short"
+  ],
+  "疗师远医": [
+   "lift-physio-far-med"
+  ],
+  "疗师远短": [
+   "lift-physio-far-short"
+  ],
+  "疗师长": [
+   "lift-physio-far-long"
+  ],
+  "疯狂收": [
+   "frenzy",
+   "collect"
+  ],
+  "疯狂收集": [
+   "frenzy",
+   "collect"
+  ],
+  "疼痛伤": [
+   "esm"
+  ],
+  "疼痛伤害": [
+   "esm"
+  ],
+  "疼痛伤打": [
+   "esm"
+  ],
+  "疼痛受": [
+   "esm"
+  ],
+  "疼痛受伤": [
+   "esm"
+  ],
+  "疼痛死": [
+   "esm"
+  ],
+  "疼痛死亡": [
+   "esm"
+  ],
+  "病吸": [
+   "esm"
+  ],
+  "病吸烟": [
+   "esm"
+  ],
+  "病吸烟发": [
+   "esm"
+  ],
+  "痛伤": [
+   "esm"
+  ],
+  "痛伤害": [
+   "esm"
+  ],
+  "痛伤害打": [
+   "esm"
+  ],
+  "痛伤打": [
+   "esm"
+  ],
+  "痛伤打架": [
+   "esm"
+  ],
+  "痛受": [
+   "esm"
+  ],
+  "痛受伤": [
+   "esm"
+  ],
+  "痛受伤呻": [
+   "esm"
+  ],
+  "痛受伤打": [
+   "esm"
+  ],
+  "痛死": [
+   "esm"
+  ],
+  "痛死亡": [
+   "esm"
+  ],
+  "痛苦人": [
+   "esm"
+  ],
+  "痛苦人声": [
+   "esm"
+  ],
+  "痴怪": [
+   "esm"
+  ],
+  "痴怪物": [
+   "esm"
+  ],
+  "痴怪物攻": [
+   "esm"
+  ],
+  "白我": [
+   "esm"
+  ],
+  "白痴": [
+   "esm"
+  ],
+  "白痴怪": [
+   "esm"
+  ],
+  "白痴怪物": [
+   "esm"
+  ],
+  "白这": [
+   "esm"
+  ],
+  "百万": [
+   "million"
+  ],
+  "皂液": [
+   "soap"
+  ],
+  "皂液分": [
+   "soap"
+  ],
+  "皂液分配": [
+   "soap"
+  ],
+  "的一枪": [
+   "esm"
+  ],
+  "的一枪声": [
+   "esm"
+  ],
+  "的一枪说": [
+   "esm"
+  ],
+  "的一次": [
+   "esm"
+  ],
+  "的一次发": [
+   "esm"
+  ],
+  "的一脚": [
+   "kick",
+   "wav-iconic"
+  ],
+  "的冲刺": [
+   "powerful",
+   "dash"
+  ],
+  "的单": [
+   "esm"
+  ],
+  "的单发": [
+   "esm"
+  ],
+  "的单发声": [
+   "esm"
+  ],
+  "的单音": [
+   "esm"
+  ],
+  "的单音口": [
+   "esm"
+  ],
+  "的压": [
+   "wav-bloody",
+   "squish"
+  ],
+  "的压扁": [
+   "wav-bloody",
+   "squish"
+  ],
+  "的各": [
+   "esm"
+  ],
+  "的各种": [
+   "esm"
+  ],
+  "的各种通": [
+   "esm"
+  ],
+  "的呼呼": [
+   "whoosh"
+  ],
+  "的呼呼声": [
+   "whoosh"
+  ],
+  "的失落": [
+   "melodic",
+   "loss"
+  ],
+  "的家乡": [
+   "wav-my",
+   "hometown"
+  ],
+  "的恐怖": [
+   "esm"
+  ],
+  "的扣": [
+   "wav-bloody",
+   "smash"
+  ],
+  "的扣杀": [
+   "wav-bloody",
+   "smash"
+  ],
+  "的文": [
+   "type",
+   "writing"
+  ],
+  "的文字": [
+   "type",
+   "writing"
+  ],
+  "的木料": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "的木料磨": [
+   "door-wood-worn-creaky-open-lite"
+  ],
+  "的棒": [
+   "bong-water-pin"
+  ],
+  "的棒状": [
+   "bong-water-pin"
+  ],
+  "的棒状水": [
+   "bong-water-pin"
+  ],
+  "的汤": [
+   "wav-iconic",
+   "toms"
+  ],
+  "的汤姆": [
+   "wav-iconic",
+   "toms"
+  ],
+  "的油嘴": [
+   "esm",
+   "oneshot"
+  ],
+  "的油嘴滑": [
+   "esm",
+   "oneshot"
+  ],
+  "的油炸": [
+   "food-sizzle-oil-french"
+  ],
+  "的油炸薯": [
+   "food-sizzle-oil-french"
+  ],
+  "的燃": [
+   "fluttering",
+   "fuel"
+  ],
+  "的燃料": [
+   "fluttering",
+   "fuel"
+  ],
+  "的男性": [
+   "esm"
+  ],
+  "的男性干": [
+   "esm"
+  ],
+  "的男性表": [
+   "esm"
+  ],
+  "的硬碰": [
+   "esm",
+   "oneshot"
+  ],
+  "的硬碰撞": [
+   "esm",
+   "oneshot"
+  ],
+  "的科幻冲": [
+   "esm",
+   "oneshot"
+  ],
+  "的粉": [
+   "esm"
+  ],
+  "的粉碎": [
+   "esm"
+  ],
+  "的粘": [
+   "esm",
+   "oneshot"
+  ],
+  "的粘糊": [
+   "esm",
+   "oneshot"
+  ],
+  "的粘糊糊": [
+   "esm",
+   "oneshot"
+  ],
+  "的结尾": [
+   "book",
+   "close"
+  ],
+  "的结尾是": [
+   "book",
+   "close"
+  ],
+  "的血淋": [
+   "esm"
+  ],
+  "的血淋淋": [
+   "esm"
+  ],
+  "的裂": [
+   "wav-iconic",
+   "crackle"
+  ],
+  "的裂纹": [
+   "wav-iconic",
+   "crackle"
+  ],
+  "的装置": [
+   "rickety",
+   "contraption"
+  ],
+  "的话": [
+   "esm"
+  ],
+  "的踢": [
+   "kick",
+   "wav-iconic"
+  ],
+  "的踢腿": [
+   "kick"
+  ],
+  "的钹": [
+   "wav-iconic",
+   "cymbal"
+  ],
+  "的飞溅": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "的飞溅物": [
+   "water-drips-foamy",
+   "splats"
+  ],
+  "的骑行": [
+   "wav-iconic",
+   "ride"
+  ],
+  "的鼓掌": [
+   "wav-iconic",
+   "clap"
+  ],
+  "皮带辊": [
+   "coveyor",
+   "belt-rollers-metal"
+  ],
+  "盖内": [
+   "water-spray-int"
+  ],
+  "盗犯": [
+   "esm"
+  ],
+  "盗犯罪": [
+   "esm"
+  ],
+  "盗犯罪团": [
+   "esm"
+  ],
+  "盗犯罪暴": [
+   "esm"
+  ],
+  "盗贼一": [
+   "esm"
+  ],
+  "盗贼一枪": [
+   "esm"
+  ],
+  "看来": [
+   "esm"
+  ],
+  "看起": [
+   "esm"
+  ],
+  "看起来": [
+   "esm"
+  ],
+  "看起来很": [
+   "esm"
+  ],
+  "真理": [
+   "truth"
+  ],
+  "真空比斯": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "着陆男": [
+   "esm"
+  ],
+  "着陆男性": [
+   "esm"
+  ],
+  "矩阵": [
+   "pb"
+  ],
+  "矩阵球": [
+   "pb",
+   "gun-matrix-balls-single"
+  ],
+  "矩阵球单": [
+   "pb",
+   "gun-matrix-balls-single"
+  ],
+  "矩阵空": [
+   "pb"
+  ],
+  "矩阵空单": [
+   "pb",
+   "gun-matrix-empty-single"
+  ],
+  "矩阵空爆": [
+   "pb",
+   "gun-matrix-empty-burst"
+  ],
+  "短下": [
+   "esm",
+   "oneshot"
+  ],
+  "短下一": [
+   "esm",
+   "oneshot"
+  ],
+  "短下一页": [
+   "esm",
+   "oneshot"
+  ],
+  "短击死": [
+   "esm"
+  ],
+  "短击死亡": [
+   "esm"
+  ],
+  "短强": [
+   "wobble-plastic-short-strong"
+  ],
+  "短悬": [
+   "esm"
+  ],
+  "短悬疑": [
+   "esm"
+  ],
+  "短悬疑令": [
+   "esm"
+  ],
+  "短手": [
+   "toaster-buzzer-short-handle"
+  ],
+  "短手柄": [
+   "toaster-buzzer-short-handle"
+  ],
+  "短打单": [
+   "mud-splats-short-singles"
+  ],
+  "短打单打": [
+   "mud-splats-short-singles"
+  ],
+  "短拉": [
+   "short",
+   "zip"
+  ],
+  "短拉链": [
+   "short",
+   "zip"
+  ],
+  "短滚": [
+   "roll"
+  ],
+  "短薄": [
+   "wobble-plastic-short-thin"
+  ],
+  "短震": [
+   "jolts"
+  ],
+  "短音效": [
+   "sting"
+  ],
+  "石头": [
+   "stone"
+  ],
+  "石头切": [
+   "stone"
+  ],
+  "石头切割": [
+   "stone"
+  ],
+  "石撞": [
+   "impact"
+  ],
+  "石撞击": [
+   "impact"
+  ],
+  "石施": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "石施威": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "石施威格": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "石施温": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "石施温刮": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "石混": [
+   "sword-ruby-drop-concrete"
+  ],
+  "石混凝": [
+   "sword-ruby-drop-concrete"
+  ],
+  "石混凝土": [
+   "sword-ruby-drop-concrete"
+  ],
+  "石硬刮": [
+   "mvs",
+   "sword-ruby-scrapes-mvs-hard"
+  ],
+  "石重": [
+   "sword-ruby-hits-hard"
+  ],
+  "石重击": [
+   "sword-ruby-hits-hard"
+  ],
+  "砂砾状": [
+   "snow-impact-gritty-icy",
+   "scrape"
+  ],
+  "砂砾状冰": [
+   "snow-impact-gritty-icy",
+   "scrape"
+  ],
+  "砂砾铲": [
+   "snow-scrape-shovel-by-gritty"
+  ],
+  "砂砾铲雪": [
+   "snow-scrape-shovel-by-gritty"
+  ],
+  "研磨机": [
+   "grinder"
+  ],
+  "破损": [
+   "break"
+  ],
+  "砾状": [
+   "snow-impact-gritty-icy",
+   "scrape"
+  ],
+  "砾状冰": [
+   "snow-impact-gritty-icy",
+   "scrape"
+  ],
+  "砾状冰刮": [
+   "snow-impact-gritty-icy",
+   "scrape"
+  ],
+  "砾石木": [
+   "feet-gravel-wood"
+  ],
+  "砾石木凉": [
+   "feet-gravel-wood"
+  ],
+  "砾铲": [
+   "snow-scrape-shovel-by-gritty"
+  ],
+  "砾铲雪": [
+   "snow-scrape-shovel-by-gritty"
+  ],
+  "硬刮": [
+   "mvs",
+   "sword-ruby-scrapes-mvs-hard"
+  ],
+  "硬长": [
+   "water-spray-int",
+   "car-by-hard-long"
+  ],
+  "确的声": [
+   "wav-correct",
+   "sound"
+  ],
+  "确的声音": [
+   "wav-correct",
+   "sound"
+  ],
+  "碰撞擦": [
+   "skateboard-curb",
+   "crash-scrape"
+  ],
+  "碰撞擦伤": [
+   "skateboard-curb",
+   "crash-scrape"
+  ],
+  "磨床": [
+   "grinder"
+  ],
+  "磨得吱": [
+   "door-wood-worn-creaky-open-med",
+   "door-wood-worn-creaky-close-med"
+  ],
+  "磨得吱吱": [
+   "door-wood-worn-creaky-open-med",
+   "door-wood-worn-creaky-close-med"
+  ],
+  "磨损得": [
+   "door-wood-worn-creaky-open-fast"
+  ],
+  "磨损得吱": [
+   "door-wood-worn-creaky-open-fast"
+  ],
+  "磨损砰": [
+   "door-wood-worn-bang-fist"
+  ],
+  "磨机": [
+   "grinder"
+  ],
+  "磨粒": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "示脉": [
+   "esm"
+  ],
+  "示脉冲": [
+   "esm"
+  ],
+  "示脉冲冲": [
+   "esm"
+  ],
+  "示脉冲影": [
+   "esm"
+  ],
+  "神圣": [
+   "sacred",
+   "holy",
+   "divine"
+  ],
+  "神奇": [
+   "magical"
+  ],
+  "神秘": [
+   "mystery",
+   "mystic",
+   "mystical"
+  ],
+  "神话": [
+   "esm"
+  ],
+  "神话生": [
+   "esm"
+  ],
+  "神话生物": [
+   "esm"
+  ],
+  "福利纸": [
+   "foley-cardboard-unwrap"
+  ],
+  "福利纸板": [
+   "foley-cardboard-unwrap"
+  ],
+  "离子击": [
+   "esm",
+   "oneshot"
+  ],
+  "离子击中": [
+   "esm",
+   "oneshot"
+  ],
+  "离子手": [
+   "esm",
+   "oneshot"
+  ],
+  "离子手枪": [
+   "esm",
+   "oneshot"
+  ],
+  "科幻": [
+   "sci",
+   "fi"
+  ],
+  "科幻冲": [
+   "esm",
+   "oneshot"
+  ],
+  "科幻冲击": [
+   "esm",
+   "oneshot"
+  ],
+  "科幻宇": [
+   "esm",
+   "oneshot"
+  ],
+  "科幻宇宙": [
+   "esm",
+   "oneshot"
+  ],
+  "科幻机制": [
+   "esm",
+   "oneshot"
+  ],
+  "科技点": [
+   "click"
+  ],
+  "科技点击": [
+   "click"
+  ],
+  "科技转型": [
+   "transition"
+  ],
+  "科纳": [
+   "kona"
+  ],
+  "秘密": [
+   "secret"
+  ],
+  "积极转": [
+   "positive",
+   "transition"
+  ],
+  "积极转变": [
+   "positive",
+   "transition"
+  ],
+  "移动": [
+   "moving"
+  ],
+  "移动卡": [
+   "servo-moving"
+  ],
+  "移动卡车": [
+   "servo-moving"
+  ],
+  "程力": [
+   "esm",
+   "oneshot"
+  ],
+  "程力场": [
+   "esm",
+   "oneshot"
+  ],
+  "程机": [
+   "esm",
+   "oneshot"
+  ],
+  "程机器": [
+   "esm",
+   "oneshot"
+  ],
+  "程机器人": [
+   "esm",
+   "oneshot"
+  ],
+  "程电": [
+   "esm",
+   "oneshot"
+  ],
+  "程电冲": [
+   "esm",
+   "oneshot"
+  ],
+  "程电冲击": [
+   "esm",
+   "oneshot"
+  ],
+  "程等": [
+   "esm",
+   "oneshot"
+  ],
+  "程等离": [
+   "esm",
+   "oneshot"
+  ],
+  "程等离子": [
+   "esm",
+   "oneshot"
+  ],
+  "程距": [
+   "esm",
+   "oneshot"
+  ],
+  "程距离": [
+   "esm",
+   "oneshot"
+  ],
+  "稳定关": [
+   "lighter-butane"
+  ],
+  "稳定硬": [
+   "water-spray-int",
+   "car-steady-hard"
+  ],
+  "穴雄": [
+   "cave",
+   "drone"
+  ],
+  "穴雄蜂": [
+   "cave",
+   "drone"
+  ],
+  "空头": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "空手道呼": [
+   "karate",
+   "whoosh"
+  ],
+  "空比斯": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "空比斯尔": [
+   "vacuum-bissell-on-run-off-steady-short"
+  ],
+  "空气开启": [
+   "car-golf-trunk-air-open"
+  ],
+  "空爆": [
+   "pb",
+   "gun-matrix-empty-burst"
+  ],
+  "空船射": [
+   "esm",
+   "oneshot"
+  ],
+  "空船射击": [
+   "esm",
+   "oneshot"
+  ],
+  "穿越": [
+   "through"
+  ],
+  "穿雪": [
+   "feet-walk-by-snowpants"
+  ],
+  "穿雪地": [
+   "feet-walk-by-snowpants"
+  ],
+  "穿雪地裤": [
+   "feet-walk-by-snowpants"
+  ],
+  "突然爆": [
+   "match-strike-flare",
+   "up"
+  ],
+  "突然爆发": [
+   "match-strike-flare",
+   "up"
+  ],
+  "窗转": [
+   "lrg",
+   "servo-lrg-skylift-turn"
+  ],
+  "窗转弯": [
+   "lrg",
+   "servo-lrg-skylift-turn"
+  ],
+  "窗驱": [
+   "lrg",
+   "servo-lrg-skylift-drive"
+  ],
+  "窗驱动": [
+   "lrg",
+   "servo-lrg-skylift-drive"
+  ],
+  "竖琴": [
+   "harp"
+  ],
+  "竖琴怪": [
+   "esm"
+  ],
+  "竖琴怪物": [
+   "esm"
+  ],
+  "站闪": [
+   "checkpoint",
+   "blitz"
+  ],
+  "站闪电": [
+   "checkpoint",
+   "blitz"
+  ],
+  "站闪电战": [
+   "checkpoint",
+   "blitz"
+  ],
+  "笑男性": [
+   "esm"
+  ],
+  "笔写": [
+   "pencil",
+   "writing"
+  ],
+  "笔写作": [
+   "pencil",
+   "writing"
+  ],
+  "笔写字": [
+   "pencil",
+   "writing"
+  ],
+  "笔刷": [
+   "marker",
+   "swipe"
+  ],
+  "笔轻": [
+   "marker",
+   "swipe"
+  ],
+  "笔轻击": [
+   "marker",
+   "swipe"
+  ],
+  "第一": [
+   "first"
+  ],
+  "第三场": [
+   "game"
+  ],
+  "第二场": [
+   "game"
+  ],
+  "第四场": [
+   "game"
+  ],
+  "等待": [
+   "waiting",
+   "wait"
+  ],
+  "等离子击": [
+   "esm",
+   "oneshot"
+  ],
+  "等离子手": [
+   "esm",
+   "oneshot"
+  ],
+  "算机计": [
+   "computer"
+  ],
+  "算机计算": [
+   "computer"
+  ],
+  "管喷": [
+   "water-spray-garden"
+  ],
+  "管喷雾": [
+   "water-spray-garden",
+   "hose-mist"
+  ],
+  "管弦": [
+   "orchestral"
+  ],
+  "管弦乐钢": [
+   "esm"
+  ],
+  "管锥": [
+   "water-spray-garden",
+   "hose-cone"
+  ],
+  "管风琴": [
+   "organ"
+  ],
+  "箱上": [
+   "breakerbox",
+   "rise"
+  ],
+  "箱上升": [
+   "breakerbox",
+   "rise"
+  ],
+  "箱空": [
+   "car-golf-trunk-air-open"
+  ],
+  "箱空气": [
+   "car-golf-trunk-air-open"
+  ],
+  "箱空气开": [
+   "car-golf-trunk-air-open"
+  ],
+  "箱门关": [
+   "fridge-door-close-light",
+   "fridge-door-close-hard"
+  ],
+  "箱门关严": [
+   "fridge-door-close-hard"
+  ],
+  "箱门关闭": [
+   "fridge-door-close-light"
+  ],
+  "箱门开": [
+   "fridge-door-open-light"
+  ],
+  "箱门开启": [
+   "fridge-door-open-light"
+  ],
+  "箱门打": [
+   "med",
+   "fridge-door-open-med"
+  ],
+  "箱门打开": [
+   "med",
+   "fridge-door-open-med"
+  ],
+  "箱门震": [
+   "fridge-door-shakes-rattles"
+  ],
+  "箱门震动": [
+   "fridge-door-shakes-rattles"
+  ],
+  "籍下": [
+   "book",
+   "drop"
+  ],
+  "籍下载": [
+   "book",
+   "drop"
+  ],
+  "类人": [
+   "esm"
+  ],
+  "类人生": [
+   "esm"
+  ],
+  "类人生物": [
+   "esm"
+  ],
+  "类哺": [
+   "esm"
+  ],
+  "类哺乳": [
+   "esm"
+  ],
+  "类哺乳动": [
+   "esm"
+  ],
+  "类女性呐": [
+   "esm"
+  ],
+  "类女性呼": [
+   "esm",
+   "rogue"
+  ],
+  "类昆": [
+   "esm",
+   "oneshot"
+  ],
+  "类昆虫": [
+   "esm",
+   "oneshot"
+  ],
+  "类昆虫伤": [
+   "esm",
+   "oneshot"
+  ],
+  "类昆虫攻": [
+   "esm",
+   "oneshot"
+  ],
+  "类昆虫死": [
+   "esm",
+   "oneshot"
+  ],
+  "类昆虫空": [
+   "esm",
+   "oneshot"
+  ],
+  "粒子转": [
+   "particle"
+  ],
+  "粗粝": [
+   "rough"
+  ],
+  "粘土破": [
+   "wav-clay"
+  ],
+  "粘土破碎": [
+   "wav-clay"
+  ],
+  "粘糊": [
+   "esm",
+   "oneshot"
+  ],
+  "粘糊糊": [
+   "esm",
+   "oneshot"
+  ],
+  "粘糊糊的": [
+   "esm",
+   "oneshot"
+  ],
+  "精灵幽": [
+   "esm"
+  ],
+  "精灵幽灵": [
+   "esm"
+  ],
+  "精灵精": [
+   "esm"
+  ],
+  "精灵精灵": [
+   "esm"
+  ],
+  "精灵马": [
+   "esm"
+  ],
+  "精灵马生": [
+   "esm"
+  ],
+  "糊的油": [
+   "esm",
+   "oneshot"
+  ],
+  "糊的油嘴": [
+   "esm",
+   "oneshot"
+  ],
+  "糊糊的油": [
+   "esm",
+   "oneshot"
+  ],
+  "素材": [
+   "matter",
+   "cinematic"
+  ],
+  "繁星": [
+   "stars"
+  ],
+  "红宝石施": [
+   "sword-ruby-schwing-scrape"
+  ],
+  "红宝石混": [
+   "sword-ruby-drop-concrete"
+  ],
+  "红宝石硬": [
+   "mvs",
+   "sword-ruby-scrapes-mvs-hard"
+  ],
+  "红宝石重": [
+   "sword-ruby-hits-hard"
+  ],
+  "纸勺": [
+   "paper",
+   "scoop"
+  ],
+  "纸大": [
+   "newspaper-hit-flam"
+  ],
+  "纸大热": [
+   "newspaper-hit-flam"
+  ],
+  "纸巾浴": [
+   "paper",
+   "towel-bathrm-pull-med"
+  ],
+  "纸巾浴盆": [
+   "paper",
+   "towel-bathrm-pull-med"
+  ],
+  "纸张撕": [
+   "paper",
+   "rip"
+  ],
+  "纸张撕裂": [
+   "paper",
+   "rip"
+  ],
+  "纸张起": [
+   "paper"
+  ],
+  "纸张起皱": [
+   "paper"
+  ],
+  "纸张运": [
+   "paper",
+   "movement"
+  ],
+  "纸张运动": [
+   "paper",
+   "movement"
+  ],
+  "纸杯": [
+   "coffee",
+   "cup-paper-drop"
+  ],
+  "纸猛": [
+   "flam",
+   "newspaper-hit-flam-hard"
+  ],
+  "纸猛烈": [
+   "flam",
+   "newspaper-hit-flam-hard"
+  ],
+  "纸猛烈抨": [
+   "flam",
+   "newspaper-hit-flam-hard"
+  ],
+  "纸皱": [
+   "crumple"
+  ],
+  "纽约": [
+   "new",
+   "york"
+  ],
+  "线分": [
+   "floss",
+   "dispenser"
+  ],
+  "线分配": [
+   "floss",
+   "dispenser"
+  ],
+  "线分配器": [
+   "floss",
+   "dispenser"
+  ],
+  "练手": [
+   "drill-handheld-revs-short"
+  ],
+  "练手持": [
+   "drill-handheld-revs-short"
+  ],
+  "练手持式": [
+   "drill-handheld-revs-short"
+  ],
+  "组小": [
+   "esm"
+  ],
+  "织物撕": [
+   "fabric",
+   "tear"
+  ],
+  "织物撕裂": [
+   "fabric",
+   "tear"
+  ],
+  "终曲": [
+   "finale"
+  ],
+  "终结": [
+   "end"
+  ],
+  "经典": [
+   "classic"
+  ],
+  "经典硬": [
+   "classic",
+   "coin"
+  ],
+  "经典硬币": [
+   "classic",
+   "coin"
+  ],
+  "结尾是": [
+   "book",
+   "close"
+  ],
+  "结束通": [
+   "end"
+  ],
+  "结束通话": [
+   "end"
+  ],
+  "绕海": [
+   "water-laps-ocean-mexico"
+  ],
+  "绕海洋": [
+   "water-laps-ocean-mexico"
+  ],
+  "绕海洋墨": [
+   "water-laps-ocean-mexico"
+  ],
+  "络攻": [
+   "cyber"
+  ],
+  "络攻击": [
+   "cyber"
+  ],
+  "绳收": [
+   "weedwacker-cord-retract"
+  ],
+  "绳缩": [
+   "weedwacker-cord-retract"
+  ],
+  "绳缩回": [
+   "weedwacker-cord-retract"
+  ],
+  "绿地": [
+   "greens"
+  ],
+  "缆拾": [
+   "esm",
+   "oneshot"
+  ],
+  "缆拾取": [
+   "esm",
+   "oneshot"
+  ],
+  "缆放": [
+   "esm",
+   "oneshot"
+  ],
+  "缆放置": [
+   "esm",
+   "oneshot"
+  ],
+  "缓慢": [
+   "slow"
+  ],
+  "缓慢滚": [
+   "wheels-marshall"
+  ],
+  "缓慢滚动": [
+   "wheels-marshall"
+  ],
+  "缘碰撞擦": [
+   "skateboard-curb",
+   "crash-scrape"
+  ],
+  "缸水管": [
+   "water-gurgle-bathtub-pipes"
+  ],
+  "罐晃": [
+   "water-javex",
+   "jug-sloshes-moves"
+  ],
+  "罐晃动": [
+   "water-javex",
+   "jug-sloshes-moves"
+  ],
+  "网络攻": [
+   "cyber"
+  ],
+  "网络攻击": [
+   "cyber"
+  ],
+  "罪分": [
+   "esm"
+  ],
+  "罪分子": [
+   "esm"
+  ],
+  "罪团": [
+   "esm"
+  ],
+  "罪团伙": [
+   "esm"
+  ],
+  "罪暴": [
+   "esm"
+  ],
+  "罪暴徒": [
+   "esm"
+  ],
+  "罪暴徒吗": [
+   "esm"
+  ],
+  "罪犯": [
+   "esm"
+  ],
+  "罪犯暴": [
+   "esm"
+  ],
+  "罪犯暴徒": [
+   "esm"
+  ],
+  "置信": [
+   "unbelievable",
+   "notification"
+  ],
+  "置信的": [
+   "unbelievable",
+   "notification"
+  ],
+  "置信的通": [
+   "unbelievable",
+   "notification"
+  ],
+  "羊犬": [
+   "dog-german"
+  ],
+  "羊犬吠": [
+   "dog-german"
+  ],
+  "羊犬呜": [
+   "dog-german"
+  ],
+  "羊犬呜呜": [
+   "dog-german"
+  ],
+  "羊犬裤": [
+   "dog-german"
+  ],
+  "羊犬长": [
+   "dog-german"
+  ],
+  "羊犬长裤": [
+   "dog-german"
+  ],
+  "美丽": [
+   "beauty",
+   "pretty"
+  ],
+  "美洲": [
+   "america"
+  ],
+  "翻唱": [
+   "cover"
+  ],
+  "翻滚": [
+   "rollover-music-chordal"
+  ],
+  "翻滚音": [
+   "rollover-music-chordal"
+  ],
+  "翻滚音乐": [
+   "rollover-music-chordal"
+  ],
+  "老式按": [
+   "vintage",
+   "button"
+  ],
+  "老式按钮": [
+   "vintage",
+   "button"
+  ],
+  "耳可": [
+   "esm",
+   "oneshot"
+  ],
+  "耳可怕": [
+   "esm",
+   "oneshot"
+  ],
+  "耳的科": [
+   "esm",
+   "oneshot"
+  ],
+  "耳的科幻": [
+   "esm",
+   "oneshot"
+  ],
+  "背叛": [
+   "wav-betrayal"
+  ],
+  "背景": [
+   "background"
+  ],
+  "背景音乐": [
+   "bgm"
+  ],
+  "胜利": [
+   "victory",
+   "triumphant"
+  ],
+  "胜利欢": [
+   "esm"
+  ],
+  "胜利欢呼": [
+   "esm"
+  ],
+  "脆裂纹": [
+   "mvs"
+  ],
+  "脉冲影": [
+   "esm"
+  ],
+  "脉冲影响": [
+   "esm"
+  ],
+  "脚捕": [
+   "mvs",
+   "leaves-mvs-feet-snaps"
+  ],
+  "脚捕捉": [
+   "mvs",
+   "leaves-mvs-feet-snaps"
+  ],
+  "脚步": [
+   "footsteps",
+   "footstep",
+   "step"
+  ],
+  "脚步声": [
+   "footsteps",
+   "footstep"
+  ],
+  "脚泥": [
+   "mvs",
+   "feet-mud-jumps-mvs-sloppy"
+  ],
+  "脚砾": [
+   "feet-gravel-wood"
+  ],
+  "脚砾石": [
+   "feet-gravel-wood"
+  ],
+  "脚砾石木": [
+   "feet-gravel-wood"
+  ],
+  "腥冲击喷": [
+   "esm"
+  ],
+  "腹一": [
+   "esm"
+  ],
+  "腹一枪": [
+   "esm"
+  ],
+  "腹一枪发": [
+   "esm"
+  ],
+  "腹一枪声": [
+   "esm"
+  ],
+  "腹一次": [
+   "esm"
+  ],
+  "腹一次发": [
+   "esm"
+  ],
+  "腹一次性": [
+   "esm"
+  ],
+  "腹单发格": [
+   "esm"
+  ],
+  "腿低音混": [
+   "esm"
+  ],
+  "自然": [
+   "nature"
+  ],
+  "自然神": [
+   "esm"
+  ],
+  "自然神话": [
+   "esm"
+  ],
+  "自由": [
+   "freedom",
+   "free"
+  ],
+  "自行车复": [
+   "bicycle-retro"
+  ],
+  "自行车齿": [
+   "mtn"
+  ],
+  "致命": [
+   "fatal"
+  ],
+  "舒缓": [
+   "chill",
+   "chillout"
+  ],
+  "般巨": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "般巨大": [
+   "fireball-whoosh-flamey-huge"
+  ],
+  "般拨": [
+   "data-beep-glassy"
+  ],
+  "般拨动": [
+   "data-beep-glassy"
+  ],
+  "般拨动高": [
+   "data-beep-glassy"
+  ],
+  "般按": [
+   "wav-general",
+   "button"
+  ],
+  "般按钮": [
+   "wav-general",
+   "button"
+  ],
+  "舰上": [
+   "bicycle-retro"
+  ],
+  "舰爬": [
+   "bicycle-retro",
+   "cruiser-by-crawl-wobbly"
+  ],
+  "舰爬行": [
+   "bicycle-retro",
+   "cruiser-by-crawl-wobbly"
+  ],
+  "舰爬行摇": [
+   "bicycle-retro",
+   "cruiser-by-crawl-wobbly"
+  ],
+  "船射": [
+   "esm",
+   "oneshot"
+  ],
+  "船射击": [
+   "esm",
+   "oneshot"
+  ],
+  "节奏": [
+   "rhythm",
+   "riddim"
+  ],
+  "节拍": [
+   "beat",
+   "beats"
+  ],
+  "节日": [
+   "festival"
+  ],
+  "花园": [
+   "garden"
+  ],
+  "花园喷": [
+   "water-spray-garden"
+  ],
+  "花园喷水": [
+   "water-spray-garden"
+  ],
+  "苦人": [
+   "esm"
+  ],
+  "苦人声": [
+   "esm"
+  ],
+  "苦涩": [
+   "bitter"
+  ],
+  "英雄": [
+   "hero"
+  ],
+  "英雄男": [
+   "esm"
+  ],
+  "英雄男性": [
+   "esm"
+  ],
+  "英雄的": [
+   "heroic"
+  ],
+  "苹果": [
+   "apple",
+   "bite"
+  ],
+  "草地": [
+   "grass",
+   "meadow"
+  ],
+  "草机": [
+   "weedwacker-cord-retract"
+  ],
+  "草机绳": [
+   "weedwacker-cord-retract"
+  ],
+  "草机绳收": [
+   "weedwacker-cord-retract"
+  ],
+  "草机绳缩": [
+   "weedwacker-cord-retract"
+  ],
+  "获微": [
+   "captured",
+   "micron"
+  ],
+  "获微米": [
+   "captured",
+   "micron"
+  ],
+  "萨克斯": [
+   "sax",
+   "saxophone"
+  ],
+  "萨尔萨": [
+   "salsa"
+  ],
+  "落生": [
+   "esm"
+  ],
+  "落生物": [
+   "esm"
+  ],
+  "落纸": [
+   "water-drips-paper-singles"
+  ],
+  "落纸片": [
+   "water-drips-paper-singles"
+  ],
+  "蒸汽释": [
+   "steam"
+  ],
+  "蒸汽释放": [
+   "steam"
+  ],
+  "蓝调": [
+   "blues"
+  ],
+  "薄雾": [
+   "mist"
+  ],
+  "薯条": [
+   "food-sizzle-oil-french"
+  ],
+  "虫伤": [
+   "esm",
+   "oneshot"
+  ],
+  "虫伤害": [
+   "esm",
+   "oneshot"
+  ],
+  "虫子压碎": [
+   "wav-bug",
+   "crush"
+  ],
+  "虫子爬": [
+   "bugs",
+   "crawling"
+  ],
+  "虫子爬行": [
+   "bugs",
+   "crawling"
+  ],
+  "虫子粉": [
+   "wav-bug",
+   "crush"
+  ],
+  "虫子粉碎": [
+   "wav-bug",
+   "crush"
+  ],
+  "虫尖": [
+   "esm"
+  ],
+  "虫尖叫": [
+   "esm"
+  ],
+  "虫尖叫啁": [
+   "esm"
+  ],
+  "虫尖叫尖": [
+   "esm"
+  ],
+  "虫攻": [
+   "esm",
+   "oneshot"
+  ],
+  "虫攻击": [
+   "esm",
+   "oneshot"
+  ],
+  "虫死": [
+   "esm",
+   "oneshot"
+  ],
+  "虫死亡": [
+   "esm",
+   "oneshot"
+  ],
+  "虫空": [
+   "esm",
+   "oneshot"
+  ],
+  "虫空闲": [
+   "esm",
+   "oneshot"
+  ],
+  "虫虫": [
+   "esm"
+  ],
+  "虫虫尖": [
+   "esm"
+  ],
+  "虫虫尖叫": [
+   "esm"
+  ],
+  "蛇怪攻": [
+   "esm"
+  ],
+  "蛇怪攻击": [
+   "esm"
+  ],
+  "蛛女": [
+   "esm"
+  ],
+  "蛛女王": [
+   "esm"
+  ],
+  "蛛女王怪": [
+   "esm"
+  ],
+  "蜂鸣器短": [
+   "toaster-buzzer-short-handle"
+  ],
+  "蜂鸣声": [
+   "data-beep-chirp"
+  ],
+  "蜂鸣现": [
+   "data-beep-modern"
+  ],
+  "蜂鸣现代": [
+   "data-beep-modern"
+  ],
+  "蜂鸣计": [
+   "data-beep-counter",
+   "tick"
+  ],
+  "蜂鸣计数": [
+   "data-beep-counter",
+   "tick"
+  ],
+  "蜘蛛女": [
+   "esm"
+  ],
+  "蜘蛛女王": [
+   "esm"
+  ],
+  "蝴蝶": [
+   "butterfly"
+  ],
+  "融化": [
+   "melting"
+  ],
+  "血刺": [
+   "blood",
+   "stab"
+  ],
+  "血压": [
+   "blood"
+  ],
+  "血压扁": [
+   "blood",
+   "squish"
+  ],
+  "血四": [
+   "blood"
+  ],
+  "血四溅": [
+   "blood"
+  ],
+  "血屁": [
+   "blood",
+   "fart"
+  ],
+  "血扁": [
+   "wav-bloody",
+   "squish"
+  ],
+  "血挤": [
+   "blood"
+  ],
+  "血挤压": [
+   "blood"
+  ],
+  "血浆呼": [
+   "plasma",
+   "whoosh"
+  ],
+  "血浆呼呼": [
+   "plasma",
+   "whoosh"
+  ],
+  "血液喷": [
+   "blood",
+   "spurt"
+  ],
+  "血液喷射": [
+   "blood",
+   "spurt"
+  ],
+  "血液挤": [
+   "blood",
+   "squeeze"
+  ],
+  "血液挤压": [
+   "blood",
+   "squeeze"
+  ],
+  "行不": [
+   "fan-small",
+   "handheld-run-short"
+  ],
+  "行不足": [
+   "fan-small",
+   "handheld-run-short"
+  ],
+  "行动物咕": [
+   "esm"
+  ],
+  "行摇": [
+   "bicycle-retro",
+   "cruiser-by-crawl-wobbly"
+  ],
+  "行摇摆": [
+   "bicycle-retro",
+   "cruiser-by-crawl-wobbly"
+  ],
+  "行李箱关": [
+   "car-vw",
+   "golf-trunk-close"
+  ],
+  "行李箱空": [
+   "car-golf-trunk-air-open"
+  ],
+  "行行进海": [
+   "esm"
+  ],
+  "行走": [
+   "walking",
+   "walk"
+  ],
+  "行车复": [
+   "bicycle-retro"
+  ],
+  "行车复古": [
+   "bicycle-retro"
+  ],
+  "行车齿": [
+   "mtn"
+  ],
+  "行车齿轮": [
+   "mtn"
+  ],
+  "行进海": [
+   "esm"
+  ],
+  "行进海滩": [
+   "esm"
+  ],
+  "街机": [
+   "arcade"
+  ],
+  "街道": [
+   "street"
+  ],
+  "表情强": [
+   "esm"
+  ],
+  "表情强盗": [
+   "esm"
+  ],
+  "表情抢": [
+   "esm"
+  ],
+  "表情抢劫": [
+   "esm"
+  ],
+  "表情抢匪": [
+   "esm"
+  ],
+  "袋子拉": [
+   "bag",
+   "zip"
+  ],
+  "袋子拉链": [
+   "bag",
+   "zip"
+  ],
+  "袋捡拾器": [
+   "sack",
+   "pickup"
+  ],
+  "被冰": [
+   "snow-slide-by-icy",
+   "scrape-smooth"
+  ],
+  "被冰刮": [
+   "snow-slide-by-icy",
+   "scrape-smooth"
+  ],
+  "被冰刮得": [
+   "snow-slide-by-icy",
+   "scrape-smooth"
+  ],
+  "裂碎": [
+   "ice-crunch-crack-splinter"
+  ],
+  "裂碎片": [
+   "ice-crunch-crack-splinter"
+  ],
+  "装子": [
+   "wav-load",
+   "bullet"
+  ],
+  "装子弹": [
+   "wav-load",
+   "bullet"
+  ],
+  "装破": [
+   "package",
+   "break"
+  ],
+  "装破损": [
+   "package",
+   "break"
+  ],
+  "裤呜": [
+   "dog-german"
+  ],
+  "裤呜呜": [
+   "dog-german"
+  ],
+  "裤呜呜声": [
+   "dog-german"
+  ],
+  "裤子": [
+   "dog-german"
+  ],
+  "裤走": [
+   "feet-walk-by-snowpants"
+  ],
+  "裤走路": [
+   "feet-walk-by-snowpants"
+  ],
+  "西哥": [
+   "water-laps-ocean-mexico"
+  ],
+  "西塞": [
+   "stuff",
+   "trash"
+  ],
+  "西塞进": [
+   "stuff",
+   "trash"
+  ],
+  "西塞进垃": [
+   "stuff",
+   "trash"
+  ],
+  "西赢": [
+   "spacey",
+   "win"
+  ],
+  "西赢了": [
+   "spacey",
+   "win"
+  ],
+  "觉旋": [
+   "esm"
+  ],
+  "觉旋律": [
+   "esm"
+  ],
+  "觉旋律毒": [
+   "esm"
+  ],
+  "角警": [
+   "esm"
+  ],
+  "解锁属": [
+   "esm"
+  ],
+  "解锁属性": [
+   "esm"
+  ],
+  "警报旋": [
+   "esm"
+  ],
+  "警报旋律": [
+   "esm"
+  ],
+  "警报管": [
+   "esm"
+  ],
+  "警报管弦": [
+   "esm"
+  ],
+  "警报负": [
+   "esm"
+  ],
+  "警报负面": [
+   "esm"
+  ],
+  "警报身": [
+   "esm"
+  ],
+  "警报身份": [
+   "esm"
+  ],
+  "警觉旋": [
+   "esm"
+  ],
+  "警觉旋律": [
+   "esm"
+  ],
+  "计数器滴": [
+   "data-beep-counter",
+   "tick"
+  ],
+  "计算机计": [
+   "computer"
+  ],
+  "让她": [
+   "esm"
+  ],
+  "让我的": [
+   "esm"
+  ],
+  "记写": [
+   "marker",
+   "write"
+  ],
+  "记刷": [
+   "marker",
+   "swipe"
+  ],
+  "记号": [
+   "marker"
+  ],
+  "记号笔": [
+   "marker"
+  ],
+  "记号笔刷": [
+   "marker",
+   "swipe"
+  ],
+  "记号笔轻": [
+   "marker",
+   "swipe"
+  ],
+  "记器": [
+   "marker",
+   "swipe"
+  ],
+  "记器滑": [
+   "marker",
+   "swipe"
+  ],
+  "记器滑动": [
+   "marker",
+   "swipe"
+  ],
+  "记器轻": [
+   "marker",
+   "swipe"
+  ],
+  "记器轻扫": [
+   "marker",
+   "swipe"
+  ],
+  "记得": [
+   "remember"
+  ],
+  "论过": [
+   "cybernetic",
+   "overload"
+  ],
+  "论过载": [
+   "cybernetic",
+   "overload"
+  ],
+  "话即": [
+   "esm"
+  ],
+  "话即将": [
+   "esm"
+  ],
+  "话告别": [
+   "esm"
+  ],
+  "话嘿": [
+   "esm"
+  ],
+  "话好吧": [
+   "esm"
+  ],
+  "话生": [
+   "esm"
+  ],
+  "话生物": [
+   "esm"
+  ],
+  "诞生": [
+   "birth"
+  ],
+  "该死的压": [
+   "wav-bloody",
+   "squish"
+  ],
+  "说出": [
+   "esm"
+  ],
+  "说出的": [
+   "esm"
+  ],
+  "说出的话": [
+   "esm"
+  ],
+  "说的话": [
+   "esm"
+  ],
+  "说话": [
+   "talking",
+   "speech",
+   "voice"
+  ],
+  "调黑": [
+   "esm"
+  ],
+  "调黑暗": [
+   "esm"
+  ],
+  "谷仓滚动": [
+   "door-barn-rolling-metal"
+  ],
+  "谷仓滚木": [
+   "door-barn-rolling-wood"
+  ],
+  "贝尔通": [
+   "notification"
+  ],
+  "贝尔通知": [
+   "notification"
+  ],
+  "贝斯": [
+   "bass"
+  ],
+  "负片选": [
+   "select"
+  ],
+  "负片选择": [
+   "select"
+  ],
+  "负面失": [
+   "esm"
+  ],
+  "负面失败": [
+   "esm"
+  ],
+  "货币收": [
+   "esm",
+   "oneshot"
+  ],
+  "货币收集": [
+   "esm",
+   "oneshot"
+  ],
+  "贼一": [
+   "esm"
+  ],
+  "贼一枪": [
+   "esm"
+  ],
+  "贼一枪人": [
+   "esm"
+  ],
+  "赛中突": [
+   "match-strike-flare",
+   "up"
+  ],
+  "赛中突然": [
+   "match-strike-flare",
+   "up"
+  ],
+  "赛慢": [
+   "fan-japanese-open-slow-smooth"
+  ],
+  "赛慢滑": [
+   "fan-japanese-open-slow-smooth"
+  ],
+  "赛结束了": [
+   "over"
+  ],
+  "赢得比": [
+   "win"
+  ],
+  "赢得比赛": [
+   "win"
+  ],
+  "超自": [
+   "esm"
+  ],
+  "超自然": [
+   "esm"
+  ],
+  "超自然神": [
+   "esm"
+  ],
+  "越过": [
+   "over"
+  ],
+  "足迹小": [
+   "esm"
+  ],
+  "足迹小组": [
+   "esm"
+  ],
+  "足迹猎": [
+   "esm",
+   "oneshot"
+  ],
+  "足迹猎人": [
+   "esm",
+   "oneshot"
+  ],
+  "跌落碰": [
+   "skateboard-drop-crash-bounce"
+  ],
+  "跌落碰撞": [
+   "skateboard-drop-crash-bounce"
+  ],
+  "路交": [
+   "traffic-dt-spadina-far"
+  ],
+  "路交通": [
+   "traffic-dt-spadina-far"
+  ],
+  "路器": [
+   "breakerbox",
+   "rise"
+  ],
+  "路器箱": [
+   "breakerbox",
+   "rise"
+  ],
+  "路器箱上": [
+   "breakerbox",
+   "rise"
+  ],
+  "跳舞": [
+   "dance",
+   "dancing"
+  ],
+  "跳轮": [
+   "skateboard-jump-wheel",
+   "spin-land"
+  ],
+  "跳轮旋": [
+   "skateboard-jump-wheel",
+   "spin-land"
+  ],
+  "跳轮旋转": [
+   "skateboard-jump-wheel",
+   "spin-land"
+  ],
+  "踏板粗": [
+   "mtn",
+   "bike-gears-pedal-rough"
+  ],
+  "踏板粗糙": [
+   "mtn",
+   "bike-gears-pedal-rough"
+  ],
+  "身份": [
+   "esm"
+  ],
+  "身后": [
+   "behind"
+  ],
+  "身旁": [
+   "beside"
+  ],
+  "躬并": [
+   "wav-bow",
+   "release"
+  ],
+  "躬并释": [
+   "wav-bow",
+   "release"
+  ],
+  "躬并释放": [
+   "wav-bow",
+   "release"
+  ],
+  "车内": [
+   "water-spray-int"
+  ],
+  "车内喷": [
+   "water-spray-int"
+  ],
+  "车内喷水": [
+   "water-spray-int"
+  ],
+  "车内由": [
+   "water-spray-int"
+  ],
+  "车内由软": [
+   "water-spray-int",
+   "car-by-soft-long"
+  ],
+  "车内软": [
+   "water-spray-int",
+   "car-by-soft-slow"
+  ],
+  "车内软慢": [
+   "water-spray-int",
+   "car-by-soft-slow"
+  ],
+  "车制": [
+   "car-golf-parking",
+   "brake"
+  ],
+  "车制动": [
+   "car-golf-parking",
+   "brake"
+  ],
+  "车制动器": [
+   "car-golf-parking",
+   "brake"
+  ],
+  "车加": [
+   "car",
+   "acceleration"
+  ],
+  "车加速": [
+   "car",
+   "acceleration"
+  ],
+  "车复": [
+   "bicycle-retro"
+  ],
+  "车复古": [
+   "bicycle-retro"
+  ],
+  "车复古巡": [
+   "bicycle-retro"
+  ],
+  "车大": [
+   "car-vw"
+  ],
+  "车大众": [
+   "car-vw"
+  ],
+  "车大众高": [
+   "car-vw"
+  ],
+  "车库门手": [
+   "door-garage-glovers-op",
+   "door-garage-glovers-cl"
+  ],
+  "车引擎盖": [
+   "water-spray-int"
+  ],
+  "车怠": [
+   "car",
+   "idle"
+  ],
+  "车怠速": [
+   "car",
+   "idle"
+  ],
+  "车烤": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "车烤架": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "车烤架快": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "车窗": [
+   "med"
+  ],
+  "车窗滑": [
+   "med"
+  ],
+  "车窗滑动": [
+   "med"
+  ],
+  "车轮快": [
+   "wheels-marshall"
+  ],
+  "车轮快速": [
+   "wheels-marshall"
+  ],
+  "车轮旋": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "车轮旋转": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "车轮缓": [
+   "wheels-marshall"
+  ],
+  "车轮缓慢": [
+   "wheels-marshall"
+  ],
+  "车长": [
+   "servo-moving",
+   "truck-long"
+  ],
+  "车齿": [
+   "mtn"
+  ],
+  "车齿轮": [
+   "mtn"
+  ],
+  "车齿轮踏": [
+   "mtn"
+  ],
+  "转滚": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "转滚珠": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "转滚珠轴": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "转滚轴": [
+   "wheel-spin-rollerblade-gritty"
+  ],
+  "转滚轴叶": [
+   "wheel-spin-rollerblade-gritty"
+  ],
+  "转速短": [
+   "drill-handheld-revs-short"
+  ],
+  "轮准": [
+   "gear",
+   "prep"
+  ],
+  "轮准备": [
+   "gear",
+   "prep"
+  ],
+  "轮快": [
+   "wheels-marshall"
+  ],
+  "轮快速": [
+   "wheels-marshall"
+  ],
+  "轮快速滚": [
+   "wheels-marshall"
+  ],
+  "轮旋转滚": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "轮缓": [
+   "wheels-marshall"
+  ],
+  "轮缓慢": [
+   "wheels-marshall"
+  ],
+  "轮缓慢滚": [
+   "wheels-marshall"
+  ],
+  "轮踏": [
+   "mtn"
+  ],
+  "轮踏板": [
+   "mtn"
+  ],
+  "轮踏板粗": [
+   "mtn",
+   "bike-gears-pedal-rough"
+  ],
+  "软慢": [
+   "water-spray-int",
+   "car-by-soft-slow"
+  ],
+  "软按": [
+   "soft",
+   "button"
+  ],
+  "软按钮": [
+   "soft",
+   "button"
+  ],
+  "软管喷": [
+   "water-spray-garden"
+  ],
+  "软管喷雾": [
+   "water-spray-garden",
+   "hose-mist"
+  ],
+  "软管锥": [
+   "water-spray-garden",
+   "hose-cone"
+  ],
+  "软雨环": [
+   "loop"
+  ],
+  "软雨环路": [
+   "loop"
+  ],
+  "软龙": [
+   "water-spray-int",
+   "car-by-soft-long"
+  ],
+  "轴叶": [
+   "wheel-spin-rollerblade-gritty"
+  ],
+  "轴叶片": [
+   "wheel-spin-rollerblade-gritty"
+  ],
+  "轴承": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "轴承磨": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "轴承磨粒": [
+   "wheel-spin-ballbearing-grit"
+  ],
+  "轻巧的科": [
+   "esm",
+   "oneshot"
+  ],
+  "轻巧科": [
+   "esm",
+   "oneshot"
+  ],
+  "轻巧科幻": [
+   "esm",
+   "oneshot"
+  ],
+  "轻快的嗖": [
+   "airy",
+   "whoosh"
+  ],
+  "轻扫": [
+   "swipe",
+   "marker"
+  ],
+  "轻松的通": [
+   "lighthearted",
+   "notification"
+  ],
+  "轻柔": [
+   "gentle"
+  ],
+  "轻盈": [
+   "light"
+  ],
+  "载玻": [
+   "slide",
+   "ceramic"
+  ],
+  "载玻片": [
+   "slide",
+   "ceramic"
+  ],
+  "辉煌": [
+   "glorious"
+  ],
+  "输入": [
+   "type",
+   "writing"
+  ],
+  "迅速": [
+   "quick"
+  ],
+  "过冰": [
+   "snow-slide-by-icy"
+  ],
+  "过渡杂": [
+   "esm"
+  ],
+  "过渡杂项": [
+   "esm"
+  ],
+  "过渡深": [
+   "esm",
+   "oneshot"
+  ],
+  "过渡深短": [
+   "esm",
+   "oneshot"
+  ],
+  "过载": [
+   "overload"
+  ],
+  "运动": [
+   "motion"
+  ],
+  "运行不": [
+   "fan-small",
+   "handheld-run-short"
+  ],
+  "运行不足": [
+   "fan-small",
+   "handheld-run-short"
+  ],
+  "这个男性": [
+   "esm"
+  ],
+  "这些": [
+   "these"
+  ],
+  "这里": [
+   "here"
+  ],
+  "进度条快": [
+   "data-scroll-progress"
+  ],
+  "进海": [
+   "esm"
+  ],
+  "进海滩": [
+   "esm"
+  ],
+  "远医": [
+   "lift-physio-far-med"
+  ],
+  "远医学": [
+   "lift-physio-far-med"
+  ],
+  "远方": [
+   "far"
+  ],
+  "远的距": [
+   "esm",
+   "oneshot"
+  ],
+  "远的距离": [
+   "esm",
+   "oneshot"
+  ],
+  "远离": [
+   "away"
+  ],
+  "远程力": [
+   "esm",
+   "oneshot"
+  ],
+  "远程力场": [
+   "esm",
+   "oneshot"
+  ],
+  "远程机": [
+   "esm",
+   "oneshot"
+  ],
+  "远程机器": [
+   "esm",
+   "oneshot"
+  ],
+  "远程电": [
+   "esm",
+   "oneshot"
+  ],
+  "远程电冲": [
+   "esm",
+   "oneshot"
+  ],
+  "远程等": [
+   "esm",
+   "oneshot"
+  ],
+  "远程等离": [
+   "esm",
+   "oneshot"
+  ],
+  "远程距": [
+   "esm",
+   "oneshot"
+  ],
+  "远程距离": [
+   "esm",
+   "oneshot"
+  ],
+  "迟呼": [
+   "delayed",
+   "whoosh"
+  ],
+  "迟呼呼": [
+   "delayed",
+   "whoosh"
+  ],
+  "迪斯科": [
+   "disco"
+  ],
+  "迪纳": [
+   "traffic-dt-spadina-far"
+  ],
+  "迷失": [
+   "lost"
+  ],
+  "迷幻舞曲": [
+   "trance"
+  ],
+  "迹小": [
+   "esm"
+  ],
+  "迹小组": [
+   "esm"
+  ],
+  "迹小组小": [
+   "esm"
+  ],
+  "迹猎": [
+   "esm",
+   "oneshot"
+  ],
+  "迹猎人": [
+   "esm",
+   "oneshot"
+  ],
+  "迹猎人外": [
+   "esm",
+   "oneshot"
+  ],
+  "追逐": [
+   "chase"
+  ],
+  "逃脱": [
+   "escape"
+  ],
+  "逆怪物痛": [
+   "esm"
+  ],
+  "选择": [
+   "choice"
+  ],
+  "选择商": [
+   "esm"
+  ],
+  "选择商业": [
+   "esm"
+  ],
+  "选择堡": [
+   "esm"
+  ],
+  "选择堡垒": [
+   "esm"
+  ],
+  "选择机": [
+   "select",
+   "robot"
+  ],
+  "选择机器": [
+   "select",
+   "robot"
+  ],
+  "选项卡选": [
+   "select"
+  ],
+  "通一": [
+   "plop"
+  ],
+  "通一声": [
+   "plop"
+  ],
+  "通湿雪": [
+   "traffic-wet-snow-city"
+  ],
+  "通湿雪城": [
+   "traffic-wet-snow-city"
+  ],
+  "通话": [
+   "end"
+  ],
+  "速啁": [
+   "data-scroll-progress"
+  ],
+  "速啁啾": [
+   "data-scroll-progress"
+  ],
+  "速喷": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "速喷水": [
+   "water-spray-int",
+   "car-grill-fast"
+  ],
+  "速平": [
+   "fire-torch-whoosh-smooth-fast"
+  ],
+  "速平稳": [
+   "fire-torch-whoosh-smooth-fast"
+  ],
+  "速度": [
+   "tempo"
+  ],
+  "速滚": [
+   "wheels-marshall"
+  ],
+  "速滚动": [
+   "wheels-marshall"
+  ],
+  "速短路": [
+   "fire-torch-whoosh-fast-short"
+  ],
+  "道呼": [
+   "karate",
+   "whoosh"
+  ],
+  "遗忘": [
+   "forgotten"
+  ],
+  "遗憾": [
+   "regret"
+  ],
+  "遥远的距": [
+   "esm",
+   "oneshot"
+  ],
+  "遮光": [
+   "toilet-seat-glovers-up"
+  ],
+  "那个男人": [
+   "emote"
+  ],
+  "那个男性": [
+   "esm"
+  ],
+  "那时": [
+   "then"
+  ],
+  "那里": [
+   "there"
+  ],
+  "部件拾": [
+   "esm",
+   "oneshot"
+  ],
+  "部件拾取": [
+   "esm",
+   "oneshot"
+  ],
+  "部喷": [
+   "water-spray-int"
+  ],
+  "部喷水": [
+   "water-spray-int"
+  ],
+  "部落生": [
+   "esm"
+  ],
+  "部落生物": [
+   "esm"
+  ],
+  "配乐": [
+   "score"
+  ],
+  "醒来": [
+   "wake"
+  ],
+  "采样": [
+   "sample"
+  ],
+  "释放铁": [
+   "steam"
+  ],
+  "释放铁吹": [
+   "steam",
+   "release-iron-puff"
+  ],
+  "释放铁呼": [
+   "steam"
+  ],
+  "释放铁屑": [
+   "steam"
+  ],
+  "释放铁槽": [
+   "steam",
+   "release-iron-chuff-doppler"
+  ],
+  "里男性": [
+   "esm"
+  ],
+  "里男性表": [
+   "esm"
+  ],
+  "重理疗师": [
+   "lift-physio-far-long",
+   "lift-physio-far-short"
+  ],
+  "重的呼": [
+   "heavy"
+  ],
+  "量达": [
+   "hit"
+  ],
+  "量达到": [
+   "hit"
+  ],
+  "金属": [
+   "metal"
+  ],
+  "金属关": [
+   "door-dryer-metal-close"
+  ],
+  "金属关闭": [
+   "door-dryer-metal-close"
+  ],
+  "金属滑块": [
+   "metal",
+   "slide"
+  ],
+  "金属滑板": [
+   "metal",
+   "slide"
+  ],
+  "金属爆": [
+   "metal",
+   "explosion"
+  ],
+  "金属爆炸": [
+   "metal",
+   "explosion"
+  ],
+  "金属轮": [
+   "wheels-food",
+   "cart-metal-by"
+  ],
+  "金色": [
+   "golden"
+  ],
+  "针出": [
+   "bong-water-pin"
+  ],
+  "针出吸": [
+   "bong-water-pin"
+  ],
+  "针出吸入": [
+   "bong-water-pin"
+  ],
+  "钟声": [
+   "bells"
+  ],
+  "钟序": [
+   "bell",
+   "sequence"
+  ],
+  "钟序列": [
+   "bell",
+   "sequence"
+  ],
+  "钢琴": [
+   "piano"
+  ],
+  "钮金": [
+   "sml",
+   "button-metal-sml-loose-push"
+  ],
+  "钮金属": [
+   "sml",
+   "button-metal-sml-loose-push"
+  ],
+  "钳动": [
+   "tool-slipjoint"
+  ],
+  "钳动作": [
+   "tool-slipjoint"
+  ],
+  "钻头转": [
+   "drill-mech-no",
+   "bit-revs"
+  ],
+  "钻头转速": [
+   "drill-mech-no",
+   "bit-revs"
+  ],
+  "钻头长": [
+   "drill-mech-no",
+   "bit-long"
+  ],
+  "钻孔机械": [
+   "drill-mech-no",
+   "bit-long"
+  ],
+  "钻机": [
+   "drill-mech-no",
+   "bit-revs"
+  ],
+  "钻机机": [
+   "drill-mech-no",
+   "bit-revs"
+  ],
+  "钻机机械": [
+   "drill-mech-no",
+   "bit-revs"
+  ],
+  "铁吹": [
+   "steam",
+   "release-iron-puff"
+  ],
+  "铁吹气": [
+   "steam",
+   "release-iron-puff"
+  ],
+  "铁呼": [
+   "steam"
+  ],
+  "铁呼吸": [
+   "steam"
+  ],
+  "铁屑": [
+   "steam"
+  ],
+  "铁屑发": [
+   "steam"
+  ],
+  "铁屑发出": [
+   "steam"
+  ],
+  "铁屑硬": [
+   "steam",
+   "release-iron-chuff-hard"
+  ],
+  "铁板电": [
+   "sizzle-iron-electrical",
+   "zap"
+  ],
+  "铁板电震": [
+   "sizzle-iron-electrical",
+   "zap"
+  ],
+  "铁槽": [
+   "steam",
+   "release-iron-chuff-doppler"
+  ],
+  "铁水": [
+   "sizzle-iron-burning"
+  ],
+  "铁电": [
+   "sizzle-iron-electrical",
+   "zap"
+  ],
+  "铅枪": [
+   "pb"
+  ],
+  "铅枪天": [
+   "gun-angel-empty-dbl"
+  ],
+  "铅枪天使": [
+   "gun-angel-empty-dbl"
+  ],
+  "铅枪矩": [
+   "pb"
+  ],
+  "铅枪矩阵": [
+   "pb"
+  ],
+  "铅笔": [
+   "pencil"
+  ],
+  "铅笔写": [
+   "pencil",
+   "writing"
+  ],
+  "铅笔写作": [
+   "pencil",
+   "writing"
+  ],
+  "铅笔写字": [
+   "pencil",
+   "writing"
+  ],
+  "铲雪": [
+   "snow-scrape-shovel-by-gritty"
+  ],
+  "链发": [
+   "lift-chains-rattle-short"
+  ],
+  "链发出": [
+   "lift-chains-rattle-short"
+  ],
+  "链发出嘎": [
+   "lift-chains-rattle-short"
+  ],
+  "链吱": [
+   "mvs"
+  ],
+  "链吱吱": [
+   "mvs"
+  ],
+  "链吱吱声": [
+   "mvs"
+  ],
+  "链短": [
+   "zipper-pants-short"
+  ],
+  "链短裤": [
+   "zipper-pants-short"
+  ],
+  "锁属": [
+   "esm"
+  ],
+  "锁属性": [
+   "esm"
+  ],
+  "锄草": [
+   "weedwacker-cord-retract"
+  ],
+  "锄草机": [
+   "weedwacker-cord-retract"
+  ],
+  "锄草机绳": [
+   "weedwacker-cord-retract"
+  ],
+  "锋利刺": [
+   "esm",
+   "oneshot"
+  ],
+  "锋利刺耳": [
+   "esm",
+   "oneshot"
+  ],
+  "锐的粘": [
+   "esm",
+   "oneshot"
+  ],
+  "锐的粘糊": [
+   "esm",
+   "oneshot"
+  ],
+  "锡纸": [
+   "tinfoil"
+  ],
+  "锤砧": [
+   "hammer",
+   "anvil"
+  ],
+  "键动": [
+   "key",
+   "movement"
+  ],
+  "键动作": [
+   "key",
+   "movement"
+  ],
+  "键甜": [
+   "key",
+   "sweetner"
+  ],
+  "键甜味": [
+   "key",
+   "sweetner"
+  ],
+  "键甜味剂": [
+   "key",
+   "sweetner"
+  ],
+  "锯切": [
+   "hand",
+   "saw-cutting"
+  ],
+  "锯切割": [
+   "hand",
+   "saw-cutting"
+  ],
+  "长滚": [
+   "door-barn-rolling-long"
+  ],
+  "长笛": [
+   "flute"
+  ],
+  "长裤": [
+   "dog-german"
+  ],
+  "长裤呜": [
+   "dog-german"
+  ],
+  "长裤呜呜": [
+   "dog-german"
+  ],
+  "门仓滚长": [
+   "door-barn-rolling-long"
+  ],
+  "门保": [
+   "esm",
+   "oneshot"
+  ],
+  "门保险": [
+   "esm",
+   "oneshot"
+  ],
+  "门保险库": [
+   "esm",
+   "oneshot"
+  ],
+  "门关严": [
+   "fridge-door-close-hard"
+  ],
+  "门关闭灯": [
+   "fridge-door-close-light"
+  ],
+  "门平面": [
+   "cls",
+   "door-plane-overhead-cls"
+  ],
+  "门平面上": [
+   "cls",
+   "door-plane-overhead-cls"
+  ],
+  "门开启灯": [
+   "fridge-door-open-light"
+  ],
+  "门开锁": [
+   "unlock"
+  ],
+  "门手": [
+   "door-garage-glovers-op",
+   "door-garage-glovers-cl"
+  ],
+  "门手套": [
+   "door-garage-glovers-op",
+   "door-garage-glovers-cl"
+  ],
+  "门手套作": [
+   "door-garage-glovers-op"
+  ],
+  "门拱": [
+   "esm",
+   "oneshot"
+  ],
+  "门拱顶": [
+   "esm",
+   "oneshot"
+  ],
+  "门拱顶关": [
+   "esm",
+   "oneshot"
+  ],
+  "门拱顶打": [
+   "esm",
+   "oneshot"
+  ],
+  "门木办": [
+   "o-c"
+  ],
+  "门木办公": [
+   "o-c"
+  ],
+  "门震": [
+   "fridge-door-shakes-rattles"
+  ],
+  "门震动": [
+   "fridge-door-shakes-rattles"
+  ],
+  "门震动嘎": [
+   "fridge-door-shakes-rattles"
+  ],
+  "闪烁": [
+   "twinkle"
+  ],
+  "闪电战": [
+   "checkpoint",
+   "blitz"
+  ],
+  "闪耀": [
+   "shining",
+   "shine",
+   "sparkle"
+  ],
+  "闭塑": [
+   "switch-plastic-bubble"
+  ],
+  "闭塑料": [
+   "switch-plastic-bubble"
+  ],
+  "闭塑料泡": [
+   "switch-plastic-bubble"
+  ],
+  "闭慢": [
+   "fan-japanese-close-slow-soft"
+  ],
+  "闭慢软": [
+   "fan-japanese-close-slow-soft"
+  ],
+  "闭灯": [
+   "fridge-door-close-light"
+  ],
+  "闭砰": [
+   "door-wood-worn-creaky-close-slam"
+  ],
+  "闭砰的": [
+   "door-wood-worn-creaky-close-slam"
+  ],
+  "闭砰的一": [
+   "door-wood-worn-creaky-close-slam"
+  ],
+  "闭颠": [
+   "fan-japanese-low-close-bumpy"
+  ],
+  "闭颠簸": [
+   "fan-japanese-low-close-bumpy"
+  ],
+  "闸关": [
+   "esm",
+   "oneshot"
+  ],
+  "闸关闭": [
+   "esm",
+   "oneshot"
+  ],
+  "闸开": [
+   "esm",
+   "oneshot"
+  ],
+  "闸开启": [
+   "esm",
+   "oneshot"
+  ],
+  "闻起来": [
+   "smells"
+  ],
+  "阳风": [
+   "solar"
+  ],
+  "阴沉": [
+   "dreary"
+  ],
+  "阴郁": [
+   "gloomy"
+  ],
+  "阵球": [
+   "pb",
+   "gun-matrix-balls-single"
+  ],
+  "阵球单": [
+   "pb",
+   "gun-matrix-balls-single"
+  ],
+  "阵空": [
+   "pb"
+  ],
+  "阵空单": [
+   "pb",
+   "gun-matrix-empty-single"
+  ],
+  "阵空爆": [
+   "pb",
+   "gun-matrix-empty-burst"
+  ],
+  "陀嘎": [
+   "vedgitation",
+   "crunch"
+  ],
+  "陀嘎吱": [
+   "vedgitation",
+   "crunch"
+  ],
+  "陀嘎吱作": [
+   "vedgitation",
+   "crunch"
+  ],
+  "陀撕": [
+   "vedgitation",
+   "rip"
+  ],
+  "陀撕裂": [
+   "vedgitation",
+   "rip"
+  ],
+  "陀皮": [
+   "vedgitation",
+   "peel"
+  ],
+  "陀运": [
+   "movement",
+   "vedgitation"
+  ],
+  "陀运动": [
+   "movement",
+   "vedgitation"
+  ],
+  "附近": [
+   "near"
+  ],
+  "陆男": [
+   "esm"
+  ],
+  "陆男性": [
+   "esm"
+  ],
+  "陆男性干": [
+   "esm"
+  ],
+  "降理": [
+   "ecu"
+  ],
+  "降理疗": [
+   "ecu"
+  ],
+  "除尘": [
+   "dustbuster-on-off-short"
+  ],
+  "除尘器": [
+   "dustbuster-on-off-short"
+  ],
+  "除尘器开": [
+   "dustbuster-on-off-short"
+  ],
+  "险境": [
+   "peril"
+  ],
+  "陶瓷盖": [
+   "ceramic",
+   "lid"
+  ],
+  "陶瓷载": [
+   "ceramic",
+   "slide"
+  ],
+  "陶瓷载玻": [
+   "ceramic",
+   "slide"
+  ],
+  "障科幻冲": [
+   "esm",
+   "oneshot"
+  ],
+  "障科幻未": [
+   "esm",
+   "oneshot"
+  ],
+  "障科幻机": [
+   "esm",
+   "oneshot"
+  ],
+  "障远": [
+   "esm",
+   "oneshot"
+  ],
+  "障远程": [
+   "esm",
+   "oneshot"
+  ],
+  "障远程距": [
+   "esm",
+   "oneshot"
+  ],
+  "障遥": [
+   "esm",
+   "oneshot"
+  ],
+  "障遥远": [
+   "esm",
+   "oneshot"
+  ],
+  "障遥远的": [
+   "esm",
+   "oneshot"
+  ],
+  "难以置": [
+   "unbelievable",
+   "notification"
+  ],
+  "难以置信": [
+   "unbelievable",
+   "notification"
+  ],
+  "雄男": [
+   "esm"
+  ],
+  "雄男性": [
+   "esm"
+  ],
+  "雄男性表": [
+   "esm"
+  ],
+  "雨": [
+   "rain"
+  ],
+  "雨伞": [
+   "swoosh",
+   "umbrella"
+  ],
+  "雨声": [
+   "rain"
+  ],
+  "雪冲击刺": [
+   "snow-impact-stab-gritty"
+  ],
+  "雪冲击砂": [
+   "snow-impact-gritty-icy",
+   "scrape"
+  ],
+  "雪地裤走": [
+   "feet-walk-by-snowpants"
+  ],
+  "雪城": [
+   "traffic-wet-snow-city"
+  ],
+  "雪尘": [
+   "snow"
+  ],
+  "雪尘扫": [
+   "snow",
+   "dust-sweep-fast"
+  ],
+  "雪尘扫得": [
+   "snow",
+   "dust-sweep-fast"
+  ],
+  "雪屑": [
+   "snow",
+   "debris"
+  ],
+  "雪崩上": [
+   "avalanche",
+   "rise"
+  ],
+  "雪崩上升": [
+   "avalanche",
+   "rise"
+  ],
+  "雪滑落": [
+   "snow-slide-by-icy"
+  ],
+  "雪滑过": [
+   "snow-slide-by-icy"
+  ],
+  "雪滑过冰": [
+   "snow-slide-by-icy"
+  ],
+  "雪被": [
+   "snow-slide-by-icy",
+   "scrape-smooth"
+  ],
+  "雪被冰": [
+   "snow-slide-by-icy",
+   "scrape-smooth"
+  ],
+  "雪被冰刮": [
+   "snow-slide-by-icy",
+   "scrape-smooth"
+  ],
+  "雷暴": [
+   "thunderstorm"
+  ],
+  "雷暴圈": [
+   "thunderstorm",
+   "loop"
+  ],
+  "雷梅": [
+   "dremel",
+   "grinder"
+  ],
+  "雷梅尔": [
+   "dremel",
+   "grinder"
+  ],
+  "雷梅尔研": [
+   "dremel",
+   "grinder"
+  ],
+  "雷梅尔磨": [
+   "dremel",
+   "grinder"
+  ],
+  "雷鬼": [
+   "ragga",
+   "reggae"
+  ],
+  "雾瓶": [
+   "bottle"
+  ],
+  "雾车": [
+   "water-spray-int"
+  ],
+  "雾车内": [
+   "water-spray-int"
+  ],
+  "雾车内由": [
+   "water-spray-int"
+  ],
+  "雾车内软": [
+   "water-spray-int",
+   "car-by-soft-slow"
+  ],
+  "震动嘎": [
+   "fridge-door-shakes-rattles"
+  ],
+  "震动嘎嘎": [
+   "fridge-door-shakes-rattles"
+  ],
+  "霍佩": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "霍佩什": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "霍佩什之": [
+   "sword-khopesh-hits-scrapes-seq"
+  ],
+  "青蛙": [
+   "frog"
+  ],
+  "静态上": [
+   "static",
+   "rise"
+  ],
+  "静态上升": [
+   "static",
+   "rise"
+  ],
+  "静默": [
+   "silence"
+  ],
+  "非常": [
+   "very"
+  ],
+  "非洲": [
+   "africa"
+  ],
+  "面上方": [
+   "cls",
+   "door-plane-overhead-cls"
+  ],
+  "面上方打": [
+   "door-plane-overhead-open"
+  ],
+  "面包机把": [
+   "toaster-handle"
+  ],
+  "面包机蜂": [
+   "toaster-buzzer-short-handle"
+  ],
+  "面失": [
+   "esm"
+  ],
+  "面失败": [
+   "esm"
+  ],
+  "鞠躬并": [
+   "wav-bow",
+   "release"
+  ],
+  "鞠躬并释": [
+   "wav-bow",
+   "release"
+  ],
+  "音乐": [
+   "music"
+  ],
+  "音口语": [
+   "esm"
+  ],
+  "音外": [
+   "esm",
+   "oneshot"
+  ],
+  "音外星": [
+   "esm",
+   "oneshot"
+  ],
+  "音外星人": [
+   "esm",
+   "oneshot"
+  ],
+  "音模拟怪": [
+   "esm"
+  ],
+  "音混合": [
+   "esm"
+  ],
+  "音疼痛伤": [
+   "esm"
+  ],
+  "音符": [
+   "note",
+   "notes"
+  ],
+  "音说": [
+   "esm"
+  ],
+  "音说出": [
+   "esm"
+  ],
+  "音说出的": [
+   "esm"
+  ],
+  "音说的": [
+   "esm"
+  ],
+  "音说的话": [
+   "esm"
+  ],
+  "音说话": [
+   "esm"
+  ],
+  "音调": [
+   "tone"
+  ],
+  "音调黑": [
+   "esm"
+  ],
+  "音调黑暗": [
+   "esm"
+  ],
+  "音黑": [
+   "esm"
+  ],
+  "音黑暗": [
+   "esm"
+  ],
+  "音黑暗魔": [
+   "esm"
+  ],
+  "顶关": [
+   "esm",
+   "oneshot"
+  ],
+  "顶关闭": [
+   "esm",
+   "oneshot"
+  ],
+  "顶打": [
+   "esm",
+   "oneshot"
+  ],
+  "顶打开": [
+   "esm",
+   "oneshot"
+  ],
+  "项卡选": [
+   "select"
+  ],
+  "项卡选择": [
+   "select"
+  ],
+  "项可": [
+   "esm"
+  ],
+  "项可怕": [
+   "esm"
+  ],
+  "项可怕的": [
+   "esm"
+  ],
+  "项各": [
+   "esm"
+  ],
+  "项各种": [
+   "esm"
+  ],
+  "顺滑": [
+   "smooth"
+  ],
+  "预告片": [
+   "trailer"
+  ],
+  "频颤": [
+   "fan-japanese-low-wave-flutter"
+  ],
+  "频颤振": [
+   "fan-japanese-low-wave-flutter"
+  ],
+  "颤抖玻": [
+   "esm"
+  ],
+  "颤抖玻璃": [
+   "esm"
+  ],
+  "风声": [
+   "wind"
+  ],
+  "风扇小手": [
+   "fan-small"
+  ],
+  "风暴": [
+   "storm"
+  ],
+  "风琴粉": [
+   "organ",
+   "crush"
+  ],
+  "风琴粉碎": [
+   "organ",
+   "crush"
+  ],
+  "风触": [
+   "touch"
+  ],
+  "风触摸": [
+   "touch"
+  ],
+  "风麦": [
+   "wind-mic",
+   "distortion-violent"
+  ],
+  "风麦克": [
+   "wind-mic",
+   "distortion-violent"
+  ],
+  "风麦克失": [
+   "wind-mic",
+   "distortion-violent"
+  ],
+  "飓风": [
+   "hurricane"
+  ],
+  "飘动的": [
+   "fluttering",
+   "fuel"
+  ],
+  "飘动的燃": [
+   "fluttering",
+   "fuel"
+  ],
+  "飘扬": [
+   "flag-flapping-small"
+  ],
+  "飘扬旗": [
+   "flag-flapping-small"
+  ],
+  "飘扬旗帜": [
+   "flag-flapping-small"
+  ],
+  "飞快": [
+   "sword-schwing-fast-thin"
+  ],
+  "飞快瘦": [
+   "sword-schwing-fast-thin"
+  ],
+  "飞机": [
+   "plane"
+  ],
+  "飞机滑": [
+   "nylon-airplane",
+   "slide"
+  ],
+  "飞机滑梯": [
+   "nylon-airplane",
+   "slide"
+  ],
+  "飞机驾": [
+   "beep-plane-cockpit"
+  ],
+  "飞机驾驶": [
+   "beep-plane-cockpit"
+  ],
+  "飞溅短": [
+   "mud-splats-short-singles"
+  ],
+  "飞溅短打": [
+   "mud-splats-short-singles"
+  ],
+  "飞翔": [
+   "flying",
+   "fly"
+  ],
+  "食物嘶": [
+   "food-sizzle-oil-french"
+  ],
+  "食物嘶嘶": [
+   "food-sizzle-oil-french"
+  ],
+  "食物车": [
+   "wheels-food"
+  ],
+  "饮料倒": [
+   "drink",
+   "pour"
+  ],
+  "马戏团": [
+   "circus"
+  ],
+  "马桶座圈": [
+   "toilet-seat-glovers-up"
+  ],
+  "马生": [
+   "esm"
+  ],
+  "马生物": [
+   "esm"
+  ],
+  "驱动": [
+   "drive"
+  ],
+  "驶舱": [
+   "beep-plane-cockpit"
+  ],
+  "驾驶": [
+   "driving"
+  ],
+  "驾驶舱": [
+   "beep-plane-cockpit"
+  ],
+  "骨压": [
+   "bone",
+   "pressure"
+  ],
+  "骨压力": [
+   "bone",
+   "pressure"
+  ],
+  "骨悚然各": [
+   "esm"
+  ],
+  "高尔夫停": [
+   "car-golf-parking",
+   "brake"
+  ],
+  "高尔夫快": [
+   "car-vw",
+   "golf-by-fast"
+  ],
+  "高昂": [
+   "high"
+  ],
+  "高科技点": [
+   "click"
+  ],
+  "高贵": [
+   "noble"
+  ],
+  "魔法": [
+   "magic"
+  ],
+  "魔王": [
+   "esm"
+  ],
+  "魔王呼": [
+   "esm"
+  ],
+  "魔王呼吸": [
+   "esm"
+  ],
+  "魔王哭": [
+   "esm"
+  ],
+  "魔王哭泣": [
+   "esm"
+  ],
+  "魔王大": [
+   "esm"
+  ],
+  "魔王大笑": [
+   "esm"
+  ],
+  "魔王对": [
+   "esm"
+  ],
+  "魔王对话": [
+   "esm"
+  ],
+  "魔王战": [
+   "esm"
+  ],
+  "魔王战斗": [
+   "esm"
+  ],
+  "魔王痛": [
+   "esm"
+  ],
+  "魔王痛苦": [
+   "esm"
+  ],
+  "魔王笑": [
+   "esm"
+  ],
+  "魔王跳": [
+   "esm"
+  ],
+  "魔王跳跃": [
+   "esm"
+  ],
+  "魔部": [
+   "esm"
+  ],
+  "魔部落": [
+   "esm"
+  ],
+  "魔部落生": [
+   "esm"
+  ],
+  "鲁比": [
+   "sword-ruby-schwing",
+   "sword-ruby-schwing-scrape"
+  ],
+  "鲁比施": [
+   "sword-ruby-schwing"
+  ],
+  "鲁比施温": [
+   "sword-ruby-schwing"
+  ],
+  "鲜血四": [
+   "blood"
+  ],
+  "鲜血四溅": [
+   "blood"
+  ],
+  "鲸鱼": [
+   "whale"
+  ],
+  "鳄鱼": [
+   "croc"
+  ],
+  "鸟儿": [
+   "birds"
+  ],
+  "鸟叫": [
+   "bird",
+   "birds"
+  ],
+  "鸟恐": [
+   "esm"
+  ],
+  "鸟恐龙": [
+   "esm"
+  ],
+  "鸟恐龙巫": [
+   "esm"
+  ],
+  "鸟类哺": [
+   "esm"
+  ],
+  "鸟类哺乳": [
+   "esm"
+  ],
+  "鸡蛋破": [
+   "egg",
+   "break"
+  ],
+  "鸣器短": [
+   "toaster-buzzer-short-handle"
+  ],
+  "鸣器短手": [
+   "toaster-buzzer-short-handle"
+  ],
+  "鸣现": [
+   "data-beep-modern"
+  ],
+  "鸣现代": [
+   "data-beep-modern"
+  ],
+  "鸣警报错": [
+   "data-beep-alert-error"
+  ],
+  "鸣计": [
+   "data-beep-counter",
+   "tick"
+  ],
+  "鸣计数": [
+   "data-beep-counter",
+   "tick"
+  ],
+  "鸣计数器": [
+   "data-beep-counter",
+   "tick"
+  ],
+  "鹰熊": [
+   "esm"
+  ],
+  "鹰熊怪": [
+   "esm"
+  ],
+  "鹰熊怪物": [
+   "esm"
+  ],
+  "麦克失": [
+   "wind-mic",
+   "distortion-violent"
+  ],
+  "麦克失真": [
+   "wind-mic",
+   "distortion-violent"
+  ],
+  "麦克风触": [
+   "touch"
+  ],
+  "麻袋捡": [
+   "sack",
+   "pickup"
+  ],
+  "麻袋捡拾": [
+   "sack",
+   "pickup"
+  ],
+  "黄昏": [
+   "evening"
+  ],
+  "黎明": [
+   "dawn"
+  ],
+  "黑暗": [
+   "dark"
+  ],
+  "黑暗魔王": [
+   "esm"
+  ],
+  "黑魔": [
+   "esm"
+  ],
+  "黑魔王": [
+   "esm"
+  ],
+  "黑魔王呼": [
+   "esm"
+  ],
+  "黑魔王大": [
+   "esm"
+  ],
+  "黑魔王对": [
+   "esm"
+  ],
+  "黑魔王战": [
+   "esm"
+  ],
+  "黑魔王痛": [
+   "esm"
+  ],
+  "黑魔王笑": [
+   "esm"
+  ],
+  "黑魔王跳": [
+   "esm"
+  ],
+  "鼠器": [
+   "mouse"
+  ],
+  "齿轮准": [
+   "gear",
+   "prep"
+  ],
+  "齿轮准备": [
+   "gear",
+   "prep"
+  ],
+  "齿轮踏": [
+   "mtn"
+  ],
+  "齿轮踏板": [
+   "mtn"
+  ],
+  "龙卷风": [
+   "tornado"
+  ],
+  "龙大": [
+   "tear-cloth-nylon-big-fast"
+  ],
+  "龙大快": [
+   "tear-cloth-nylon-big-fast"
+  ],
+  "龙巫": [
+   "esm"
+  ],
+  "龙巫婆": [
+   "esm"
+  ],
+  "龙巫婆生": [
+   "esm"
+  ],
+  "龙怪": [
+   "esm"
+  ],
+  "龙怪攻": [
+   "esm"
+  ],
+  "龙怪攻击": [
+   "esm"
+  ],
+  "龙搭扣撕": [
+   "velcro",
+   "tear"
+  ],
+  "龙生": [
+   "esm"
+  ],
+  "龙生物": [
+   "esm"
+  ],
+  "龙生物咆": [
+   "esm"
+  ],
+  "龙飞机": [
+   "nylon-airplane",
+   "slide"
+  ],
+  "龙飞机滑": [
+   "nylon-airplane",
+   "slide"
+  ]
+ }
+}
