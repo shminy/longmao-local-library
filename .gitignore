@@ -8,6 +8,9 @@ _verify_sandbox/
 .playwright-cli/
 .workbuddy/
 _probe/
+_release_stage/
+*.zip
+lingshu_tree.txt
 
 # 本地临时文件与非发布目录（开发流程/数据源/资料均不提交）
 开发流程/
