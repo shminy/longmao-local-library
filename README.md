@@ -22,7 +22,7 @@
 
 | 平台 | 版本 | 文件 | 说明 |
 | :--- | :--- | :--- | :--- |
-| Windows 10/11 (x64) | 最新 | [本地曲库_win_x64.zip](https://github.com/shminy/longmao-local-library/releases/latest) | 免安装，解压即用，含 Python 运行时 |
+| Windows 10/11 (x64) | 最新 | [local-library-win-x64.zip](https://github.com/shminy/longmao-local-library/releases/latest/download/local-library-win-x64.zip) | 免安装，解压即用，含 Python 运行时 |
 | Windows 10/11 (x64) | 源码 | [Source code](https://github.com/shminy/longmao-local-library/archive/refs/heads/main.zip) | Python 3.11+，自行安装依赖 |
 
 安装包**不含任何素材索引、音频文件或本机路径**，数据库在首次运行时新建。插件单独分发，见[付费插件](#付费插件)。
@@ -44,7 +44,7 @@
 
 ## 快速开始
 
-1. 从 [Releases](https://github.com/shminy/longmao-local-library/releases/latest) 下载 `本地曲库_win_x64.zip`，解压
+1. 从 [Releases](https://github.com/shminy/longmao-local-library/releases/latest) 下载 `local-library-win-x64.zip`，解压
 2. 双击 `本地曲库.exe`（需管理员权限读取 NTFS 变更日志；拒绝后可普通扫描）
 3. 浏览器打开 `http://127.0.0.1:18770`
 4. 在设置里添加素材目录，点「扫描曲库」，等待建立索引
